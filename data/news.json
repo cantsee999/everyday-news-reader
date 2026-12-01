@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-11-30T03:49:42.021Z",
+  "generatedAt": "2026-12-01T11:18:39.293Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
+      {
+        "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+        "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent peopleThe US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “<a href=\"https://www.theguardian.com/global-development/ng-interactive/2026/nov/25/ghost-strikes-the-rise-of-drone-superpowers-fuelling-rem",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+        "seendate": "2026-11-30T05:00:30.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
         "summary": "What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscapeAs a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved staying in his hostel room to produce beats rather than returning to his family house in Lagos, the more frenetic city of his birth.In 2022, one of his beats became popular on TikTok,",
@@ -33,19 +41,19 @@
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
         "seendate": "2026-11-25T14:03:18.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini",
-        "summary": "Kishanth Peramalya was denied entry due to sexual assault convictions and sent to Africa where he had no connectionsThe UK sent a Sri Lankan asylum seeker who had been convicted of sexual assault to Eswatini, a southern African country to which he had no connection and where he killed himself.Kishanth Peramalya was part of a group that set sail from India hoping to reach Canada and claim asylum there",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini",
-        "seendate": "2026-11-25T11:28:05.000Z",
         "domain": "theguardian.com"
       }
     ],
     "conflict": [
       {
+        "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+        "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent peopleThe US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “<a href=\"https://www.theguardian.com/global-development/ng-interactive/2026/nov/25/ghost-strikes-the-rise-of-drone-superpowers-fuelling-rem",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+        "seendate": "2026-11-30T05:00:30.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
         "summary": "What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscapeAs a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved staying in his hostel room to produce beats rather than returning to his family house in Lagos, the more frenetic city of his birth.In 2022, one of his beats became popular on TikTok,",
         "source": "theguardian.com",
@@ -76,23 +84,31 @@
         "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
         "seendate": "2026-11-25T14:03:18.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini",
-        "summary": "Kishanth Peramalya was denied entry due to sexual assault convictions and sent to Africa where he had no connectionsThe UK sent a Sri Lankan asylum seeker who had been convicted of sexual assault to Eswatini, a southern African country to which he had no connection and where he killed himself.Kishanth Peramalya was part of a group that set sail from India hoping to reach Canada and claim asylum there",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini",
-        "seendate": "2026-11-25T11:28:05.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "economy": [
       {
-        "title": "Who will reap the riches of the AI Gilded Age?",
-        "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gainsArtificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their",
+        "title": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
+        "summary": "‘Earth’s most customer-centric company’ faces allegations of price fixing and consumer rip-offsPaul Saunders believed in Amazon.Thanks to the online shopping giant, his home goods business had transformed from a garage experiment into a multimillion-dollar venture selling mattress toppers and pads out of a warehouse in his home town of Evans",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-        "seendate": "2026-11-29T11:00:07.000Z",
+        "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
+        "seendate": "2026-11-30T12:00:53.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
+        "summary": "Investigation will look into if private equity investments into $40bn US market have increased costs to familiesCalifornia’s new consumer agency has opened an investigation into whether private equity’s multibillion-dollar investment in youth sports is gouging families and driving out poorer",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
+        "seendate": "2026-11-30T16:00:01.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+        "summary": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topicsJensen Huang, the recently reinstated CEO of Nvidia, is set to face questions from lawmakers this week about his ties to a woman who is suspected of being a Chinese intelli",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+        "seendate": "2026-11-30T11:00:58.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -110,316 +126,300 @@
         "url": "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails",
         "seendate": "2026-11-27T10:00:02.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Amazon’s sale deals deceive customers, thinktank alleges",
-        "summary": "Two-thirds of Black Friday and Cyber Monday sale products were priced the same or lower in previous months Groundwork Collaborative finds, a claim Amazon disputesAn Apple Watch on sale for $680. A pair of women’s Hunter yellow rainboots discounted for $127, and a pair of men’s UGG boots, $180. A Carhartt beanie just shy of $20.These discounts – all reportedly featured last year on Amazon’s own curati",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday",
-        "seendate": "2026-11-27T14:00:12.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-        "summary": "Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’Trump proposing new tariffs on 14 partners including China and EUBeijing has said it reserves the right to take “necessary measures” after Donald Trump’s administration proposed ne",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-        "seendate": "2026-11-26T12:00:22.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "literature": [
       {
-        "title": "Are we in the middle of a crisis of relational intelligence?",
-        "summary": "Devices allow us to disconnect from everyday experience – and we’re paying the price in social skillA few weeks ago, I walked into my office building when the doorman, who’s been working at New York University for decades, came barrelling out of his security booth. He was irritated as hell. “MISS, I NEED TO SEE YOUR ID!” The student he began chasing should have known this, but she carried on walking, eyes f",
+        "title": "The best history and politics books of 2026",
+        "summary": "Tragic personal histories of the Russia-Ukraine and Syrian civil wars; the rise of the Nazi regime in Germany; a dark investigation into a young man’s death in London and a prize-winning study of Alexander the GreatSome years pass almost without being noticed, others produce major events and inspire memorable works of history, recent or otherwise. It looks as though 2026 may be one of the more consequential",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
-        "seendate": "2026-11-29T12:00:08.000Z",
+        "url": "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
+        "seendate": "2026-12-01T07:00:18.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
-        "summary": "A century after her mysterious 11-day disappearance, the Queen of Crime is everywhere. With an exhibition at the British Library, a new Miss Marple novel and a hot young Poirot hitting the screen, how did the novelist become such big business?On the evening of 4&nbsp;December 1926, Teresa Neele checked into the Swan Hydropathic hotel in Harrogate. A tall, attractive woman in her mid-30s with reddish hair an",
+        "title": "Luke Kennard wins pig named after his novel Black Bag in Wodehouse prize",
+        "summary": "The award for comic fiction went to Kennard’s satirical campus novel that was also shortlisted for the Booker prizeLuke Kennard has won the Bollinger Everyman Wodehouse prize for comic fiction for Black Bag, his satirical campus novel about a struggling actor who agrees to spend a university term sitting in on lectures from inside a large black bag.Black Bag, Kennard’s third novel, was also shortlist",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
-        "seendate": "2026-11-28T09:00:35.000Z",
+        "url": "https://www.theguardian.com/books/2026/nov/30/luke-kennard-wins-wodehouse-prize-comic-fiction-black-bag",
+        "seendate": "2026-11-30T19:45:02.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Tom Gauld on the 2026 Booker prize – cartoon",
-        "summary": "Continue reading...",
+        "title": "Five of the best translated fiction of 2026",
+        "summary": "A foodie’s tour of Taiwan, women’s stories from Iran, addictive autofiction from Finland and a new novel from Eurotrash author Christian KrachtTaiwan Travelogue Yáng",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/picture/2026/nov/29/tom-gauld-on-the-2026-booker-prize-cartoon",
-        "seendate": "2026-11-29T16:00:13.000Z",
+        "url": "https://www.theguardian.com/books/2026/nov/30/five-of-the-best-translated-fiction-of-2026",
+        "seendate": "2026-11-30T12:00:52.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "‘I am scared’: Careless People author Sarah Wynn-Williams on living under a gag order - and why it’s time to speak out against big tech",
-        "summary": "Since writing her bestselling exposé, the former employee has been forbidden from speaking publicly about Meta. In an exclusive extract from her Orwell lecture, she talks about corporate lawfare, and the growing backlash against NDAs George Orwell understood that what is missing often tells you more than what is there. In Nineteen Eighty-Four, there is a slot in the wall&nbsp;covered by a wire grat",
+        "title": "Five of the best music books of 2026",
+        "summary": "A history of Black indie, metal and punk; a musical celebration of Sheffield; and a moving portrait of George MichaelEven <a href=\"https://www.guardianbookshop.com/even-the-good-girls-will-cry-9781805",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours",
-        "seendate": "2026-11-27T10:00:01.000Z",
+        "url": "https://www.theguardian.com/books/2026/nov/30/five-of-the-best-music-books-of-2026",
+        "seendate": "2026-11-30T16:48:32.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Children’s and teens roundup – the best new picture books and novels",
-        "summary": "A countdown to Christmas; musical mice; archeological treasure; a disgraced magician; a terrifying curse and moreAnd a Partridge in a Pear Tree by Fay Evans, illustrated by Jono Ganz, Flying Eye, £8.99<stron",
+        "title": "UK government plans to make National Year of Reading a permanent ‘National Reading Movement’",
+        "summary": "The extended initiative will receive new funding to improve children’s reading pleasure and literacy levelsThe National Year of Reading will become a permanent “National Reading Movement”, the government has announced, as ministers try to turn a one-year campaign into a lasting change in children’s reading habits.An extra £650,000 has been set aside to extend the campaign, which launched in January,",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/nov/27/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
-        "seendate": "2026-11-27T12:00:12.000Z",
+        "url": "https://www.theguardian.com/books/2026/nov/30/uk-government-plans-to-make-national-year-of-reading-a-permanent-project",
+        "seendate": "2026-11-30T15:10:55.000Z",
         "domain": "theguardian.com"
       }
     ],
     "entertainment": [
       {
-        "title": "‘Who asked that? You should be ashamed of yourself!’: Judi Dench answers questions from Ian McKellen, Lorraine Kelly, David Hare and more",
-        "summary": "Fans and famous friends put their nosiest questions to the 91-year-old actorIt’s mid-afternoon and Judi Dench and I are sitting in the “den” of her country house in Surrey. It’s one of the smallest rooms in her Elizabethan home: timber beams, terracotta-painted walls, her father’s consulting-room desk and chair within touching distance, together with the bronze “Dr Dench” plaque that used to hang on the rai",
+        "title": "‘I was in the pits of despair’: bride-to-be Elf Lyons was jilted by WhatsApp – and turned it into her wildest show yet",
+        "summary": "The clown school graduate turned breakup and breakdown into a transatlantic smash hit. Why is it on tiptoe? Why does she still spend days crying in bed? And why, for her next show, is she learning to fly?It’s early morning in New York and a bleary Elf Lyons is appraising the tumultuous last few months of her life. Or she would be, if she could get a grip on the time of day. “I will be very honest,” she says",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/culture/2026/nov/28/judi-dench-actor-interview-answers-questions-ian-mckellen-celia-imrie-lethal-bizzle",
-        "seendate": "2026-11-28T06:00:35.000Z",
+        "url": "https://www.theguardian.com/stage/2026/dec/01/elf-lyons-woman-on-the-edge-soho-theatre-walthamstow",
+        "seendate": "2026-12-01T05:00:13.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Cozy escapism or festive trash? How Netflix holiday movies took over Christmas",
-        "summary": "The so-bad-it’s-good holiday film has become a new festive tradition. Stars Maddie Ziegler and Dennis Quaid explain why they’re so hard to resist“With the state of the world right now, people want an escape,” says Maddie Ziegler. The 24-year-old performer first shot to fame on the Lifetime reality show Dance Moms in 2011, before becoming the unlikely muse of the publicity-shy singer <a href=\"https://www.the",
+        "title": "‘New settings, new stakes’: Ryan Gosling stars in first trailer for Star Wars: Starfighter",
+        "summary": "Latest expansion in George Lucas’s franchise sees Gosling as a rogue pilot alongside Amy Adams and Matt SmithMoviegoers are headed back to a galaxy far, far away – Disney has released the first look at Star Wars: Starfighter, the latest feature film in the never-ending expansion of the Star Wars universe, starring Ryan Gosling as a rogue pilot.",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/nov/27/netflix-christmas-holiday-movies",
-        "seendate": "2026-11-27T10:00:00.000Z",
+        "url": "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling",
+        "seendate": "2026-11-30T18:43:33.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "‘I was very aggressive. They threw me out of every school’ … Julie Delpy on acting, anger and predatory directors",
-        "summary": "Thirty years after the roles that made her famous, the star of Three Colours: White and the Before trilogy is busier than ever – as a screenwriter and director. But, she says, a lot of people have tried to keep her downTo listen to Julie Delpy talk about her workload is to feel the need for a nap coming on. She is writing six screenplays at the mom",
+        "title": "Five of the best music books of 2026",
+        "summary": "A history of Black indie, metal and punk; a musical celebration of Sheffield; and a moving portrait of George MichaelEven <a href=\"https://www.guardianbookshop.com/even-the-good-girls-will-cry-9781805",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/nov/26/julie-delpy-acting-anger-predatory-directors",
-        "seendate": "2026-11-26T10:00:52.000Z",
+        "url": "https://www.theguardian.com/books/2026/nov/30/five-of-the-best-music-books-of-2026",
+        "seendate": "2026-11-30T16:48:32.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "‘A window into imagination’: the magic of Macy’s Thanksgiving Day Parade – in pictures",
-        "summary": "Between the Balloons: My Thanksgiving Parade is the first book from Aperture Kids, which aims to create community and understanding through photography. The book celebrates the historic 100th anniversary of Macy’s Thanksgiving Day Parade with images by EA Kahane, illustrations by The New Yorker cartoonist Tom Toro and a s",
+        "title": "David Mitchell would be perfect as Q – if Roger Moore were still James Bond",
+        "summary": "The internet seems convinced the Peep Show star should play 007’s gadget master. And he’d be brilliant. Unfortunately, the world – and James Bond – has moved on. Plus I’m not sure he’d totally mesh with Denis Villeneuve …You really thought you could rest easy, didn’t you? You really thought that, once they had named the new James Bond – after a period of <a href=\"https://www.theguardian.com/culture/2",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/artanddesign/gallery/2026/nov/26/thanksgiving-day-parade-pictures-between-the-balloons",
-        "seendate": "2026-11-26T13:14:53.000Z",
+        "url": "https://www.theguardian.com/film/2026/nov/30/david-mitchell-would-be-perfect-as-q-if-roger-moore-were-still-james-bond",
+        "seendate": "2026-11-30T16:35:43.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Andy Taylor, guitarist in Duran Duran, dies aged 65",
-        "summary": "Musician who had huge 1980s chart success had been diagnosed with prostate cancer in 2018Duran Duran was transformed by Andy Taylor’s rock edge – and never quite the same without him<a href=\"https://www.theguardian.com/music/gallery/2026/nov/26/andy-taylor-dea",
+        "title": "Rihanna opens up about ‘terrifying’ shooting at LA home",
+        "summary": "The singer said she and her children were ‘lucky to still be here’ after March shooting at their Beverly Hills mansionRihanna has spoken out for the first time about the March shooting at her Los Angeles home, describing the incident as “traumatic”.In a <a",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/nov/25/andy-taylor-duran-duran-guitarist-dead",
-        "seendate": "2026-11-25T21:41:34.000Z",
+        "url": "https://www.theguardian.com/music/2026/nov/30/rihanna-shooting-los-angeles-home",
+        "seendate": "2026-11-30T15:39:07.000Z",
         "domain": "theguardian.com"
       }
     ],
     "f1": [
       {
-        "title": "Mercedes boss Toto Wolff reveals his heavy-lifting routine and zero-supplement diet",
-        "summary": "Surviving the modern Formula 1 calendar requires elite physical endurance, and that requirement extends beyond the drivers in the cockpit to those operating the pitwall. For 54-year-old Mercedes team principal Toto Wolff, managing the jet lag of a 24-race season involves heavy weightlifting and a surprisingly old-school approach to sports nutrition.In a recent interview with the German ...<a class='more'",
+        "title": "Toto Wolff has “not a lot of sympathy” for Cadillac shareholders “flipping the entry”",
+        "summary": "Fresh off watching Mercedes dominate the 2026 Qatar Grand Prix with a 1–2 finish, Toto Wolff turned his fire toward an off-track saga threatening to reopen Formula 1’s bitterest expansion debate: reports that Cadillac F1’s controlling investors are already exploring a sale.Asked after Sunday’s race at Losail whether talks of a share sale and Cadillac’s delayed in-house engine program ...<a class='more' h",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/mercedes-boss-toto-wolff-reveals-his-heavy-lifting-routine-and-zero-supplement-diet/10874994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-11-29T23:31:08.000Z",
+        "url": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-01T11:00:03.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "What was the \"crazy\" steering wheel issue that cost Lewis Hamilton up to eight seconds in Qatar GP?",
-        "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied.Hamilton and Leclerc crossed the finish line in sixth and seventh at the Lusail International Circuit, with the latter being asked to hold position in the closing stages, primarily to prevent another battle between the ...<a class",
+        "title": "Liam Lawson apologises for \"rude\" clash with Arvid Lindblad in Qatar GP",
+        "summary": "Liam Lawson apologised for the lap-one clash with his Racing Bulls Formula 1 team-mate Arvid Lindblad at the Qatar Grand Prix.Lindblad started eighth with Lawson in 10th at Lusail on Sunday but the former dropped behind Ferrari’s Lewis Hamilton at Turn 1, leaving him vulnerable to an attack from the Kiwi.Lawson made his move for ninth approaching the second corner, but not being fully on ...<a class=",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-crazy-steering-wheel-issue-that-cost-him-up-to-eight-seconds-in-qatar-gp/10879272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-11-29T22:10:28.000Z",
+        "url": "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-01T09:20:34.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "\"I have to pay for many pizzas\" – How McLaren's team boss lost a Max Verstappen-Lando Norris bet",
-        "summary": "Although McLaren has gained points on Red Bull in the battle for third place in the Formula 1 constructors' championship and heads into the season finale in Abu Dhabi level on points, the weekend in Qatar could have gone even better.Red Bull was vulnerable due to damage to both cars, but Max Verstappen nevertheless managed to hold on to fourth place. Lando Norris closed the gap twice, but was ...<a class",
+        "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
+        "summary": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares, one year into its F1 tenure, is \"exactly what we didn't want\" when F1 accepted an 11th expansion team, calling the team \"all show, no substance\".Cadillac finally made its long-awaited F1 debut this year following a protracted entry process, in which Toto Wolff and others F1 stakeholders were sceptical of the ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/i-have-to-pay-for-many-pizzas-how-mclarens-team-boss-lost-a-max-verstappen-lando-norris-bet/10879251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-11-29T21:03:27.000Z",
+        "url": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-11-30T14:59:35.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Toto Wolff: Mercedes needed a \"chainsaw\" to help George Russell with Qatar GP damage",
-        "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix.George Russell converted pole position into the race lead – then, at the start of the second lap, encountered a debris field which included Linblad’s front-wing endplate as well as various pieces of polystyrene advertising hoardings ...<a class='mo",
+        "title": "Fernando Alonso: Dakar challenger \"more robust\" than Aston Martin F1 car",
+        "summary": "Fernando Alonso was once again complaining following the Qatar Grand Prix as he joked that his upcoming Dakar challenger is “more robust” than his Aston Martin Formula 1 car. The world champion retired after 34 of the scheduled 57 laps in Sunday’s race at Lusail International Circuit thanks to a battery issue in his Honda power unit.It continued a season plagued with problems ...<a class='more' href=",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-11-29T20:51:09.000Z",
+        "url": "https://www.motorsport.com/f1/news/fernando-alonso-dakar-challenger-more-robust-than-aston-martin-f1-car/10879411/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-11-30T14:23:45.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Red Bull reveals the extent of Max Verstappen's damage in F1 Qatar Grand Prix",
-        "summary": "Max Verstappen managed to secure fourth in Formula 1's Qatar Grand Prix, but revealed that he had been carrying significant damage throughout the race at the Lusail International Circuit.\"The problem already started on lap one. I had Isack going off in front of me and he punctured basically half of my car. So half of my front wing was delaminated and I had holes in my sidepod as well,\" ...<a class='more'",
+        "title": "Viral F1 yacht video captures ultimate luxury Abu Dhabi GP experience: \"Legend living the life\"",
+        "summary": "Formula 1 fans have been left questioning their life choices after a 12-second clip of someone watching the championship from a superyacht at Abu Dhabi's Yas Marina went viral.The reel was posted on Instagram by Jonny Dodge, who runs yacht and private jet charter companies and has more than 500,000 followers, with the caption: \"When I say I'm watching F1 on TV this is what I mean.\"The ...<a class='mo",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/red-bull-reveals-the-extent-of-max-verstappens-damage-in-f1-qatar-grand-prix/10879233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-11-29T20:16:07.000Z",
+        "url": "https://www.motorsport.com/f1/news/viral-f1-yacht-video-captures-ultimate-luxury-abu-dhabi-gp-experience-legend-living-the-life/10879464/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-11-30T14:21:05.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
-        "summary": "\"Here's the experience we want, do we feel we're getting it?\"",
+        "title": "Next-gen GeForce cards flicker into view – leaker suggests plans are afoot for RTX Rubin",
+        "summary": "It's not much, but it's all we've got.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
-        "seendate": "2026-11-30T01:23:19.000Z",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/next-gen-geforce-cards-flicker-into-view-leaker-suggests-plans-are-afoot-for-rtx-rubin/",
+        "seendate": "2026-12-01T11:11:26.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
-        "summary": "Is it realism or is it hard mode?",
+        "title": "The only Steam Deck dock you'll ever need is a very reasonable $22 today",
+        "summary": "If you've only been using your Steam Deck as a handheld, you're missing out.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
-        "seendate": "2026-11-29T23:16:08.000Z",
+        "url": "https://www.pcgamer.com/hardware/the-only-steam-deck-dock-youll-ever-need-is-a-very-reasonable-usd22-today/",
+        "seendate": "2026-11-30T23:26:14.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
-        "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
+        "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
+        "summary": "Improvements enabling Steam to deal with the deluge will hopefully be in place in time for the June 2027 event.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-        "seendate": "2026-11-29T19:46:57.000Z",
+        "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+        "seendate": "2026-11-30T23:20:43.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.",
-        "summary": "\"I just feel that games are long enough nowadays.\"",
+        "title": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
+        "summary": "GTA 6 is breaking records everywhere.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/",
-        "seendate": "2026-11-29T17:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
+        "seendate": "2026-11-30T23:10:15.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
-        "summary": "\"It does have a design that is different from other games.\"",
+        "title": "Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'",
+        "summary": "That means pooping and peeing, for the kids at home.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
-        "seendate": "2026-11-29T13:43:47.000Z",
+        "url": "https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well/",
+        "seendate": "2026-11-30T21:41:10.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
       {
-        "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
-        "summary": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problemsThe mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than 300 in-person and 700 online, was hastily convened to discuss the whirlwind impact of artificial intelligence on mathematics. It came after a flurry of announcements of AI-",
+        "title": "Anthropic says it has cracked form of advanced data protection encryption",
+        "summary": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threatWhat is Anthropic’s encryption breakthrough and how will it affect data security?Anthropic has said it has discovered a way to break a powerful f",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
-        "seendate": "2026-11-29T06:00:03.000Z",
+        "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+        "seendate": "2026-12-01T00:00:21.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-        "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access servicesDepartment for Work and Pensions confirms cyber-attack on its systemsCyber-attacks on UK government departments could become more fr",
+        "title": "Jensen Huang faces questioning by House leaders over affair with alleged Chinese spy",
+        "summary": "After revelations of his affair with former Megaspeed CEO Alice Huang, concerns that the chips Nvidia designs may have been intercepted by ChinaJensen Huang, the CEO of Nvidia, is set to appear before two congressional committees on Tuesday in a closed-door session. The chief executive’s visit to Washington DC comes after revelations that he had a romantic affair with an alleged Chinese spy, raising concern",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-        "seendate": "2026-11-29T15:47:03.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+        "seendate": "2026-12-01T10:00:20.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
-        "summary": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself createdI am not using AI to write this article. But without AI this article would not have been written. My AI agent, Muse, sent me an alert that the Guardian opinion desk had",
+        "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
+        "summary": "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checksAI is reaching a tipping point where it could soon create “significant harm”, the prime minister has warned, after his own advisers predicted the technology was about to outstrip human control. Andy Burnham’s comments came as it emerged a cyber-attack that brought down parts of the UK welfare sy",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
-        "seendate": "2026-11-29T13:00:11.000Z",
+        "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+        "seendate": "2026-11-30T19:44:56.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Who will reap the riches of the AI Gilded Age?",
-        "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gainsArtificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their",
+        "title": "Benefits recipients warned about fraud risk amid DWP hack",
+        "summary": "Department tells welfare claimants to remain vigilant, with online benefits systems offline for a fourth dayTell us: have you been affected by the DWP hack?Millions of welfare claimants have been placed on alert for fraudsters after a major hack left the government’s",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-        "seendate": "2026-11-29T11:00:07.000Z",
+        "url": "https://www.theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack",
+        "seendate": "2026-11-30T14:38:01.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
-        "summary": "The president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15mIf the Republicans’ thumping rejection in the midterms was meant as a rebuke over voters’ fears about rising corruption, Donald Trump’s brazen actions over Nvidia suggest he was oblivious.Trump’s dramatic intervention to pressure the company’s board into reinstalling Jensen Huang as ch",
+        "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+        "summary": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topicsJensen Huang, the recently reinstated CEO of Nvidia, is set to face questions from lawmakers this week about his ties to a woman who is suspected of being a Chinese intelli",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
-        "seendate": "2026-11-29T11:00:06.000Z",
+        "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+        "seendate": "2026-11-30T11:00:58.000Z",
         "domain": "theguardian.com"
       }
     ],
     "climate": [
       {
-        "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-        "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of optionsThe small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all. The maize is just a few inches tall, and some",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-        "seendate": "2026-11-28T16:00:44.000Z",
-        "domain": "theguardian.com"
+        "title": "Halter rolls out Mav AI across 2 , 000 New Zealand dairy farms",
+        "summary": "Halter has deployed its Mav AI system to 2,000 New Zealand dairy farms, using aggregated historical data to optimise operations without selling farmer information.",
+        "source": "pravdareport.com",
+        "url": "https://pravdareport.com/news/world/175012-halter-mav-dairy-ai-deployment/",
+        "seendate": "20261201T063000Z",
+        "domain": "pravdareport.com"
       },
       {
-        "title": "The picture-perfect California beach where visitors keep dying",
-        "summary": "The deaths of four people and the disappearance of another in six months have raised questions about Panther beach and what can be done to keep people saferPanther state beach in California looks like something out of a dream: it lies among the coastal coves between Santa Cruz and Half Moon Bay, open directly to the Pacific. Dramatic shale cliffs climb 50ft into the air, while tiny pocket b",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
-        "seendate": "2026-11-28T12:00:40.000Z",
-        "domain": "theguardian.com"
+        "title": "Fire marshal determines Block Island department store fire was accidental",
+        "summary": "Rhode Island officials say a faulty exterior light connection sparked the Thanksgiving Day fire at Block Island’s Star Department Store. With ferries halted, 10 mainland firefighters flew in amid wind and rain.",
+        "source": "turnto10.com",
+        "url": "https://turnto10.com/news/local/fire-marshal-determines-block-island-department-store-fire-was-accidental",
+        "seendate": "20261201T063000Z",
+        "domain": "turnto10.com"
       },
       {
-        "title": "The US army just detonated a poison bomb over Iowa | Steven Donziger",
-        "summary": "The shocking situation in Iowa is a metaphor for much of what is wrong with the United StatesThere’s no way to hide it: the US government just deliberately detonated a poison bomb of lead azide over the state of Iowa when a totally safe alternative was available.The problem in Iowa was relatively simple to solve. The army for decades had stored lead underground at a munitions facility. As far back as",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/commentisfree/2026/nov/27/army-lead-poison-bomb-iowa",
-        "seendate": "2026-11-27T19:30:18.000Z",
-        "domain": "theguardian.com"
+        "title": "Air New Zealand to provide free Starlink Wi - Fi on domestic jets from early 2027",
+        "summary": "Air New Zealand will introduce complimentary Starlink-powered Wi-Fi on domestic jet services in early 2027, removing the previous cost for in-flight internet access",
+        "source": "pravdareport.com",
+        "url": "https://pravdareport.com/news/world/175010-air-new-zealand-free-domestic-starlink-wifi/",
+        "seendate": "20261201T063000Z",
+        "domain": "pravdareport.com"
       },
       {
-        "title": "Three studies link glyphosate to cancer, contradicting claims of Trump EPA",
-        "summary": "Experts say NIH research raises concerns about chemical companies’ influence on US agency’s pesticide divisionThe US government’s top medical research agency has released three new studies linking glyphosate, the world’s most widely used pesticide and an active ingredient in Roundup, <a href=\"https://zenodo.o",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/nov/27/glyphosate-cancer-studies-trump-epa",
-        "seendate": "2026-11-27T15:00:13.000Z",
-        "domain": "theguardian.com"
+        "title": "£3 , 000 jobs grant aims to get Essex youth into work",
+        "summary": "Businesses are urged to help young people into work through £3,000 grants and fully funded six-month jobs under government schemes.",
+        "source": "gazette-news.co.uk",
+        "url": "https://www.gazette-news.co.uk/news/26769001.3-000-jobs-grant-aims-get-essex-youth-work/",
+        "seendate": "20261201T063000Z",
+        "domain": "gazette-news.co.uk"
       },
       {
-        "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
-        "summary": "Suit says parish board was manipulated to allow deal to go through and settlement agreement hidden from publicAfter ending a lawsuit over ExxonMobil’s damage to wetlands, Louisiana officials moved quickly to approve a deal giving Space",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/nov/26/louisiana-spacex-exxonmobil-land-deal-lawsuit",
-        "seendate": "2026-11-26T12:00:33.000Z",
-        "domain": "theguardian.com"
+        "title": "NASA to retire 27 - year - old Terra satellite whose data supported environmental research in Africa",
+        "summary": "NASA is preparing to end the science mission of its Terra satellite on December 1, 2026, closing a nearly 27-year Earth-observation programme whose data have supported environmental and climate res…",
+        "source": "theheraldghana.com",
+        "url": "https://theheraldghana.com/nasa-to-retire-27-year-old-terra-satellite-whose-data-supported-environmental-research-in-africa/",
+        "seendate": "20261201T063000Z",
+        "domain": "theheraldghana.com"
       }
     ],
     "science": [
+      {
+        "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+        "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a yearThousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary cancer they have, under what health bosses said was the world’s first national programme.NHS bosses say England is the first country to introduce routine genomic liqui",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
+        "seendate": "2026-11-30T07:00:32.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
+        "summary": "Ross, home to just 400 people, is hoping to trade on its biggest asset – the night sky – to attract astrotouristsGet our breaking news email, free app or daily news podcastA tiny",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
+        "seendate": "2026-11-30T08:27:31.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Starwatch: the beauty of the Pleiades reaches peak visibility",
+        "summary": "Look for a misty patch of light this week in the constellation of Taurus that sharpens into a cluster of starsConcluding our trilogy of naked-eye counting challenges for November, this week we are going to count the stars in one of the most beautiful sights in the night sky: the Pleiades.The chart shows the view looking south-east from London at 2000 GMT on 30 November. High above the horizon, look f",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/nov/30/starwatch-pleiades-star-cluster-visibility-night-sky",
+        "seendate": "2026-11-30T06:00:31.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
+        "summary": "New research shows dolphins benefit from friendship just as humans do. We should welcome the realisation that we’re not so specialNo less an authority than the World Health Organization recommends friendship for global wellness, drawing on research showing that across human socie",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
+        "seendate": "2026-11-29T17:25:14.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
         "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into spaceEuropean leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme.Ministers will meet in Rome on 15 December to decide whether to give the green light to a programme that will ultimately cost €10bn (£8.4bn) and aim to cut Europe’s dependence o",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
         "seendate": "2026-11-29T07:00:03.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
-        "summary": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problemsThe mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than 300 in-person and 700 online, was hastily convened to discuss the whirlwind impact of artificial intelligence on mathematics. It came after a flurry of announcements of AI-",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
-        "seendate": "2026-11-29T06:00:03.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Astronomers ‘disheartened’ by decision allowing SpaceX to deploy satellites for space datacenters",
-        "summary": "American Astronomical Society warned that satellites could disrupt research, while others raised concerns about orbital debris and environmental risksAstronomers are pushing back against Elon Musk’s Starmind program to place a huge number of AI computers in space, which was given the green light to proceed by federal communications regulators earlier this week.<a href=\"https://aas.org/press/spacex-da",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/nov/27/astronomer-decision-spacex-datacenters",
-        "seendate": "2026-11-27T17:43:40.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Young people are having less sex. What's going on? - video",
-        "summary": "Sex among British adults has slumped in recent decades, with under-45s having half as many monthly encounters as in 1990 and one in three under-25s reporting that they have never had sexual intercourse. To unpick some of the possible reasons behind these declines, Madeleine Finlay hears from science editor and co-host Ian Sample. He tells her why young people might be having sex later, and what could account for t",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/video/2026/nov/26/young-people-are-having-less-sex-than-ever-whats-going-on-video",
-        "seendate": "2026-11-26T11:35:55.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "‘I felt a zap race through my body’: what happens when someone is hit by lightning?",
-        "summary": "Tens of thousands of people experience strikes each year. What are the effects of a current five times hotter than the sun – and how can you keep safe?Caitlin Thomas recalls knowing that something terrible had happened but not fully understanding what.She and her partner had arrived at a music festival some 270km north of Melbourne in the early afternoon and began setting up their tents and a gazebo",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/nov/28/what-happens-when-someone-is-hit-by-lightning",
-        "seendate": "2026-11-27T14:00:12.000Z",
         "domain": "theguardian.com"
       }
     ]
