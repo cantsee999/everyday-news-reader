@@ -1,8 +1,24 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-01T11:18:39.293Z",
+  "generatedAt": "2026-12-02T17:55:12.051Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
+      {
+        "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+        "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in SudanThe United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become t",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+        "seendate": "2026-12-02T16:56:00.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+        "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in ItalyMilan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week.It is the first time La Scala has dispensed with blackface in the title role of the opera since it debuted at the theatre in 1887. <a href=\"https://www.theguardian.",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+        "seendate": "2026-12-02T07:00:25.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
         "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent peopleThe US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “<a href=\"https://www.theguardian.com/global-development/ng-interactive/2026/nov/25/ghost-strikes-the-rise-of-drone-superpowers-fuelling-rem",
@@ -25,27 +41,27 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
         "seendate": "2026-11-26T12:37:42.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-        "summary": "Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charredA crash involving a fuel tanker ignited a huge fire on a highway surrounding Cairo on Wednesday, killing at least 31 people, Egyptian authorities said.The blaze on the ring road, a key artery that encircles the Egyptian capital, also injured at least 21 people and left more than two dozen",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-        "seendate": "2026-11-26T00:39:10.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-        "summary": "Alain Throo, insurance executive based in London, reportedly gored and later died on hike near Mount Cameroon national parkA Swiss tourist has been killed and British and American tourists have been injured when a group of hikers encountered a herd of elephants in Cameroon.The group of six tourists, four British, one Swiss and one American, accompanied by local guides, were hiking near the village of",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
-        "seendate": "2026-11-25T14:03:18.000Z",
         "domain": "theguardian.com"
       }
     ],
     "conflict": [
       {
+        "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+        "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in SudanThe United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become t",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+        "seendate": "2026-12-02T16:56:00.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+        "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in ItalyMilan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week.It is the first time La Scala has dispensed with blackface in the title role of the opera since it debuted at the theatre in 1887. <a href=\"https://www.theguardian.",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+        "seendate": "2026-12-02T07:00:25.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
         "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent peopleThe US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “<a href=\"https://www.theguardian.com/global-development/ng-interactive/2026/nov/25/ghost-strikes-the-rise-of-drone-superpowers-fuelling-rem",
         "source": "theguardian.com",
@@ -68,320 +84,312 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
         "seendate": "2026-11-26T12:37:42.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-        "summary": "Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charredA crash involving a fuel tanker ignited a huge fire on a highway surrounding Cairo on Wednesday, killing at least 31 people, Egyptian authorities said.The blaze on the ring road, a key artery that encircles the Egyptian capital, also injured at least 21 people and left more than two dozen",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-        "seendate": "2026-11-26T00:39:10.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-        "summary": "Alain Throo, insurance executive based in London, reportedly gored and later died on hike near Mount Cameroon national parkA Swiss tourist has been killed and British and American tourists have been injured when a group of hikers encountered a herd of elephants in Cameroon.The group of six tourists, four British, one Swiss and one American, accompanied by local guides, were hiking near the village of",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
-        "seendate": "2026-11-25T14:03:18.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "economy": [
       {
-        "title": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
-        "summary": "‘Earth’s most customer-centric company’ faces allegations of price fixing and consumer rip-offsPaul Saunders believed in Amazon.Thanks to the online shopping giant, his home goods business had transformed from a garage experiment into a multimillion-dollar venture selling mattress toppers and pads out of a warehouse in his home town of Evans",
+        "title": "From candy-making to cloth: Warren Buffett’s biggest investment wins – and rare flops",
+        "summary": "‘Oracle of Omaha’ spent more than six decades buying shares in some of world’s most familiar brandsWarren Buffett, famed investor and philanthropist, dies aged 96Paying cash and ‘s",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
-        "seendate": "2026-11-30T12:00:53.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz",
+        "seendate": "2026-12-02T16:43:06.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
-        "summary": "Investigation will look into if private equity investments into $40bn US market have increased costs to familiesCalifornia’s new consumer agency has opened an investigation into whether private equity’s multibillion-dollar investment in youth sports is gouging families and driving out poorer",
+        "title": "Bari Weiss radically overhauled 60 Minutes. So far, it hasn’t moved the needle with viewers",
+        "summary": "The first 10 episodes of the show were down 15% in total average viewership from last season, but executive producer Nick Bilton says he’s not worriedWhen Nick Bilton, a journalist best known for writing about technology, surprised the media industry by taking over as executive producer of 60 Minutes in May, he told staffers in a memo",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
-        "seendate": "2026-11-30T16:00:01.000Z",
+        "url": "https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership",
+        "seendate": "2026-12-02T12:00:30.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
-        "summary": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topicsJensen Huang, the recently reinstated CEO of Nvidia, is set to face questions from lawmakers this week about his ties to a woman who is suspected of being a Chinese intelli",
+        "title": "Nearly half of US states failing at child labor protections, report finds",
+        "summary": "Twenty-four states get F for protecting children from child labor exploitation, with no state receiving A gradeNearly half of US states are failing to protect children from workplace abuses, according to a new report.The report, conducted by the Child Labor Coalition (CLC) and the Campaign to End US Child Labor, along with several researchers and partner organizations, gave 24 states in the US an F g",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
-        "seendate": "2026-11-30T11:00:58.000Z",
+        "url": "https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report",
+        "seendate": "2026-12-02T14:00:34.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-        "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed himThey are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been described as modern-day French royals.But in recent months, the family dynasty of <a href=\"https://www.theguardian.com/busines",
+        "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+        "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chipsA top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security concerns, after the CEO of Nvidia appeared before two congressional committees in closed-door sessions on Tuesday in a marathon questioning",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-        "seendate": "2026-11-28T05:00:30.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+        "seendate": "2026-12-02T04:13:24.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "‘It’s not helping’: calls for guardrails and regulations as AI use rises at US retailers",
-        "summary": "Labor leaders and advocates urge protections for workers and consumers as AI use becomes more commonplaceAs millions of Americans begin holiday shopping this Black Friday, consumers and workers alike are already seeing how artificial intelligence is reshaping the retail landscape.Anna, a cashier in a southern Oregon Walmart and leader with United for Respect, who requested to remain anonymous for fea",
+        "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
+        "summary": "Rare outage that delayed and canceled thousands of US flights happened after failed installation of fiber optic lineThe communications outage that saw flights cancelled across the US last month was caused by the",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails",
-        "seendate": "2026-11-27T10:00:02.000Z",
+        "url": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
+        "seendate": "2026-12-01T18:36:16.000Z",
         "domain": "theguardian.com"
       }
     ],
     "literature": [
       {
-        "title": "The best history and politics books of 2026",
-        "summary": "Tragic personal histories of the Russia-Ukraine and Syrian civil wars; the rise of the Nazi regime in Germany; a dark investigation into a young man’s death in London and a prize-winning study of Alexander the GreatSome years pass almost without being noticed, others produce major events and inspire memorable works of history, recent or otherwise. It looks as though 2026 may be one of the more consequential",
+        "title": "The best graphic novels of 2026",
+        "summary": "Chris Ware returns, plus stories about female tailors in love, galactic superheroes, dogs on dates and hellraising horrorlIn a fine year for comics, two of the best explored history through a queer lens. Emil Wilson’s wonderful debut, <a href=\"https://www.guardianbookshop.com/the-nightingales-9781787336568/?utm_source=theguardian&amp;utm_medium=referral&amp;utm_campaign=article&amp;utm_content=title",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
-        "seendate": "2026-12-01T07:00:18.000Z",
+        "url": "https://www.theguardian.com/books/2026/dec/02/the-best-graphic-novels-of-2026",
+        "seendate": "2026-12-02T16:00:34.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Luke Kennard wins pig named after his novel Black Bag in Wodehouse prize",
-        "summary": "The award for comic fiction went to Kennard’s satirical campus novel that was also shortlisted for the Booker prizeLuke Kennard has won the Bollinger Everyman Wodehouse prize for comic fiction for Black Bag, his satirical campus novel about a struggling actor who agrees to spend a university term sitting in on lectures from inside a large black bag.Black Bag, Kennard’s third novel, was also shortlist",
+        "title": "Animal Farm, Lord of the Flies and An Inspector Calls set to be dropped from English GCSE curriculum",
+        "summary": "Draft plans for secondary schools in England to reclassify ‘modern’ literature as starting in 1960, with the aim of making education ‘more engaging’ Animal Farm, Lord of the Flies and An Inspector Calls would no longer count as modern texts for GCSE English literature, under government proposals requiring teenagers in England to study a novel or play from 1960 onwards.Under the draft plans, the “mode",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/nov/30/luke-kennard-wins-wodehouse-prize-comic-fiction-black-bag",
-        "seendate": "2026-11-30T19:45:02.000Z",
+        "url": "https://www.theguardian.com/books/2026/dec/02/animal-farm-lord-of-the-flies-and-an-inspector-calls-set-to-be-dropped-from-english-gcse-curriculum",
+        "seendate": "2026-12-02T16:45:26.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Five of the best translated fiction of 2026",
-        "summary": "A foodie’s tour of Taiwan, women’s stories from Iran, addictive autofiction from Finland and a new novel from Eurotrash author Christian KrachtTaiwan Travelogue Yáng",
+        "title": "Five of the best food books of 2026",
+        "summary": "Thrilling Thai flavours from Pim Techamuanvivit and Andrea Nguyen, Nargisse Benkabbou serves up Moroccan pancakes, plus Kate Young’s inspirational takes on kitchen staples.Cooking Thai: Heritage and Modern Recipes from My Kitchen Noteboo",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/nov/30/five-of-the-best-translated-fiction-of-2026",
-        "seendate": "2026-11-30T12:00:52.000Z",
+        "url": "https://www.theguardian.com/books/2026/dec/02/five-of-the-best-food-books-of-2026",
+        "seendate": "2026-12-02T12:00:30.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Five of the best music books of 2026",
-        "summary": "A history of Black indie, metal and punk; a musical celebration of Sheffield; and a moving portrait of George MichaelEven <a href=\"https://www.guardianbookshop.com/even-the-good-girls-will-cry-9781805",
+        "title": "Five of the best romance books of 2026",
+        "summary": "Tales of second chances, literary rivals, a sexy tyre change and a fiery reimagining of the Cleopatra mythCherry Baby Rainbow Rowell (Michael Joseph) Deeply satisfying and secretly",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/nov/30/five-of-the-best-music-books-of-2026",
-        "seendate": "2026-11-30T16:48:32.000Z",
+        "url": "https://www.theguardian.com/books/2026/dec/02/five-of-the-best-romance-books-of-2026",
+        "seendate": "2026-12-02T07:00:25.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "UK government plans to make National Year of Reading a permanent ‘National Reading Movement’",
-        "summary": "The extended initiative will receive new funding to improve children’s reading pleasure and literacy levelsThe National Year of Reading will become a permanent “National Reading Movement”, the government has announced, as ministers try to turn a one-year campaign into a lasting change in children’s reading habits.An extra £650,000 has been set aside to extend the campaign, which launched in January,",
+        "title": "The best children’s books of 2026",
+        "summary": "The Gruffalo and Bunny vs Monkey are back, plus sensational horror, a joyous animal detective story and a staggeringly inventive graphic novelThe best children’s books of 2026 are rich in playfulness, defiance, hope and a sense of humanity’s deep roots in shared stories, even as AI tunnels into the world of childhood reading. Picture books such as <a href=\"https://www.guardianbookshop.com/is-this-a-",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/nov/30/uk-government-plans-to-make-national-year-of-reading-a-permanent-project",
-        "seendate": "2026-11-30T15:10:55.000Z",
+        "url": "https://www.theguardian.com/books/2026/dec/01/the-best-childrens-books-of-2026",
+        "seendate": "2026-12-01T16:00:06.000Z",
         "domain": "theguardian.com"
       }
     ],
     "entertainment": [
       {
-        "title": "‘I was in the pits of despair’: bride-to-be Elf Lyons was jilted by WhatsApp – and turned it into her wildest show yet",
-        "summary": "The clown school graduate turned breakup and breakdown into a transatlantic smash hit. Why is it on tiptoe? Why does she still spend days crying in bed? And why, for her next show, is she learning to fly?It’s early morning in New York and a bleary Elf Lyons is appraising the tumultuous last few months of her life. Or she would be, if she could get a grip on the time of day. “I will be very honest,” she says",
+        "title": "‘Not a lot of people know that’: the best Michael Caine impressions, from Steve Coogan to Tom Hanks to Justin Timberlake",
+        "summary": "Peter Sellers started it and soon everyone was having a crack – with Coogan and Rob Brydon even duelling over it. But who was Caine’s favourite performer of the impersonation that conquered the world?In all of history, very few people have been impersonated as widely as Michael Caine. This is for good reason: here was a man with a distinct accent, diction rivalled only in its uniqueness by Christopher Walke",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/stage/2026/dec/01/elf-lyons-woman-on-the-edge-soho-theatre-walthamstow",
-        "seendate": "2026-12-01T05:00:13.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/02/best-michael-caine-impressions-steve-coogan-tom-hanks-justin-timberlake",
+        "seendate": "2026-12-02T15:54:49.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "‘New settings, new stakes’: Ryan Gosling stars in first trailer for Star Wars: Starfighter",
-        "summary": "Latest expansion in George Lucas’s franchise sees Gosling as a rogue pilot alongside Amy Adams and Matt SmithMoviegoers are headed back to a galaxy far, far away – Disney has released the first look at Star Wars: Starfighter, the latest feature film in the never-ending expansion of the Star Wars universe, starring Ryan Gosling as a rogue pilot.",
+        "title": "Jimmy Kimmel on Trump links to Jensen Huang: ‘Melania herself runs on Nvidia chips’",
+        "summary": "The host discussed the Trump family’s financial links to Nvidia and a White House visit from Azerbaijan’s presidentOn his late-night show on Monday, Jimmy Kimmel addressed the Nvidia scandal, saying: “We are getting new details now about the financial ties between the tech company",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling",
-        "seendate": "2026-11-30T18:43:33.000Z",
+        "url": "https://www.theguardian.com/culture/2026/dec/02/jimmy-kimmel-recap-trump-jensen-huang",
+        "seendate": "2026-12-02T15:52:42.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Five of the best music books of 2026",
-        "summary": "A history of Black indie, metal and punk; a musical celebration of Sheffield; and a moving portrait of George MichaelEven <a href=\"https://www.guardianbookshop.com/even-the-good-girls-will-cry-9781805",
+        "title": "‘Fascinating place with a polar bear jail’: Inside a town’s struggle to coexist with apex predator",
+        "summary": "In the unusual award-winning documentary Nuisance Bear, tensions in the remote Canadian town of Churchill and its ‘polar bear jail’ come to a headWelcome to the polar bear capital of the world. Each year tourists flock to Churchill, a remote port town on the western shore of Hudson Bay in Ca",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/nov/30/five-of-the-best-music-books-of-2026",
-        "seendate": "2026-11-30T16:48:32.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/02/nuisance-bear-documentary-canada",
+        "seendate": "2026-12-02T10:00:27.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "David Mitchell would be perfect as Q – if Roger Moore were still James Bond",
-        "summary": "The internet seems convinced the Peep Show star should play 007’s gadget master. And he’d be brilliant. Unfortunately, the world – and James Bond – has moved on. Plus I’m not sure he’d totally mesh with Denis Villeneuve …You really thought you could rest easy, didn’t you? You really thought that, once they had named the new James Bond – after a period of <a href=\"https://www.theguardian.com/culture/2",
+        "title": "Just Look Up review – Climate Defiance channels thrilling 60s-style idealism as it takes on corporate bullies",
+        "summary": "Energetic documentary follows the efforts of the US direct-action group to raise awareness and disrupt corporate practicesOf all the trials faced by the environmentally aware, a minor but significant irritation was being told that if they disliked Adam McKay’s laborious and self-congratulatory climate satire <a href=\"https://www.theguardian.com/film/2021/dec/08/dont-look-up-review-slapstick-apocalypse-accor",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/nov/30/david-mitchell-would-be-perfect-as-q-if-roger-moore-were-still-james-bond",
-        "seendate": "2026-11-30T16:35:43.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/02/just-look-up-review-climate-defiance-documentary",
+        "seendate": "2026-12-02T13:00:31.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Rihanna opens up about ‘terrifying’ shooting at LA home",
-        "summary": "The singer said she and her children were ‘lucky to still be here’ after March shooting at their Beverly Hills mansionRihanna has spoken out for the first time about the March shooting at her Los Angeles home, describing the incident as “traumatic”.In a <a",
+        "title": "‘A new bad boy was born!’ The top 10 Jane Austen screen hunks",
+        "summary": "Ahead of the new Pride and Prejudice, we look at TV and film’s best takes on the writer’s heart-throbs – from heroes who look like they belong in boy bands to those who give whole body shivers while wearing daft hatsEvery Jane Austen adaptation must be in want of a hunk. And in 2026, a year that’s exploded with Jane Austen content, from reimaginings of Pride and Prejudice and Sense and Sensibility to the su",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/nov/30/rihanna-shooting-los-angeles-home",
-        "seendate": "2026-11-30T15:39:07.000Z",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/a-new-bad-boy-was-born-the-top-10-jane-austen-screen-hunks",
+        "seendate": "2026-12-02T12:59:30.000Z",
         "domain": "theguardian.com"
       }
     ],
     "f1": [
       {
-        "title": "Toto Wolff has “not a lot of sympathy” for Cadillac shareholders “flipping the entry”",
-        "summary": "Fresh off watching Mercedes dominate the 2026 Qatar Grand Prix with a 1–2 finish, Toto Wolff turned his fire toward an off-track saga threatening to reopen Formula 1’s bitterest expansion debate: reports that Cadillac F1’s controlling investors are already exploring a sale.Asked after Sunday’s race at Losail whether talks of a share sale and Cadillac’s delayed in-house engine program ...<a class='more' h",
+        "title": "Red Bull to use Abu Dhabi GP as key indicator for F1 2027 development",
+        "summary": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign.The 2026 season finishes this weekend and it’s been rather positive for Red Bull, which is on course to finish third after recovering from a slow start with its Baku upgrade in September.Red Bull has won four ...<a class='more' hre",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-01T11:00:03.000Z",
+        "url": "https://www.motorsport.com/f1/news/red-bull-to-use-abu-dhabi-gp-as-important-indicator-for-f1-2027-development/10879875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-02T16:57:30.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Liam Lawson apologises for \"rude\" clash with Arvid Lindblad in Qatar GP",
-        "summary": "Liam Lawson apologised for the lap-one clash with his Racing Bulls Formula 1 team-mate Arvid Lindblad at the Qatar Grand Prix.Lindblad started eighth with Lawson in 10th at Lusail on Sunday but the former dropped behind Ferrari’s Lewis Hamilton at Turn 1, leaving him vulnerable to an attack from the Kiwi.Lawson made his move for ninth approaching the second corner, but not being fully on ...<a class=",
+        "title": "Five things to look out for at F1's Abu Dhabi GP",
+        "summary": "One of the longest seasons in Formula 1 history is finally drawing to a close this weekend with the Abu Dhabi Grand Prix acting as round 23 for 2026.That makes it the second-longest campaign after 2024 and 2025 (both 24 grands prix) with Yas Marina Circuit hosting every season finale since its introduction in 2009.But unlike last year when Max Verstappen, Oscar Piastri and eventual ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-01T09:20:34.000Z",
+        "url": "https://www.motorsport.com/f1/news/five-things-to-look-out-for-at-f1s-abu-dhabi-gp/10879931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-02T16:05:06.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
-        "summary": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares, one year into its F1 tenure, is \"exactly what we didn't want\" when F1 accepted an 11th expansion team, calling the team \"all show, no substance\".Cadillac finally made its long-awaited F1 debut this year following a protracted entry process, in which Toto Wolff and others F1 stakeholders were sceptical of the ...<a class='more'",
+        "title": "Official: Max Verstappen to race in Daytona 24 Hours with surprise Mercedes team",
+        "summary": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027.The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Motorsport.com asked him about a visit to Daytona ahead of that grand prix.Verstappen indicated that he was exploring the possibility of adding ...<a class='",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-11-30T14:59:35.000Z",
+        "url": "https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-02T15:04:51.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Fernando Alonso: Dakar challenger \"more robust\" than Aston Martin F1 car",
-        "summary": "Fernando Alonso was once again complaining following the Qatar Grand Prix as he joked that his upcoming Dakar challenger is “more robust” than his Aston Martin Formula 1 car. The world champion retired after 34 of the scheduled 57 laps in Sunday’s race at Lusail International Circuit thanks to a battery issue in his Honda power unit.It continued a season plagued with problems ...<a class='more' href=",
+        "title": "Will Kimi Antonelli and Max Verstappen form an F1 dream team on the Nordschleife? \"Why not\"",
+        "summary": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours.Antonelli revealed he and Verstappen, with whom he entertains cordial relations, had been discussing plans to contest the endurance classic together, with Verstappen making his debut in the 2026 edition aboard a Mercedes GT3 car.Antonelli also ...<a class",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/fernando-alonso-dakar-challenger-more-robust-than-aston-martin-f1-car/10879411/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-11-30T14:23:45.000Z",
+        "url": "https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-02T12:57:23.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Viral F1 yacht video captures ultimate luxury Abu Dhabi GP experience: \"Legend living the life\"",
-        "summary": "Formula 1 fans have been left questioning their life choices after a 12-second clip of someone watching the championship from a superyacht at Abu Dhabi's Yas Marina went viral.The reel was posted on Instagram by Jonny Dodge, who runs yacht and private jet charter companies and has more than 500,000 followers, with the caption: \"When I say I'm watching F1 on TV this is what I mean.\"The ...<a class='mo",
+        "title": "The one thing Max Verstappen and Red Bull want to understand about Mercedes' dominance",
+        "summary": "After four victories in the past six rounds, the Red Bull Formula 1 team had something of a reality check at the Qatar Grand Prix.Max Verstappen acknowledged as much during his Dutch media session in the paddock, but said that in a sense it was actually a good thing for Red Bull.According to him, it could be positive heading into 2027 because everyone within the team now realises that Red ...<a class",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/viral-f1-yacht-video-captures-ultimate-luxury-abu-dhabi-gp-experience-legend-living-the-life/10879464/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-11-30T14:21:05.000Z",
+        "url": "https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-02T10:49:59.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "Next-gen GeForce cards flicker into view – leaker suggests plans are afoot for RTX Rubin",
-        "summary": "It's not much, but it's all we've got.",
+        "title": "If you can read this text, you aren’t an AI",
+        "summary": "A team has developed a font that makes it harder for AI to scrape your text.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/graphics-cards/next-gen-geforce-cards-flicker-into-view-leaker-suggests-plans-are-afoot-for-rtx-rubin/",
-        "seendate": "2026-12-01T11:11:26.000Z",
+        "url": "https://www.pcgamer.com/hardware/if-you-can-read-this-text-you-arent-an-ai/",
+        "seendate": "2026-12-02T17:22:11.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "The only Steam Deck dock you'll ever need is a very reasonable $22 today",
-        "summary": "If you've only been using your Steam Deck as a handheld, you're missing out.",
+        "title": "Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade",
+        "summary": "The dhampir ain't dead yet.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/the-only-steam-deck-dock-youll-ever-need-is-a-very-reasonable-usd22-today/",
-        "seendate": "2026-11-30T23:26:14.000Z",
+        "url": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
+        "seendate": "2026-12-02T17:15:16.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
-        "summary": "Improvements enabling Steam to deal with the deluge will hopefully be in place in time for the June 2027 event.",
+        "title": "Epic gets Fortnite’s anti-cheat working on Linux, but gets passive aggressive with Valve over SteamOS",
+        "summary": "You can't yet enter tournaments on Linux, though, which I'm sure is devastating.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
-        "seendate": "2026-11-30T23:20:43.000Z",
+        "url": "https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/",
+        "seendate": "2026-12-02T16:08:12.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
-        "summary": "GTA 6 is breaking records everywhere.",
+        "title": "6 years and 1 Xbox divorce later, State of Decay 3 has an early access release date",
+        "summary": "We've all been through a lot.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
-        "seendate": "2026-11-30T23:10:15.000Z",
+        "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
+        "seendate": "2026-12-02T15:55:56.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'",
-        "summary": "That means pooping and peeing, for the kids at home.",
+        "title": "New Steam Frame OS update packs in 48 improvements as Valve's VR headset just keep getting better and better",
+        "summary": "Yes, I counted them.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well/",
-        "seendate": "2026-11-30T21:41:10.000Z",
+        "url": "https://www.pcgamer.com/hardware/vr-hardware/new-steam-frame-os-update-packs-in-48-improvements-as-valves-vr-headset-just-keep-getting-better-and-better/",
+        "seendate": "2026-12-02T15:37:09.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
       {
-        "title": "Anthropic says it has cracked form of advanced data protection encryption",
-        "summary": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threatWhat is Anthropic’s encryption breakthrough and how will it affect data security?Anthropic has said it has discovered a way to break a powerful f",
+        "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+        "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcomeOpenAI’s frontier model has cracked the most difficult cyber-challenge ever set by the UK’s AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set.In the latest leap forward in AI’s capacity to mount sophisticated attacks, GPT",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-        "seendate": "2026-12-01T00:00:21.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+        "seendate": "2026-12-01T18:07:21.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Jensen Huang faces questioning by House leaders over affair with alleged Chinese spy",
-        "summary": "After revelations of his affair with former Megaspeed CEO Alice Huang, concerns that the chips Nvidia designs may have been intercepted by ChinaJensen Huang, the CEO of Nvidia, is set to appear before two congressional committees on Tuesday in a closed-door session. The chief executive’s visit to Washington DC comes after revelations that he had a romantic affair with an alleged Chinese spy, raising concern",
+        "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
+        "summary": "One of the company’s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company’s artificial intelligence models had cracked an advanced form of encryption, the process that pro",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-        "seendate": "2026-12-01T10:00:20.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
+        "seendate": "2026-12-02T15:00:34.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
-        "summary": "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checksAI is reaching a tipping point where it could soon create “significant harm”, the prime minister has warned, after his own advisers predicted the technology was about to outstrip human control. Andy Burnham’s comments came as it emerged a cyber-attack that brought down parts of the UK welfare sy",
+        "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+        "summary": "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and waterBritons should consider having two bank accounts to protect themselves against the risk of cyber-attacks and AI-related disruption, a minister has said.Hard on the heels of government <a href=\"https://www.theguardian.com/politics/2026/oct/22/britain-prepare-infrastructure-attacks-ho",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
-        "seendate": "2026-11-30T19:44:56.000Z",
+        "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+        "seendate": "2026-12-02T15:27:49.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Benefits recipients warned about fraud risk amid DWP hack",
-        "summary": "Department tells welfare claimants to remain vigilant, with online benefits systems offline for a fourth dayTell us: have you been affected by the DWP hack?Millions of welfare claimants have been placed on alert for fraudsters after a major hack left the government’s",
+        "title": "We finally got inside a datacentre. Here’s what’s happening – video",
+        "summary": "John Harris and John Domokos go even deeper into the political war over datacentres. They spend time with the pressure group that wants to call time on the&nbsp;ever-growing number in Slough, Britain's&nbsp;datacentre capital – and manage to actually get inside one, among the gleaming modernity of Docklands, in east London. They then return to Scotland, for the country's first national anti-datacentre protest. 'It",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack",
-        "seendate": "2026-11-30T14:38:01.000Z",
+        "url": "https://www.theguardian.com/commentisfree/video/2026/dec/02/we-finally-got-inside-a-datacentre-heres-whats-happening-video",
+        "seendate": "2026-12-02T12:22:57.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
-        "summary": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topicsJensen Huang, the recently reinstated CEO of Nvidia, is set to face questions from lawmakers this week about his ties to a woman who is suspected of being a Chinese intelli",
+        "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+        "summary": "Allegations Nvidia’s chips have been continually diverted to China have rocked the AI industry and sent global stock markets reelingOn Tuesday Jensen Huang, the CEO of Nvidia, testified before US lawmakers over allegations that his firm’s advanced computing chips were diverted to China in",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
-        "seendate": "2026-11-30T11:00:58.000Z",
+        "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+        "seendate": "2026-12-02T00:50:46.000Z",
         "domain": "theguardian.com"
       }
     ],
     "climate": [
       {
-        "title": "Halter rolls out Mav AI across 2 , 000 New Zealand dairy farms",
-        "summary": "Halter has deployed its Mav AI system to 2,000 New Zealand dairy farms, using aggregated historical data to optimise operations without selling farmer information.",
-        "source": "pravdareport.com",
-        "url": "https://pravdareport.com/news/world/175012-halter-mav-dairy-ai-deployment/",
-        "seendate": "20261201T063000Z",
-        "domain": "pravdareport.com"
+        "title": "LA28 Olympics organizers face blowback over fossil fuel sponsorship",
+        "summary": "Association with oil company Phillips 66 prompts county sustainability officer to quit advisory groupThe Los Angeles Olympic organizing committee’s decision to welcome a fossil fuel company as a sponsor of the 2028 Games has sparked internal blowback and the resignation of one of its grant-making advisers.Los Angeles county’s chief sustainability officer, Rita Kampalath, resigned last week from her r",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/02/la28-olympics-fossil-fuel-sponsorship",
+        "seendate": "2026-12-02T14:00:33.000Z",
+        "domain": "theguardian.com"
       },
       {
-        "title": "Fire marshal determines Block Island department store fire was accidental",
-        "summary": "Rhode Island officials say a faulty exterior light connection sparked the Thanksgiving Day fire at Block Island’s Star Department Store. With ferries halted, 10 mainland firefighters flew in amid wind and rain.",
-        "source": "turnto10.com",
-        "url": "https://turnto10.com/news/local/fire-marshal-determines-block-island-department-store-fire-was-accidental",
-        "seendate": "20261201T063000Z",
-        "domain": "turnto10.com"
+        "title": "Trump, who has mocked threat of rising seas, now wants a sea wall – for a golf course",
+        "summary": "Administration says new $304m wall is required at golf course he is pushing to redevelop in Washington DCDonald Trump has routinely dismissed or mocked the threat posed by the seas rising due to the climate crisis. But the US president has been forced to quietly acknowledge that sea level rise is menacing something close to his heart – golf courses.Trump has shared his dismay on social media that a s",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
+        "seendate": "2026-12-02T13:46:39.000Z",
+        "domain": "theguardian.com"
       },
       {
-        "title": "Air New Zealand to provide free Starlink Wi - Fi on domestic jets from early 2027",
-        "summary": "Air New Zealand will introduce complimentary Starlink-powered Wi-Fi on domestic jet services in early 2027, removing the previous cost for in-flight internet access",
-        "source": "pravdareport.com",
-        "url": "https://pravdareport.com/news/world/175010-air-new-zealand-free-domestic-starlink-wifi/",
-        "seendate": "20261201T063000Z",
-        "domain": "pravdareport.com"
+        "title": "Scenic California coastal road to be pushed inland before it’s swallowed by rising Pacific",
+        "summary": "Section of picturesque West Cliff Drive Road in Santa Cruz to be moved by 60ft in ‘managed retreat’ as sea levels riseThe city of Santa Cruz is pushing forward with a plan to move a 600ft section of a scenic coastal road before the Pacific Ocean swallows it, marking an uncommon case of California authorities abandoning a sliver of valuable coastline as sea levels rise.Earlier this month, the Californ",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/02/california-coastal-road-santa-cruz-pacific",
+        "seendate": "2026-12-02T13:00:31.000Z",
+        "domain": "theguardian.com"
       },
       {
-        "title": "£3 , 000 jobs grant aims to get Essex youth into work",
-        "summary": "Businesses are urged to help young people into work through £3,000 grants and fully funded six-month jobs under government schemes.",
-        "source": "gazette-news.co.uk",
-        "url": "https://www.gazette-news.co.uk/news/26769001.3-000-jobs-grant-aims-get-essex-youth-work/",
-        "seendate": "20261201T063000Z",
-        "domain": "gazette-news.co.uk"
+        "title": "One person missing and many others rescued as powerful storm hits southern California",
+        "summary": "Firefighters rescue several people trapped by rising waters as torrential downpour sparks flash floods across LA regionAn older man was missing and feared dead, and multiple people were rescued from flood waters, as a massive rainstorm pounded the Los Angeles region with torrential downpours that turned city streets into rivers.The National Weather Service (NWS) designated the region – which is home",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+        "seendate": "2026-12-02T06:45:21.000Z",
+        "domain": "theguardian.com"
       },
       {
-        "title": "NASA to retire 27 - year - old Terra satellite whose data supported environmental research in Africa",
-        "summary": "NASA is preparing to end the science mission of its Terra satellite on December 1, 2026, closing a nearly 27-year Earth-observation programme whose data have supported environmental and climate res…",
-        "source": "theheraldghana.com",
-        "url": "https://theheraldghana.com/nasa-to-retire-27-year-old-terra-satellite-whose-data-supported-environmental-research-in-africa/",
-        "seendate": "20261201T063000Z",
-        "domain": "theheraldghana.com"
+        "title": "US House votes to pass sweeping reforms of federal permitting rules",
+        "summary": "Legislation will narrow environmental and legal reviews to speed up big energy and infrastructure projectsThe US ⁠House of Representatives has voted to pass legislation that will create the most sweeping reforms of federal permitting rules for big energy and infrastructure facilities in decades, narrowing environmental and legal reviews to speed up projects.The bill, known as the Bipartisan American",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill",
+        "seendate": "2026-12-02T00:27:09.000Z",
+        "domain": "theguardian.com"
       }
     ],
     "science": [
+      {
+        "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
+        "summary": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to comeAstronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope.The record-breaking mission studied 2.8bn stars and other celestial objects in",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
+        "seendate": "2026-12-02T09:00:26.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
         "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a yearThousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary cancer they have, under what health bosses said was the world’s first national programme.NHS bosses say England is the first country to introduce routine genomic liqui",
@@ -412,14 +420,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
         "seendate": "2026-11-29T17:25:14.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
-        "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into spaceEuropean leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme.Ministers will meet in Rome on 15 December to decide whether to give the green light to a programme that will ultimately cost €10bn (£8.4bn) and aim to cut Europe’s dependence o",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
-        "seendate": "2026-11-29T07:00:03.000Z",
         "domain": "theguardian.com"
       }
     ]
