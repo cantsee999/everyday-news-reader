@@ -1,5 +1,5 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-05T03:56:27.999Z",
+  "generatedAt": "2026-12-06T03:35:34.668Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
@@ -88,6 +88,14 @@ window.NEWS_CACHE = {
     ],
     "economy": [
       {
+        "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+        "summary": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger. When the artificial intelligence (AI) billionaire Jensen Huang made a surprise appearance this week at an Nvi",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+        "seendate": "2026-12-05T10:00:24.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
         "summary": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobsThe US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment rate ticked down slightly to 4.0%, according to new data published on Friday.The labor department also revised dow",
         "source": "theguardian.com",
@@ -118,17 +126,33 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-federal-communications-commission",
         "seendate": "2026-12-04T12:00:51.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Cable channel MS Now reaches last-minute labor deal, avoiding potential strike",
-        "summary": "Zohran Mamdani had joined with network’s biggest stars in pushing Versant Media management to come to agreementThe union representing about 300 writers, producers, bookers and other editorial staffers at the cable network MS Now reached a labor agreement with management late on Thursday night, narrowly avoiding a potential employee action.The contract had been scheduled to expire at the end of the da",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/media/2026/dec/04/ms-now-reaches-deal-avoiding-employee-strike-zohran-mamdani",
-        "seendate": "2026-12-04T15:37:27.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "literature": [
+      {
+        "title": "The best books of 2026",
+        "summary": "Unmissable novels from M John Harrison, Marlon James and Emma Cline. Plus standout biographies of James Baldwin, Barbara Cartland and Alexander the Great - our critics choose the best books of 2026Tell us your favourite book of the year hereThe Guardian’s fiction editor picks the high",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
+        "seendate": "2026-12-05T09:00:22.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Tell us: what are your books of the year?",
+        "summary": "Guardian critics have revealed their favourite books published in 2026. Now, we want to hear about your highlights of the yearThis week, the Guardian unveiled its books of the year. You can browse through the critics’ picks for each category here:Fiction<a href=\"https://www.theguardian.com/books/2026/dec/01/th",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/05/tell-us-what-are-your-books-of-the-year",
+        "seendate": "2026-12-05T09:00:22.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The best fiction of 2026",
+        "summary": "The Guardian’s fiction editor picks the highlights of the year, from Emma Cline’s bravura Switzy and Luke Kennard’s laugh-out-loud Black Bag to M John Harrison’s brilliantly strange Booker-winner The End of EverythingIn a year dominated by anxieties over the effects of AI, with literary prizes hit by accusations of AI use and anger mounting over writers’ work being used for machine learning, Ben Lerner’s <s",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/05/the-best-fiction-of-2026",
+        "seendate": "2026-12-05T09:00:21.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "French author Michel Houellebecq’s forthcoming novel suspended after rape allegations",
         "summary": "The writer was named alongside the actor Gérard Depardieu in a police investigation into an alleged gang rape on a film setFrench author Michel Houellebecq’s forthcoming novel has been suspended, his publisher has confirmed, after he was named alongside the actor Gérard Depardieu in a poli",
@@ -143,30 +167,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/books/2026/dec/04/the-best-and-thrillers-of-2026",
         "seendate": "2026-12-04T16:00:01.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "The best memoirs and biographies of 2026",
-        "summary": "The politics and passions of James Baldwin and John Berger; Michael Gambon, Dustin Hoffman and Sylvester Stallone on acting; plus Naz Shah and Gisèle Pelicot on finding courage in the darkest of daysIt’s been a year for heavyweight biographies, with the lives of 20th-century writers and thinkers coming in for special attention. Drawing on new archival material including letters and journals, Nicholas Boggs’",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/04/the-best-memoirs-and-biographies-of-2026",
-        "seendate": "2026-12-04T07:00:39.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Five of the best sports books of 2026",
-        "summary": "Remarkable stories of hardship and overcoming in the worlds of football, cricket and athleticsThis Is Not About Running Mary Cain (Mariner) So many books on sport are about what it gives us. So few are a",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/04/five-of-the-best-sports-books-of-2026",
-        "seendate": "2026-12-04T12:00:52.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Vigil by George Saunders audiobook review – darkly comic tale of an oil tycoon’s reckoning",
-        "summary": "Spirited performances breathe life into this moral fable of a dying climate change denier, who takes stock of the damage he has wrought in his lifetimeVigil opens dramatically with a figure “plummeting” from the sky towards a grand house, with a fountain featuring a golden statue of a dog carrying a duck – “Someone must have really loved that dog.” The figure crash-lands into the asphalt with “my rear in th",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/03/vigil-by-george-saunders-audiobook-review-darkly-comic-tale-of-an-oil-tycoons-reckoning",
-        "seendate": "2026-12-03T15:00:18.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -214,128 +214,128 @@ window.NEWS_CACHE = {
     ],
     "f1": [
       {
-        "title": "Bradley Lord flags Mercedes Abu Dhabi mystery after Qatar success",
-        "summary": "Six days after dominating under the Losail floodlights, Mercedes ran straight into a wall at Yas Marina.In Friday evening’s second practice for the 2026 Abu Dhabi Grand Prix, Lando Norris set the benchmark at 1m25.178s for McLaren, edging Red Bull’s Max Verstappen by 0.141 seconds. Best of the newly crowned World Champions was George Russell in third - 0.592s off Norris - while champion ...<a class='more",
+        "title": "Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's approval",
+        "summary": "New Zealand drifter 'Mad Mike' Whiddett has revealed the livery of his long-awaited rotary-powered Formula 1 drift car, and Racing Bulls driver Liam Lawson has given it his seal of approval.The car, named FORM1DABUL, is built around a 1986 March 87P chassis. The March 87P started life as a Formula 3000 design and became the first car Leyton House raced in F1, in 1987.Whiddett has spent the ...<a clas",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-04T22:53:16.000Z",
+        "url": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-05T18:35:02.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Fred Vasseur warns Mercedes: George Russell won’t “accept to stay behind” Kimi Antonelli",
-        "summary": "After months of fielding awkward questions about Lewis Hamilton and Charles Leclerc trading carbon fibre, Fred Vasseur decided Friday was a good time to remind Mercedes that no title-contending garage stays peaceful for long.Seated directly beside Silver Arrows chief Toto Wolff during the FIA Team Representatives press conference at Yas Marina, Ferrari’s boss was asked what managing two ...<a class='more",
+        "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
+        "summary": "Much like the glamorous Monaco Grand Prix, the Abu Dhabi Grand Prix offers some very lucky and affluent fans the opportunity to watch the race from on board a yacht.Six private charter yachts have taken up berths for this weekend's Formula 1 season finale at the Yas Marina Circuit.The prices below are each yacht's listed weekly charter rate for the October to April winter season, before ...<a class='",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/fred-vasseur-warns-mercedes-george-russell-wont-accept-to-stay-behind-kimi-antonelli/10880463/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-04T22:46:36.000Z",
+        "url": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-05T18:00:04.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Toto Wolff jokes Stefano Domenicali “needs to pay” for missing F1 team bosses’ dinner",
-        "summary": "Formula 1’s drivers already had their traditional end-of-season dinner in Abu Dhabi on Thursday night, leaving the paddock’s team principals wondering when they get their turn - and making it clear who should reach for his wallet.During Friday’s FIA Team Representatives press conference at Yas Marina, alongside Ferrari’s Fred Vasseur and Aston Martin’s Pedro de la Rosa, Mercedes team ...<a class='more' h",
+        "title": "McLaren \"flattered itself\" with practice pace, not surprised by Abu Dhabi GP qualifying deficit",
+        "summary": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's constructors' championship.Lando Norris had gone fastest in Friday's second practice session and did likewise in FP3, but McLaren didn't find the expected progression through qualifying and ...<a clas",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/toto-wolff-stefano-domenicali-needs-to-pay-for-missing-f1-team-bosses-dinner/10880446/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-04T22:02:50.000Z",
+        "url": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-05T17:57:25.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "\"Half a second off\" – Mercedes puzzled by lack of pace in Abu Dhabi after Qatar dominance",
-        "summary": "It was the biggest question in the Formula 1 paddock in Qatar on Sunday evening: how much of Mercedes’ dominant display in Lusail was track-specific, and how much suggests that the Silver Arrows have genuinely unlocked something with their recent upgrades?After the race, nobody really knew the answer to those questions, not even Mercedes team principal Toto Wolff. It explains why the ...<a class='more' h",
+        "title": "Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies",
+        "summary": "Gabriel Bortoleto has explained his frustration at his early exit during Abu Dhabi Grand Prix qualifying due to a mechanical failure with his Audi Formula 1 car.The Brazilian was on his first timed lap in Q2 at the Yas Marina circuit when he was ordered to stop his car on track due to a suspected hydraulics leak, forcing him out of qualifying on the spot.Audi is investigating the issue ...<a class='m",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/half-a-second-off-mercedes-puzzled-by-lack-of-pace-in-abu-dhabi-after-qatar-dominance/10880537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-04T18:59:20.000Z",
+        "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-05T17:11:35.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Pit-limiter mishap caused Lance Stroll’s “hairy moment” with Oscar Piastri",
-        "summary": "In an otherwise uneventful Formula 1 practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon.The Canadian complained over the team radio about an issue with his throttle pedal and the Honda power unit, before Oscar Piastri only narrowly managed to avoid him after Turn 2.Piastri wanted to pass the extremely slow-moving Aston Martin on the right ...<a class",
+        "title": "Lewis Hamilton: Ferrari's simulations are \"miles off\" every F1 weekend",
+        "summary": "Ferrari has little left to fight for during the final weekend of this Formula 1 season, with second place in the constructors’ championship already secured.However, the Scuderia largely looked like the fourth-fastest team during free practice at Yas Marina Circuit.While McLaren, Red Bull and Mercedes all showed flashes of pace, Ferrari never really looked like a serious contender for ...<a class='mor",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880512/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-04T16:43:31.000Z",
+        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-05T17:03:08.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
-        "summary": "Something called \"Soul\" will supposedly put all of our lives on a new trajectory.",
+        "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+        "summary": "Which will make the people who hate Pierre happy.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-        "seendate": "2026-12-05T00:41:02.000Z",
+        "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+        "seendate": "2026-12-06T02:39:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
-        "summary": "Stephen Gillett is taking over Twitch in January, and some users have concerns about where the company is headed.",
+        "title": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
+        "summary": "This is like the burning of the Library of Alexandria, to me.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
-        "seendate": "2026-12-04T23:38:18.000Z",
+        "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
+        "seendate": "2026-12-05T18:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-        "summary": "A government filing says PlayerUnknown Productions had been looking for new financial backers since early 2025, but had come up empty.",
+        "title": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
+        "summary": "This is going on my cozy gaming bingo card for next year.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-        "seendate": "2026-12-04T22:13:26.000Z",
+        "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
+        "seendate": "2026-12-05T17:35:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
-        "summary": "\"There's a lot of responsibility to making a really good Meltagun.\"",
+        "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
+        "summary": "The lead writer left Rockstar right before the pandemic, but his sensibility lives on in his comics.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
-        "seendate": "2026-12-04T19:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
+        "seendate": "2026-12-05T17:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
-        "summary": "\"Allies hit by your Neural Whip are gently encouraged.\"",
+        "title": "The great RPG debate: Should we give crafting in RPGs the boot?",
+        "summary": "Or is crafting a +1 longsword a critical part of the adventure?",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-        "seendate": "2026-12-04T19:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
+        "seendate": "2026-12-05T16:00:00.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
       {
-        "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
-        "summary": "As protests against the technology grow around the globe, here are some of the options for curbing its developmentProtesters will lead a “march against the machines” in London on Saturday as concerns mount over the impact of powerful AI systems. AI is a contentious political issue and voters a",
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+        "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agencyWhy has MI6 chief issued warnings about Russian AI cyber-attacks?The head of Britain’s foreign intelligence agency has warned of th",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
-        "seendate": "2026-12-04T14:47:55.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+        "seendate": "2026-12-05T13:49:14.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
-        "summary": "The UK’s datacentre pipeline is the biggest in Europe and could consume 153TWh of electricity each year, analysis findsPlans to build 140 datacentres in the UK could leave the sector using more than half the electricity used by the whole country in 2025, an investigation has found.The UK’s datacentre pipeline is the biggest in Europe, the Guardian and <a href=\"https://www.source-material.org/uk-data-",
+        "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+        "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentresA rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming together to press",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
-        "seendate": "2026-12-04T07:00:38.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+        "seendate": "2026-12-05T15:20:27.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
-        "summary": "Republicans and Democrats alike pledge more scrutiny of Nvidia CEO after grilling of tech billionaireUS politics – follow liveTop Democrats warned that Thursday’s high-profile grilling of Jensen Huang w",
+        "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+        "summary": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago‘I often recommend this to my patients,” says&nbsp;Dr&nbsp;Emma, offering me a jar of expensive-looking dietary supplements and smiling. “If&nbsp;you’re struggling, this could help.” Dr Emma looks great – middle-aged, like me, but, even wearing scrubs and on a hospital ward, she’s glowing an",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
-        "seendate": "2026-12-03T22:58:59.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+        "seendate": "2026-12-05T12:00:27.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-        "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPOOpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks.The company has struggled to increase its sales since September and is lagging behind targets for the final three months o",
+        "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+        "summary": "Minister has persuaded Andy Burnham to engage with how the technology can reshape governmentKanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he read something that stopped him in his tracks.As he made his way from Heathrow to the first in a series of constituency events across the country, the AI minister read a report from the",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-        "seendate": "2026-12-04T12:01:26.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+        "seendate": "2026-12-04T18:12:21.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
-        "summary": "US intelligence agencies and tech giants urgently called for switch to advanced encryption, rattling investors‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryptionBitcoin slumped n",
+        "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
+        "summary": "Lawmakers release transcript of their questioning CEO on Nvidia’s business dealings and his affair with a woman suspected of being a Chinese spyNvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his company’s operations and his affair with a suspected spy from",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings",
-        "seendate": "2026-12-03T16:52:27.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+        "seendate": "2026-12-05T01:35:10.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -383,6 +383,22 @@ window.NEWS_CACHE = {
     ],
     "science": [
       {
+        "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+        "summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupationThe German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said.For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+        "seendate": "2026-12-05T14:07:48.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "26.2 miles, 250 miles above Earth: Nasa astronaut to run marathon in space",
+        "summary": "Anil Menon, who flew to international space station in July, to run St Jude Memphis marathon on station’s treadmill A Nasa astronaut is preparing to run Saturday’s St Jude Memphis marathon – while orbiting 250 miles above Earth on the International Space Station.Anil Menon, who flew to the outpost in July, has been training for the 26.2-mile (42k",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space",
+        "seendate": "2026-12-04T19:43:56.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Why are we shy, and can we change? - video",
         "summary": "As Christmas party season approaches, the shy among us may be dreading the intense pressure to socialise at drinks, dinners and secret Santa swaps. It got the Science Weekly team thinking, what is shyness? And is it something you can overcome? Madeleine Finlay explains what she has discovered about shyness to co-host and science editor Ian Sample, with help from Louis A Schmidt, professor in the department of psyc",
         "source": "theguardian.com",
@@ -404,22 +420,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/books/2026/dec/03/the-best-science-tech-and-nature-books-of-2026",
         "seendate": "2026-12-03T07:00:44.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Lightning strikes could increase 140% as world heats up, study finds",
-        "summary": "New forecast says global incidence of cloud-to-ground lightning could soar by end of centuryAs the world heats up, lightning could strike more than twice as often, a study has revealed. The new numbers far outstrip previous estimates and indicate that we could face a significant increase by the end of this century in the risks of wildfires, damage to infrastructure, and people being struck by lightning.",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study",
-        "seendate": "2026-12-03T06:00:42.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
-        "summary": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to comeAstronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope.The record-breaking mission studied 2.8bn stars and other celestial objects in",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
-        "seendate": "2026-12-02T09:00:26.000Z",
         "domain": "theguardian.com"
       }
     ]
