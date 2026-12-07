@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:35:34.668Z",
+  "generatedAt": "2026-12-07T03:52:28.349Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
@@ -88,6 +88,22 @@
     ],
     "economy": [
       {
+        "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+        "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppersAs the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling from wide-ranging tariffs imposed by the Trump administration on imports.Lynn Potyen, owner of The GameBoard, a specialty tabletop game store in Sheboygan, Wisconsin, sa",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+        "seendate": "2026-12-05T12:00:26.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+        "summary": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FXThe ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years. But those chimes will become less significant as the US stock market embraces round-the-clock trading.From Sunday night",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+        "seendate": "2026-12-06T14:39:33.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
         "summary": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger. When the artificial intelligence (AI) billionaire Jensen Huang made a surprise appearance this week at an Nvi",
         "source": "theguardian.com",
@@ -110,64 +126,48 @@
         "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
         "seendate": "2026-12-04T22:58:14.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "World chess president hit with US fraud suit during $2.5m title match his company sponsors",
-        "summary": "SEC sues Timur Turlov and Freedom Holding for fraudFreedom is major sponsor of World Chess ChampionshipConglomerate denies claims over nearly $4bn in sharesTimur Turlov, the 39-year-old president of chess’s world governing body (Fide), was sued for securities fraud by US regulators on Friday as <a href=\"https://www.theguardian.com/sport/2026/nov/20/world-che",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/sport/2026/dec/04/timur-turlov-world-chess-president-sec-fraud-lawsuit-freedom-holding",
-        "seendate": "2026-12-04T18:34:33.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Is Trump’s hold on the Federal Communications Commission cracking?",
-        "summary": "Republican senator blocked Trump’s commissioner pick as Democrat tells FCC chair to expect aggressive oversight by new CongressIn a divided Congress, the Democratic senator Ben Ray Luján, of New Mexico, took pleasure that it was the retiring Republican senator Thom Tillis who placed the determinative hold on <a href=\"https://www.theguardian.com/u",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-federal-communications-commission",
-        "seendate": "2026-12-04T12:00:51.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "literature": [
       {
-        "title": "The best books of 2026",
-        "summary": "Unmissable novels from M John Harrison, Marlon James and Emma Cline. Plus standout biographies of James Baldwin, Barbara Cartland and Alexander the Great - our critics choose the best books of 2026Tell us your favourite book of the year hereThe Guardian’s fiction editor picks the high",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
-        "seendate": "2026-12-05T09:00:22.000Z",
-        "domain": "theguardian.com"
+        "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
+        "summary": "Sue Sisley is using a hallucinogenic mushroom called Jedi Mind Fuck to break through the bureaucracy.",
+        "source": "reason.com",
+        "url": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms/",
+        "seendate": "20261206T160000Z",
+        "domain": "reason.com"
       },
       {
-        "title": "Tell us: what are your books of the year?",
-        "summary": "Guardian critics have revealed their favourite books published in 2026. Now, we want to hear about your highlights of the yearThis week, the Guardian unveiled its books of the year. You can browse through the critics’ picks for each category here:Fiction<a href=\"https://www.theguardian.com/books/2026/dec/01/th",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/05/tell-us-what-are-your-books-of-the-year",
-        "seendate": "2026-12-05T09:00:22.000Z",
-        "domain": "theguardian.com"
+        "title": "Ex - ISIS fighter rebuilds his life in the U . S . Supporters say he deserves second chance",
+        "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
+        "source": "wypr.org",
+        "url": "https://www.wypr.org/2026-12-06/ex-isis-fighter-rebuilds-his-life-in-the-u-s-supporters-say-he-deserves-second-chance",
+        "seendate": "20261206T160000Z",
+        "domain": "wypr.org"
       },
       {
-        "title": "The best fiction of 2026",
-        "summary": "The Guardian’s fiction editor picks the highlights of the year, from Emma Cline’s bravura Switzy and Luke Kennard’s laugh-out-loud Black Bag to M John Harrison’s brilliantly strange Booker-winner The End of EverythingIn a year dominated by anxieties over the effects of AI, with literary prizes hit by accusations of AI use and anger mounting over writers’ work being used for machine learning, Ben Lerner’s <s",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/05/the-best-fiction-of-2026",
-        "seendate": "2026-12-05T09:00:21.000Z",
-        "domain": "theguardian.com"
+        "title": "SNL Called Out Cheap Amazon Christmas Gifts In Another Hilarious Fake Commercial",
+        "summary": "After the success of Sister, they went back to the fake commercial well.",
+        "source": "cinemablend.com",
+        "url": "https://www.cinemablend.com/television/snl-cheap-amazon-gifts-fake-commercial",
+        "seendate": "20261206T160000Z",
+        "domain": "cinemablend.com"
       },
       {
-        "title": "French author Michel Houellebecq’s forthcoming novel suspended after rape allegations",
-        "summary": "The writer was named alongside the actor Gérard Depardieu in a police investigation into an alleged gang rape on a film setFrench author Michel Houellebecq’s forthcoming novel has been suspended, his publisher has confirmed, after he was named alongside the actor Gérard Depardieu in a poli",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/04/french-author-michel-houellebecq-forthcoming-novel-suspended-rape-allegations",
-        "seendate": "2026-12-04T18:24:29.000Z",
-        "domain": "theguardian.com"
+        "title": "Use This 5 - Word Phrase to Assert Yourself When Interrupted",
+        "summary": "Five calm words can take the floor back without starting a fight.",
+        "source": "aol.com",
+        "url": "https://www.aol.com/articles/5-word-phrase-assert-yourself-110500000.html",
+        "seendate": "20261206T160000Z",
+        "domain": "aol.com"
       },
       {
-        "title": "The best crime and thrillers of 2026",
-        "summary": "Murder solved through crossword clues; new adventures for Miss Marple, James Bond and George Smiley; a thrilling debut set in 1970s Glasgow and moreFreida McFadden’s reign has continued unabated this year; she was the UK’s bestselling novelist in 2025 (Richard Osman sold the most copies of an individual title, <a href=\"https://www.guardianbookshop.com/the-impossible-fortune-9780241743980/?utm_source",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/04/the-best-and-thrillers-of-2026",
-        "seendate": "2026-12-04T16:00:01.000Z",
-        "domain": "theguardian.com"
+        "title": "UAE Business : Gitex Dubai summit to focus on AI race , infrastructure and global security",
+        "summary": "itex Global 2026 will open in Dubai tomorrow (December 7)",
+        "source": "gdnonline.com",
+        "url": "https://www.gdnonline.com:443/Details/1415018",
+        "seendate": "20261206T160000Z",
+        "domain": "gdnonline.com"
       }
     ],
     "entertainment": [
@@ -214,96 +214,96 @@
     ],
     "f1": [
       {
-        "title": "Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's approval",
-        "summary": "New Zealand drifter 'Mad Mike' Whiddett has revealed the livery of his long-awaited rotary-powered Formula 1 drift car, and Racing Bulls driver Liam Lawson has given it his seal of approval.The car, named FORM1DABUL, is built around a 1986 March 87P chassis. The March 87P started life as a Formula 3000 design and became the first car Leyton House raced in F1, in 1987.Whiddett has spent the ...<a clas",
+        "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
+        "summary": "Formula 1’s 11th team has barely completed its pointless debut campaign, yet the paddock is already debating how to fortify the championship’s entry rules.Speaking on Sunday morning at the 2026 Abu Dhabi Grand Prix, McLaren Racing CEO Zak Brown joined Mercedes counterpart Toto Wolff in criticising persistent reports that TWG Global - estimated to hold a 67% stake in Cadillac F1 alongside ...<a class='mor",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-05T18:35:02.000Z",
+        "url": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-06T23:53:18.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
-        "summary": "Much like the glamorous Monaco Grand Prix, the Abu Dhabi Grand Prix offers some very lucky and affluent fans the opportunity to watch the race from on board a yacht.Six private charter yachts have taken up berths for this weekend's Formula 1 season finale at the Yas Marina Circuit.The prices below are each yacht's listed weekly charter rate for the October to April winter season, before ...<a class='",
+        "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+        "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship.Lando Norris’ fourth place, together with Oscar Piastri’s third consecutive podium, was enough to keep McLaren one point ahead of Red Bull, but the outgoing world champion was demoted one position after the race. Norris ...<a class='more' hr",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-05T18:00:04.000Z",
+        "url": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-06T20:23:19.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "McLaren \"flattered itself\" with practice pace, not surprised by Abu Dhabi GP qualifying deficit",
-        "summary": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's constructors' championship.Lando Norris had gone fastest in Friday's second practice session and did likewise in FP3, but McLaren didn't find the expected progression through qualifying and ...<a clas",
+        "title": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\"",
+        "summary": "After an autumn defined by frayed tempers and carbon fibre clashes, Ferrari closed out 2026 on far calmer terms.Lewis Hamilton and Charles Leclerc crossed the line sixth and seventh at Sunday’s Abu Dhabi Grand Prix - separated by 1.248 seconds and 15.802s adrift of race winner Max Verstappen - swapping positions cleanly without a hint of the fireworks that overshadowed their recent ...<a class='more' hre",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-05T17:57:25.000Z",
+        "url": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-06T20:15:32.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies",
-        "summary": "Gabriel Bortoleto has explained his frustration at his early exit during Abu Dhabi Grand Prix qualifying due to a mechanical failure with his Audi Formula 1 car.The Brazilian was on his first timed lap in Q2 at the Yas Marina circuit when he was ordered to stop his car on track due to a suspected hydraulics leak, forcing him out of qualifying on the spot.Audi is investigating the issue ...<a class='m",
+        "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
+        "summary": "While Formula 1 2026's biggest prizes had already been handed out, the Abu Dhabi Grand Prix finale delivered perhaps Yas Marina's finest edition yet to send off a gruelling 23-race campaign with one last bang.The Yas Marina circuit is not known for its scintillating action or deep strategic opportunities, but the recipe was just right for the final race of 2026 thanks to the validity of both ...<a class=",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-05T17:11:35.000Z",
+        "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-06T19:04:46.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Lewis Hamilton: Ferrari's simulations are \"miles off\" every F1 weekend",
-        "summary": "Ferrari has little left to fight for during the final weekend of this Formula 1 season, with second place in the constructors’ championship already secured.However, the Scuderia largely looked like the fourth-fastest team during free practice at Yas Marina Circuit.While McLaren, Red Bull and Mercedes all showed flashes of pace, Ferrari never really looked like a serious contender for ...<a class='mor",
+        "title": "McLaren loses third place in F1 constructors' championship after Lando Norris penalty",
+        "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull.The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give the position back immediately on the penultimate lap of the race, when George Russell positioned his Mercedes W17 ...<a class='mor",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-05T17:03:08.000Z",
+        "url": "https://www.motorsport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-lando-norris-time-penalty/10881105/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-06T17:50:53.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
-        "summary": "Which will make the people who hate Pierre happy.",
+        "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
+        "summary": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
-        "seendate": "2026-12-06T02:39:00.000Z",
+        "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+        "seendate": "2026-12-06T23:17:36.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
-        "summary": "This is like the burning of the Library of Alexandria, to me.",
+        "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+        "summary": "It's a weird time for enjoying games on the personal computer.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
-        "seendate": "2026-12-05T18:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+        "seendate": "2026-12-06T19:39:10.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
-        "summary": "This is going on my cozy gaming bingo card for next year.",
+        "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+        "summary": "Neat.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
-        "seendate": "2026-12-05T17:35:00.000Z",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+        "seendate": "2026-12-06T18:27:58.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
-        "summary": "The lead writer left Rockstar right before the pandemic, but his sensibility lives on in his comics.",
+        "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
+        "summary": "If early access means well-designed updates like this, I'm all for it.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
-        "seendate": "2026-12-05T17:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
+        "seendate": "2026-12-06T16:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "The great RPG debate: Should we give crafting in RPGs the boot?",
-        "summary": "Or is crafting a +1 longsword a critical part of the adventure?",
+        "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+        "summary": "\"We learned a lot about the fundamentals of the engine from System Shock 2.\"",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
-        "seendate": "2026-12-05T16:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+        "seendate": "2026-12-06T15:04:07.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
       {
-        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-        "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agencyWhy has MI6 chief issued warnings about Russian AI cyber-attacks?The head of Britain’s foreign intelligence agency has warned of th",
+        "title": "UK business secretary rejects calls for new law to regulate AI",
+        "summary": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at riskThe business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing.Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British acces",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-        "seendate": "2026-12-05T13:49:14.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+        "seendate": "2026-12-06T10:28:41.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -312,6 +312,14 @@
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
         "seendate": "2026-12-05T15:20:27.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+        "summary": "In a tiny village in Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhereAuchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy. Its estimated population is 635, and it has its own primary school. Though a recently closed chemical works – which <a href=\"https://www.bbc.co.uk/ne",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+        "seendate": "2026-12-06T06:00:48.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -329,55 +337,47 @@
         "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
         "seendate": "2026-12-04T18:12:21.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
-        "summary": "Lawmakers release transcript of their questioning CEO on Nvidia’s business dealings and his affair with a woman suspected of being a Chinese spyNvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his company’s operations and his affair with a suspected spy from",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
-        "seendate": "2026-12-05T01:35:10.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+        "summary": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern USNearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US, leaving widespread destruction and thousands without power.A violent night of severe storms and tornadoes across the Great Plains and",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
+        "seendate": "2026-12-06T21:51:43.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US – video",
+        "summary": "Aerial footage shows the destruction wreaked upon the small city of Siloam Springs in Arkansas after a tornado ripped through it, devastating much of the town and injuring several residents. Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US. A tornado cloud was also captured on video passing through Burkbu",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/video/2026/dec/06/aerial-footage-arkansas-tornado-storms-south",
+        "seendate": "2026-12-06T19:50:59.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The picturesque California city under siege from the sea: ‘We’re constantly worried’",
+        "summary": "Amid a historic El Niño year coupled with king tides, Pacifica races to recover before the next climate-driven stormOn an otherwise postcard-perfect December morning in Pacifica, California, sunshine poked through the haze and sparkled off the soaked streets, revealing miles of destruction.The small city that hugs the Pacific coast, just south of San Francisco, has spent weeks under siege from the se",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
+        "seendate": "2026-12-06T16:00:01.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+        "summary": "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s returnSalmon once swam wild and free this California river – then precipitously declined. Can an innovative restoration project bring them back?‘They’re swimming against the impossible’ Continue reading...</",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
+        "seendate": "2026-12-06T15:00:57.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
         "summary": "Analysis finds percent of firms with plans to cut plastic and toxic chemical use dropped from 44% in 2024 to 10% in 2026After years of progress, many top US retailers are abandoning commitments to reduce plastic and toxic chemical use, a new analysis by the Toxic Free Future non-profit has found.In 2024, 44% of lea",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
         "seendate": "2026-12-04T13:00:53.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
-        "summary": "Critics say congressional hearing designed to negate accountability for oil and gas companiesRepublicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect fossil fuel emission sources to climate disasters.On Tuesday, Republicans on the House judiciary committee held a hearing to examine a program creat",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
-        "seendate": "2026-12-04T12:30:52.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
-        "summary": "The law will fast-track US datacenter and fracking projects, undermining tribal sovereignty, critics sayDonald Trump has signed into law a sweeping bill that rewrites federal permitting rules, aimed at speeding up the process for building",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
-        "seendate": "2026-12-03T20:33:32.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Even an aggressive moratorium may not be enough to stop this huge datacenter",
-        "summary": "The Tonawanda Seneca Nation in New York is fighting plans to build a hyperscale datacenter next to a cherished forest When Grandell Logan was growing up, his dad would take him into the Big Woods, a 400-hectare (1,000 acre) forest on the Tonawanda reservation near Buffalo, New York, to teach him about plant medicines and the spirituality behind them",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
-        "seendate": "2026-12-03T13:00:52.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "The Baaja permit reform: a win for Trump – and a desperate gamble for some climate Democrats",
-        "summary": "The new bill could turbocharge the response to the climate crisis, or usher in fossil fuels, datacenters and other polluting projectsThe sweeping permitting bill passed by Congress, the largest rewrite of US environmental laws in decades, has riven green groups and Democrats over its high-stakes gamble – one that could turbocharge the response to the climate crisis or usher in fossil fuels, datacenters and",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress",
-        "seendate": "2026-12-03T12:30:50.000Z",
         "domain": "theguardian.com"
       }
     ],
