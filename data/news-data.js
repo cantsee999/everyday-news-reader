@@ -1,8 +1,16 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-07T03:52:28.349Z",
+  "generatedAt": "2026-12-08T07:56:31.372Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
+      {
+        "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+        "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routesIn mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way.It took Daniel, 25, and his relatives a week",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+        "seendate": "2026-12-08T05:00:51.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
         "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this yearOne of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endangered species alongside",
@@ -33,19 +41,19 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
         "seendate": "2026-12-03T00:01:35.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-        "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in SudanThe United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become t",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-        "seendate": "2026-12-02T16:56:00.000Z",
         "domain": "theguardian.com"
       }
     ],
     "conflict": [
       {
+        "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+        "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routesIn mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way.It took Daniel, 25, and his relatives a week",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+        "seendate": "2026-12-08T05:00:51.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
         "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this yearOne of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endangered species alongside",
         "source": "theguardian.com",
@@ -76,23 +84,31 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
         "seendate": "2026-12-03T00:01:35.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-        "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in SudanThe United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become t",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-        "seendate": "2026-12-02T16:56:00.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "economy": [
       {
-        "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
-        "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppersAs the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling from wide-ranging tariffs imposed by the Trump administration on imports.Lynn Potyen, owner of The GameBoard, a specialty tabletop game store in Sheboygan, Wisconsin, sa",
+        "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+        "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies.In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms o",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
-        "seendate": "2026-12-05T12:00:26.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+        "seendate": "2026-12-07T18:08:42.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
+        "summary": "Times Company says platform to log and review films will remain free to access with paid subscription modelsThe New York Times company has entered into an agreement to acquire Letterboxd, the popular social network for film enthusiasts, for $330m, the companies",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+        "seendate": "2026-12-07T14:36:36.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+        "summary": "Young people ‘still connecting’ despite tightening budgets as more choose low-cost dates over high-end extravaganceA walk through the park instead of a trip to a winery, drinks from the corner store instead of lavish meals, crafts handmade at home instead of new gifts. Courtship in the time of high inflation looks a lot different from what it used to, and those in gen Z are feeling the difference.Wit",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+        "seendate": "2026-12-07T11:00:23.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -110,194 +126,202 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
         "seendate": "2026-12-05T10:00:24.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-        "summary": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobsThe US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment rate ticked down slightly to 4.0%, according to new data published on Friday.The labor department also revised dow",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-        "seendate": "2026-12-04T13:41:07.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
-        "summary": "AI chipmaker’s shares fall 2% in extended trading following 8% decline during market hoursNvidia said on Friday that it would delay filing its quarterly report with the US securities regulator by the prescribed deadline, citing the ongoing board investigation into its CEO, Jensen Huang, and potential export-control violations.The AI chipmaker said ⁠it could not submit its Form 10-Q for the quarter en",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
-        "seendate": "2026-12-04T22:58:14.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "literature": [
       {
-        "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
-        "summary": "Sue Sisley is using a hallucinogenic mushroom called Jedi Mind Fuck to break through the bureaucracy.",
-        "source": "reason.com",
-        "url": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms/",
-        "seendate": "20261206T160000Z",
-        "domain": "reason.com"
+        "title": "Arendal by Karl Ove Knausgård review – a tantalising addition to the Morning Star series",
+        "summary": "The fifth instalment in the sequence goes back in time, to a man beset by dreams, demons and dissatisfaction with his life – but does it stand on its own?A few days after finishing Arendal I woke suddenly in the night, having realised it reminded me of a film I used to rewatch obsessively in the 90s. In Adrian Lyne’s Jacob’s Ladder (1990), Tim Robbins</",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/08/arendal-by-karl-ove-knausgard-review-a-tantalising-addition-to-the-morning-star-series",
+        "seendate": "2026-12-08T07:00:52.000Z",
+        "domain": "theguardian.com"
       },
       {
-        "title": "Ex - ISIS fighter rebuilds his life in the U . S . Supporters say he deserves second chance",
-        "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
-        "source": "wypr.org",
-        "url": "https://www.wypr.org/2026-12-06/ex-isis-fighter-rebuilds-his-life-in-the-u-s-supporters-say-he-deserves-second-chance",
-        "seendate": "20261206T160000Z",
-        "domain": "wypr.org"
+        "title": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
+        "summary": "The Pope shows leadership that extends far beyond the church in this profound, necessary documentConversations about AI often take on a religious flavour. Developing AI is like “summoning a demon,” said Elon Musk in 2014 before establishing Open AI a year later and deciding that AI would bring us an “age of abundance”, a land of milk and honey. The world of tech is aglow with messiahs and prophets. Sam Altm",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
+        "seendate": "2026-12-07T07:00:18.000Z",
+        "domain": "theguardian.com"
       },
       {
-        "title": "SNL Called Out Cheap Amazon Christmas Gifts In Another Hilarious Fake Commercial",
-        "summary": "After the success of Sister, they went back to the fake commercial well.",
-        "source": "cinemablend.com",
-        "url": "https://www.cinemablend.com/television/snl-cheap-amazon-gifts-fake-commercial",
-        "seendate": "20261206T160000Z",
-        "domain": "cinemablend.com"
+        "title": "High Tide by Livia Franchini review – a 90s art-scene noir that pays tribute to literary titans",
+        "summary": "The lives of Percy and Mary Shelley inspire this punky tale of youthful hedonism and doomed loveImagine Percy and Mary Shelley are druggy students in 1990s London, who flee to Tuscany in a Nissan Micra, only for Percy – or in this telling, Peter, a student in the Young British Artists (YBA) mould – to end up washed up on a Tuscan beach not long after a gig mosh pit stabbing that he may or may not have been",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/07/high-tide-by-livia-franchini-review-a-90s-art-scene-noir-that-pays-tribute-to-literary-titans",
+        "seendate": "2026-12-07T09:00:19.000Z",
+        "domain": "theguardian.com"
       },
       {
-        "title": "Use This 5 - Word Phrase to Assert Yourself When Interrupted",
-        "summary": "Five calm words can take the floor back without starting a fight.",
-        "source": "aol.com",
-        "url": "https://www.aol.com/articles/5-word-phrase-assert-yourself-110500000.html",
-        "seendate": "20261206T160000Z",
-        "domain": "aol.com"
+        "title": "The best books of 2026",
+        "summary": "Unmissable novels from M John Harrison, Marlon James and Emma Cline. Plus standout biographies of James Baldwin, Barbara Cartland and Alexander the Great - our critics choose the best books of 2026Tell us your favourite book of the year hereThe Guardian’s fiction editor picks the high",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
+        "seendate": "2026-12-05T09:00:22.000Z",
+        "domain": "theguardian.com"
       },
       {
-        "title": "UAE Business : Gitex Dubai summit to focus on AI race , infrastructure and global security",
-        "summary": "itex Global 2026 will open in Dubai tomorrow (December 7)",
-        "source": "gdnonline.com",
-        "url": "https://www.gdnonline.com:443/Details/1415018",
-        "seendate": "20261206T160000Z",
-        "domain": "gdnonline.com"
+        "title": "Tell us: what are your books of the year?",
+        "summary": "Guardian critics have revealed their favourite books published in 2026. Now, we want to hear about your highlights of the yearThis week, the Guardian unveiled its books of the year. You can browse through the critics’ picks for each category here:Fiction<a href=\"https://www.theguardian.com/books/2026/dec/01/th",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/05/tell-us-what-are-your-books-of-the-year",
+        "seendate": "2026-12-05T09:00:22.000Z",
+        "domain": "theguardian.com"
       }
     ],
     "entertainment": [
       {
-        "title": "Michael Caine’s swaggering style made him as memorable off-screen as on it",
-        "summary": "Clothing played a leading role in actor’s ladder to success and much of the appeal of his look was the way he wore itThe best person to have captured why Michael Caine’s style was so desirable was Caine himself. “A man should dress in a way that you don’t notice,” he once said. “He looks good and you don’t know why.”The British icon of cinema, <a href=\"https://www.theguardian.com/film/2026/dec/01/mic",
+        "title": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘No ICE, no genocide’",
+        "summary": "The non-profit event space has cancelled its annual Press Play festival after over 30 exhibitors pulled outA Brooklyn non-profit venue is facing backlash after hosting a holiday party for the data company Palantir.The live music and art exhibition space Pioneer Works has seen events cancelled including an upcoming books fair, two art exhib",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/dec/04/michael-caine-swaggering-style-clothing-fashion",
-        "seendate": "2026-12-04T15:34:59.000Z",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn",
+        "seendate": "2026-12-07T15:57:22.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Jimmy Kimmel on Jensen Huang’s Senate hearing: ‘Such a bumbling performance’",
-        "summary": "Late-night hosts discussed Nvidia CEO’s bipartisan grilling over whether his affairs compromised national securityWhat’s next for Nvidia and its beleaguered CEO Jensen Huang?<a href=\"https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-mo",
+        "title": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair",
+        "summary": "Christopher Nolan’s epic comes away as favourite while The Invite, La Bola Negra and The Debut are just behind – but there’s good news for Tom Cruise and Olivia Colman• Full list of nominations• <a href=\"https://www.theguardian.com/film/2026/dec/07/christopher-nolans-the-odyssey-awards-season-nominatio",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/culture/2026/dec/04/late-night-roundup-jimmy-kimmel-jensen-huang-senate-hearing",
-        "seendate": "2026-12-04T14:14:52.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything",
+        "seendate": "2026-12-07T14:31:24.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "‘Now there’s legitimately some hope here’: the sewage plant engineer who became mayor of a Pennsylvania town",
-        "summary": "New book The Mayor follows Stefan Roots and his fight to ‘save the soul’ of a town lost to crime and despairBrian R Alexander’s new book concludes an “inadvertent trilogy” on the hollowing of working-class America and how corporate profit came to dominate and decimate all. First there was Glass House (2017), about the Atlantic writer’s home town, Lancaster, Ohio, and the death of US manufacturing. Next came",
+        "title": "The 50 best albums of 2026",
+        "summary": "Kelsey Lu soars, Arlo Parks makes music for the morning after, Kurt Vile slows things down and Kibo drops a rap classic• More on the best culture of 2026• Read more about the best music of the year*** <a href=\"https://www.theguardian.com/music/ng-inte",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/04/stefan-roots-the-mayor-book",
-        "seendate": "2026-12-04T10:00:43.000Z",
+        "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
+        "seendate": "2026-12-07T14:00:28.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "‘I couldn’t have dreamed up a better Lizzy’: Pride and Prejudice is latest chapter in rise of Emma Corrin",
-        "summary": "‘Sharp, funny’ actor plays Elizabeth Bennet who, like their portrayal of Diana in The Crown, is another figure cemented in the British psycheEmma Corrin burst into the public consciousness with their uncanny, doe-eyed portrayal of Diana, Princess of Wales in the Netflix hit The Crown.Scooping up a Golden Globe and a Critics Choice award for the role, in which they seemed to completely embody the late",
+        "title": "‘They had something beautiful to offer the world’: the exhibition showing the brilliance of Black writers",
+        "summary": "A new show at New York’s Grolier Club showcases literary gems from Harlem Renaissance heavyweights to under-sung classicsWhere would reading culture be without Black brilliance? The question lingers in my mind as I walk the dignified halls of New York’s Grolier Club on a recent December morning. America’s oldest and largest society for bibliophiles is currently presenting its first-ever exhibit entirely ded",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/culture/2026/dec/04/rise-of-emma-corrin-pride-and-prejudice-star",
-        "seendate": "2026-12-04T14:10:48.000Z",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/07/black-brilliance-exhibition-new-york",
+        "seendate": "2026-12-07T11:00:24.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "The week’s best new tracks and the act you need to know: Solana’s boundary-stretching Nigerian pop",
-        "summary": "Initially rebuffed as uncommercial, her distinctive blend of chants and hooky synth riffs has seen her declared the mother of YoruPop, winning fans including SZA and DoechiiFrom Lagos, Nigeria Recommended if you like Amaarae, Ibibio Sound Machine, Cruel Santino Up next The Act 2 EP coming soonUntil this summer, barely anyone had heard of Yo",
+        "title": "The 50 best movies of 2026 in the US",
+        "summary": "From a bloodsoaked Gillian Anderson to reality-sharpening (and blurring) docs and awkward partner-swapping comedies – our critics choose the cinematic highlights released in 2026• More on the best culture of 2026• Read more about the best films of the year",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/04/the-weeks-best-new-tracks-and-the-act-you-need-to-know-solanas-boundary-stretching-nigerian-pop",
-        "seendate": "2026-12-04T12:00:54.000Z",
+        "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-movies-of-2026-in-the-us",
+        "seendate": "2026-12-07T12:00:23.000Z",
         "domain": "theguardian.com"
       }
     ],
     "f1": [
       {
-        "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
-        "summary": "Formula 1’s 11th team has barely completed its pointless debut campaign, yet the paddock is already debating how to fortify the championship’s entry rules.Speaking on Sunday morning at the 2026 Abu Dhabi Grand Prix, McLaren Racing CEO Zak Brown joined Mercedes counterpart Toto Wolff in criticising persistent reports that TWG Global - estimated to hold a 67% stake in Cadillac F1 alongside ...<a class='mor",
+        "title": "What was behind McLaren's late pitstop – and did it really cost Oscar Piastri the win?",
+        "summary": "With three consecutive podium finishes, Oscar Piastri ended the 2026 Formula 1 season on a strong note. The closing stages of the season offer hope, although the question remains as to how much better things could have been. After all, victory appeared to be within reach in Abu Dhabi during the final race weekend of the year.\"How much are they going to shorten the race by next year? Two or ...<a class='m",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-06T23:53:18.000Z",
+        "url": "https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-07T17:49:53.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
-        "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship.Lando Norris’ fourth place, together with Oscar Piastri’s third consecutive podium, was enough to keep McLaren one point ahead of Red Bull, but the outgoing world champion was demoted one position after the race. Norris ...<a class='more' hr",
+        "title": "McLaren’s strategy cost Oscar Piastri Abu Dhabi victory, says Jolyon Palmer",
+        "summary": "Former Formula 1 driver and F1 TV pundit Jolyon Palmer believes McLaren's handling of its two drivers in the Abu Dhabi Grand Prix denied Oscar Piastri a victory that was within his reach.The Australian driver finished second at the Yas Marina Circuit, 1.672 seconds behind Max Verstappen, after the Red Bull driver charged through the field on fresh soft tyres and passed him on the penultimate ...<a class=",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-06T20:23:19.000Z",
+        "url": "https://www.motorsport.com/f1/news/mclarens-strategy-cost-oscar-piastri-abu-dhabi-victory-says-jolyon-palmer/10881355/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-07T17:30:14.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\"",
-        "summary": "After an autumn defined by frayed tempers and carbon fibre clashes, Ferrari closed out 2026 on far calmer terms.Lewis Hamilton and Charles Leclerc crossed the line sixth and seventh at Sunday’s Abu Dhabi Grand Prix - separated by 1.248 seconds and 15.802s adrift of race winner Max Verstappen - swapping positions cleanly without a hint of the fireworks that overshadowed their recent ...<a class='more' hre",
+        "title": "Charles Leclerc plans Maranello winter move with family to help Ferrari prepare for 2027",
+        "summary": "Ferrari's Charles Leclerc revealed that he plans to temporarily move his family to Maranello during the winter break to prepare for the 2027 Formula 1 season.The 29-year-old finished sixth in the drivers' championship in 2026, 21 points behind his team-mate Lewis Hamilton in fifth, and he is already looking ahead to 2027. While speaking during a fan event in Abu Dhabi, he shared what he will ...<a class=",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-06T20:15:32.000Z",
+        "url": "https://www.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/10881352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-07T17:12:17.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
-        "summary": "While Formula 1 2026's biggest prizes had already been handed out, the Abu Dhabi Grand Prix finale delivered perhaps Yas Marina's finest edition yet to send off a gruelling 23-race campaign with one last bang.The Yas Marina circuit is not known for its scintillating action or deep strategic opportunities, but the recipe was just right for the final race of 2026 thanks to the validity of both ...<a class=",
+        "title": "Who is driving in F1's post-season Abu Dhabi test?",
+        "summary": "Formula 1 may have finished its racing for the 2026 campaign but teams and drivers remain in Abu Dhabi for the traditional post-season test.It will take place at the Yas Marina Circuit on Tuesday 8 December and is something which dates back to 2009, when it was first held at Jerez on the south coast of Spain.The day sees teams submit two cars each, one of which is a mule spec that will ...<a class='m",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-06T19:04:46.000Z",
+        "url": "https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-07T17:00:19.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "McLaren loses third place in F1 constructors' championship after Lando Norris penalty",
-        "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull.The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give the position back immediately on the penultimate lap of the race, when George Russell positioned his Mercedes W17 ...<a class='mor",
+        "title": "Nico Rosberg names F1’s biggest 2026 regulation winners and losers",
+        "summary": "Formula 1’s 2026 technical overhaul did not merely shuffle the constructors’ pecking order - it reshaped which elite drivers thrive.On the Sky Sports F1 Show, Nico Rosberg identified the clear winners and losers of the new rules and issued a blunt 2027 warning to Mercedes. Asked why Lewis Hamilton revived his form in 2026 after previously appearing dulled by age over a single lap ...<a class='more' h",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-lando-norris-time-penalty/10881105/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-06T17:50:53.000Z",
+        "url": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-07T16:25:54.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
-        "summary": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
+        "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
+        "summary": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
-        "seendate": "2026-12-06T23:17:36.000Z",
+        "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+        "seendate": "2026-12-08T00:39:07.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
-        "summary": "It's a weird time for enjoying games on the personal computer.",
+        "title": "How to get the Pfister Growler in GTA 6",
+        "summary": "Randy wants this car and it's one of the easiest to get.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
-        "seendate": "2026-12-06T19:39:10.000Z",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
+        "seendate": "2026-12-07T22:47:19.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
-        "summary": "Neat.",
+        "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
+        "summary": "It won't be the same without you.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
-        "seendate": "2026-12-06T18:27:58.000Z",
+        "url": "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/",
+        "seendate": "2026-12-07T22:07:11.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
-        "summary": "If early access means well-designed updates like this, I'm all for it.",
+        "title": "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
+        "summary": "The AI disclosure on Steam is vague to the point of uselessness, but that's probably the point.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
-        "seendate": "2026-12-06T16:00:00.000Z",
+        "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+        "seendate": "2026-12-07T19:04:57.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
-        "summary": "\"We learned a lot about the fundamentals of the engine from System Shock 2.\"",
+        "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
+        "summary": "Namin' and shamin' the programs holding you back.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
-        "seendate": "2026-12-06T15:04:07.000Z",
+        "url": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
+        "seendate": "2026-12-07T17:31:37.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
+      {
+        "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+        "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies.In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms o",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+        "seendate": "2026-12-07T18:08:42.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+        "summary": "Exclusive: Campaigners claim local council erred by failing to carry out environmental impact assessmentPlans for a major datacentre near the M1 in Bedfordshire are facing a legal challenge from campaigners who claim it could blow a large hole in Britain’s carbon dioxide budget.Consent for the Houghton Regis datacentre was granted in October and the facility is expected to be used by Amazon, one of t",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+        "seendate": "2026-12-06T13:00:55.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "AI is raising concerns over digital security: tell us how you are responding",
+        "summary": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions,",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
+        "seendate": "2026-12-07T13:16:42.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "UK business secretary rejects calls for new law to regulate AI",
         "summary": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at riskThe business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing.Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British acces",
@@ -313,33 +337,25 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
         "seendate": "2026-12-05T15:20:27.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
-        "summary": "In a tiny village in Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhereAuchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy. Its estimated population is 635, and it has its own primary school. Though a recently closed chemical works – which <a href=\"https://www.bbc.co.uk/ne",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
-        "seendate": "2026-12-06T06:00:48.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-        "summary": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago‘I often recommend this to my patients,” says&nbsp;Dr&nbsp;Emma, offering me a jar of expensive-looking dietary supplements and smiling. “If&nbsp;you’re struggling, this could help.” Dr Emma looks great – middle-aged, like me, but, even wearing scrubs and on a hospital ward, she’s glowing an",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-        "seendate": "2026-12-05T12:00:27.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
-        "summary": "Minister has persuaded Andy Burnham to engage with how the technology can reshape governmentKanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he read something that stopped him in his tracks.As he made his way from Heathrow to the first in a series of constituency events across the country, the AI minister read a report from the",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
-        "seendate": "2026-12-04T18:12:21.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+        "summary": "Most wolves’ lives are short. But one long-lived male, with white tufts of fur on his head, points to intriguing new possibilitiesThe life of a wolf in North America is nasty, brutish and short. If they’re not shot, trapped or poisoned by humans, they are often killed by another wolf. If they survive that, starvation looms. Few wolves living outside the protection of a national park or forest <a href=\"https",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+        "seendate": "2026-12-07T19:00:38.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
+        "summary": "Investigation finds that tons of a chemical used in making plastics were released upstream from where about a million Louisianans get their drinking waterA Dow Chemical plant outside New Orleans unlawfully released more than 40 tons of a toxic chemical called 1,4-dioxane into the air and the Mississippi River in 2024 in violation of the Clean Air",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
+        "seendate": "2026-12-07T12:00:24.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
         "summary": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern USNearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US, leaving widespread destruction and thousands without power.A violent night of severe storms and tornadoes across the Great Plains and",
@@ -349,8 +365,8 @@ window.NEWS_CACHE = {
         "domain": "theguardian.com"
       },
       {
-        "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US – video",
-        "summary": "Aerial footage shows the destruction wreaked upon the small city of Siloam Springs in Arkansas after a tornado ripped through it, devastating much of the town and injuring several residents. Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US. A tornado cloud was also captured on video passing through Burkbu",
+        "title": "Aerial footage shows tornado destruction in Arkansas as severe weather hits southern US – video",
+        "summary": "Aerial footage shows the destruction wreaked upon the small city of Siloam Springs in Arkansas after a tornado ripped through it, devastating much of the town and injuring several residents. Nearly 5 million people were under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US. A tornado cloud was also captured on video passing through Burkb",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/us-news/video/2026/dec/06/aerial-footage-arkansas-tornado-storms-south",
         "seendate": "2026-12-06T19:50:59.000Z",
@@ -363,25 +379,17 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
         "seendate": "2026-12-06T16:00:01.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
-        "summary": "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s returnSalmon once swam wild and free this California river – then precipitously declined. Can an innovative restoration project bring them back?‘They’re swimming against the impossible’ Continue reading...</",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
-        "seendate": "2026-12-06T15:00:57.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
-        "summary": "Analysis finds percent of firms with plans to cut plastic and toxic chemical use dropped from 44% in 2024 to 10% in 2026After years of progress, many top US retailers are abandoning commitments to reduce plastic and toxic chemical use, a new analysis by the Toxic Free Future non-profit has found.In 2024, 44% of lea",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
-        "seendate": "2026-12-04T13:00:53.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "science": [
+      {
+        "title": "Starwatch: Prolific Geminids meteor shower to appear around celestial twins",
+        "summary": "Wrap up warm and spend an hour looking towards Gemini to see shooting stars on Sunday and MondayIt is meteor season and one of the most reliable showers of the year turns up this week: the Geminids.Start your vigil on the evening of Sunday 13 December, once the waxing crescent moon has set. The number of meteors should ramp up as midnight turns into the early hours. The shower’s maximum intensity is",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/07/starwatch-geminids-meteor-shower-sunday-monday-celestial-twins",
+        "seendate": "2026-12-07T06:00:16.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
         "summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupationThe German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said.For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and",
@@ -412,14 +420,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
         "seendate": "2026-12-03T21:55:57.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "The best science, tech and nature books of 2026",
-        "summary": "From the invention of chemistry to tech fascism and the complex life and legacy of Stephen Hawking – plus reasons to feel hopeful about climate changeThis has been a feast of a year for science books, and particularly for chemistry, which I often think of as the Cinderella among technical subjects. The centrepiece of my festive (periodic) table is <a href=\"https://guardianbookshop.com/the-age-of-alc",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/03/the-best-science-tech-and-nature-books-of-2026",
-        "seendate": "2026-12-03T07:00:44.000Z",
         "domain": "theguardian.com"
       }
     ]
