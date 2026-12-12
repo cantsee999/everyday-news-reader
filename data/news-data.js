@@ -1,8 +1,16 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-11T11:50:48.912Z",
+  "generatedAt": "2026-12-12T12:01:15.039Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
+      {
+        "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+        "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekersEritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees. <a href=\"https://www.theguardian.com/",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+        "seendate": "2026-12-11T11:48:18.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
         "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekersTell us: are you affected by UK’s ban on entries from Eritrea?All Eritreans have been banned from visiting the UK in an unprecedented move by the UK governme",
@@ -33,19 +41,19 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
         "seendate": "2026-12-10T06:00:20.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-        "summary": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of south-western Africa. And it loves fog.At night during foggy weather, toktokkies climb up sand dunes and stand on their forelegs, hence “head-st",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-        "seendate": "2026-12-10T06:00:19.000Z",
         "domain": "theguardian.com"
       }
     ],
     "conflict": [
       {
+        "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+        "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekersEritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees. <a href=\"https://www.theguardian.com/",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+        "seendate": "2026-12-11T11:48:18.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
         "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekersTell us: are you affected by UK’s ban on entries from Eritrea?All Eritreans have been banned from visiting the UK in an unprecedented move by the UK governme",
         "source": "theguardian.com",
@@ -76,17 +84,25 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
         "seendate": "2026-12-10T06:00:20.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-        "summary": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of south-western Africa. And it loves fog.At night during foggy weather, toktokkies climb up sand dunes and stand on their forelegs, hence “head-st",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-        "seendate": "2026-12-10T06:00:19.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "economy": [
+      {
+        "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+        "summary": "Global stock markets fall over fears US will continue to raise interest ratesOil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister.The US House of Representatives approved a resolution on Thursday <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+        "seendate": "2026-12-11T10:10:35.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "AI is about to bestow income inequality we’ve never seen before",
+        "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machinesAre Americans ready for the wave of inequality that is about to overcome them?The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+        "seendate": "2026-12-11T11:00:04.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
         "summary": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7%US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November.The S&amp;P fell 2.9% Thursday, while the Dow closed at 3.1%, or over 1,500 points, and the tech-heavy Nasdaq index was down",
@@ -110,31 +126,31 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
         "seendate": "2026-12-09T11:06:49.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Advocates push to delay Snap cuts as states brace for billions in costs",
-        "summary": "Trump’s One Big Beautiful Bill Act shifted the food assistance program’s costs to the states, while new rules could further restrict eligibility for millions of recipientsAdvocates for the poor are lobbying to delay major federal cuts to the country’s largest food assistance program, the Supplemental Nutrition Assistance Program (Snap), better known informally as food stamps.Donald Trump’s signature",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
-        "seendate": "2026-12-09T11:00:38.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Americans split on whether their quality of life will improve under new Congress, poll finds",
-        "summary": "Exclusive: People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian foundThe majority of Americans, across party lines, are united in their hope that the new Congress will address affordability and government corruption, but nearly half of those surveyed in a new poll said they were not confident that the change in leadership wo",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
-        "seendate": "2026-12-08T11:00:48.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "literature": [
+      {
+        "title": "Want to read the next big thing? The indie trailblazers publishing the most exciting new writers",
+        "summary": "Small presses run on a shoestring are winning prizes, selling TV rights and getting books on the school curriculum. What’s their secret – and which are their top hits of the year?In September, when the writer Caleb Klaces got an email from the Hawthornden prize telling him to ring a number for good news, he “genuinely thought that it was a scam”. Winning the £25,000 award – previously given to the likes of",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/12/want-to-read-the-next-big-thing-the-indie-trailblazers-publishing-the-most-exciting-new-writers",
+        "seendate": "2026-12-12T09:00:30.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Gillian Slovo: ‘Hammett and Chandler made me want to get a woman to walk those mean streets’",
         "summary": "The South Africa-born author on how Harper Lee helped her to understand apartheid, the Philip Roth novel that impressed her the most and her hard-boiled inspirationMy earliest reading&nbsp;memory I must have been six or seven, and living in Johannesburg, when I first read Pippi Longstocking by Astrid Lindgren. I can’t forget those red pigtails and that rebellious spirit. Perhaps she sp",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/books/2026/dec/11/gillian-slovo-hammett-and-chandler-made-me-want-to-get-a-woman-to-walk-those-mean-streets",
         "seendate": "2026-12-11T10:00:02.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The best recent science fiction, fantasy and horror – review roundup",
+        "summary": "Frankenstein Rex by Adam Roberts; The Statuary Gardens by Jacques Abeille; The Best of Adrian Tchaikovsky by Adrian Tchaikovsky; The Evol Algorithm by KM MokeFrankenstein Rex by Adam Roberts (Gollancz, £25)</strong",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/11/the-best-recent-science-fiction-fantasy-and-horror-review-roundup",
+        "seendate": "2026-12-11T12:00:05.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -152,158 +168,142 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
         "seendate": "2026-12-10T14:00:29.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Night of a Thousand Hells by Intan Paramaditha review – a magical tale of dark horror, family and fate",
-        "summary": "A shapeshifting grandmother foresees the futures of three sisters, one of whom becomes a suicide bomber, in this folkloric tale set in modern IndonesiaIn the very first pages of this ambitious novel, Intan Paramaditha reveals its guiding theme. “This is a tale of three sisters,” the narrator states; one “strapped on a bomb and blew herself up”, while “the two who remain seek clues”. The first chapter signpo",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/10/night-of-a-thousand-hells-by-intan-paramaditha-review-a-magical-tale-of-dark-horror-family-and-fate",
-        "seendate": "2026-12-10T07:00:21.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Sylvia Plath on Writing edited by Maura Dooley audiobook review – essential insights",
-        "summary": "Actor Lydia Wilson narrates selected extracts from the late author’s journals, interviews and letters that get to the heart of her creative driveSylvia Plath published one poetry collection in her lifetime, along with a novel, The Bell Jar, which came out under a pen name in 1963 to lukewarm reviews. Nowadays her words adorn everything from tote bags and socks to internet memes, so it can be hard to remembe",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/10/sylvia-plath-on-writing-edited-by-maura-dooley-audiobook-review-essential-insights",
-        "seendate": "2026-12-10T15:00:30.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "entertainment": [
       {
-        "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
-        "summary": "The musician, whose hit American Pie became one of the most debated songs of the 1970s, died of cardiac arrestDon McLean, the singer-songwriter whose enigmatic 1971 hit American Pie became one of the most enduring and debated songs in American music, has died at the age of 81.The Vincent singer died of cardiac arrest brought on by complications of heart disease on Thursday at Desert regional medical",
+        "title": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
+        "summary": "Musician behind Somebody That I Used to Know is claiming that he has ‘not received a single dollar’ from 2025 hitThe musician Gotye has sued Doechii and her record label over the sampling of his hit Somebody That I Used to Know in her track Anxiety, claiming in a lawsuit that he never approved use of the song and has “not received a single dollar” from the 2025 hit.Neither party in the copyright case",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
-        "seendate": "2026-12-10T22:34:31.000Z",
+        "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+        "seendate": "2026-12-11T20:24:34.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes again’",
-        "summary": "Late-night host discussed the Federal Reserve, reports of missing Epstein files pages and the existential threat of AIOn his late-night show this week, Jimmy Kimmel discussed Donald Trump’s demands that the Federal Reserve lower interest rates and the threat of AI to humanity. <a href=\"https://www.theguardian.com/culture/2026/dec/10/jimmy-kim",
+        "title": "JK Rowling to skip world premiere of Harry Potter TV series amid backlash",
+        "summary": "Author will not attend London unveiling of big-budget HBO series after protests at other events over her trans viewsJK Rowling may be all over the Wizarding World of Harry Potter – except the red carpet.The divisive author will not attend the world premiere of HBO’s ambitious new <a href=\"https://www.theguardian.com/tv-and-radio/harry-potter-t",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/culture/2026/dec/10/jimmy-kimmel-trump-fed-interest-rates",
-        "seendate": "2026-12-10T16:45:52.000Z",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/jk-rowling-harry-potter-tv-series-premiere",
+        "seendate": "2026-12-11T19:00:39.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Tell us: what do you think of the new Pride and Prejudice adaptation?",
-        "summary": "The Netflix mini-series has divided opinion. Have you watched it? We’d like to hear what you thought of itNetflix’s adaptation of Pride and Prejudice – the first in more than 20 years of the Jane Austen classic – has sparked a lively debate about its merits or otherwise",
+        "title": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
+        "summary": "Franchise head Rod Fergusson reveals what players can expect from the newly announced 2028 BioShock remake and teases the long-awaited fourth game in the series, Bioshock Memento MoriWhen you need troubled games shipped, you call Rod Fergusson. Earning a reputation as the industry’s “closer”, having wrapped up stalled titles from Bulletstorm to Gears of War to Diablo IV, Fergusson has made a career of parac",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/culture/2026/dec/10/tell-us-what-do-you-think-of-the-new-pride-and-prejudice-adaptation",
-        "seendate": "2026-12-10T17:01:22.000Z",
+        "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori",
+        "seendate": "2026-12-11T16:00:47.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Singers, sinners and absolute numpties: Bill Nighy’s 20 best performances – ranked!",
-        "summary": "The much-loved actor, who turns 77 this week, won the outstanding contribution prize at the British Independent Film awards last Sunday. We run down the roles the panel had in mind – and some they probably didn’tA two-bit Threepenny Opera adaptation directed by the ropey Cannon Films supremo Menahem Golan, but worth a peek for the cast. As a corrupt police chief, Tiger Brown, Nighy manhandles Roger Daltrey,",
+        "title": "Jimmy Kimmel on Trump’s golf breaks: ‘No accountability, no shame’",
+        "summary": "The late-night host discussed Trump’s many days off the job and his new self-awarded ‘honorary special agent’ prizeOn his late-night show, Jimmy Kimmel mocked Donald Trump’s plan to hire foreign workers for his Florida resorts and his newest made-up award.Kimmel kicked off",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
-        "seendate": "2026-12-10T14:35:05.000Z",
+        "url": "https://www.theguardian.com/culture/2026/dec/11/jimmy-kimmel-trump-golf",
+        "seendate": "2026-12-11T15:44:22.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "‘I don’t quite understand what’s happening to me’: Robert Pattinson talks about Bond in public for first time",
-        "summary": "Asked about the the role at the premiere for Dune: Part Three, the actor discussed the whirlwind of segueing from Batman to 007 – and only keeping it a secret for 20 minutesRobert Pattinson has spoken to the media for the first time about being cast as 007, saying: “It’s so beyond my imagination.”Pattinson was responding to reporters’ questions before the UK premiere of Dune: Part Three, in which he",
+        "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
+        "summary": "A heartfelt appeal for audiences not to spoil the movie won’t erase the flood of post-credit scenes, trailer easter eggs and titbits from the directors themselves that hint at what’s to comeImagine Marvel selling us a jigsaw puzzle in instalments, charging us for the privilege of acquiring the corner pieces, then asking us not to tell anyone what the picture looks like. Actually, you don’t have to imagine t",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/dec/10/robert-pattinson-next-james-bond-dune-part-three",
-        "seendate": "2026-12-10T14:20:49.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
+        "seendate": "2026-12-11T12:41:42.000Z",
         "domain": "theguardian.com"
       }
     ],
     "f1": [
       {
-        "title": "Charles Leclerc rejects old idea that fatherhood slows Formula 1 drivers",
-        "summary": "Ferrari's Charles Leclerc says becoming a father has had no effect on his driving, and believes the old idea that it makes Formula 1 drivers slower belongs to a more dangerous era.The Monegasque driver and his wife Alexandra welcomed their first child, a daughter named Bianca, on 3 November, after tying the knot in an intimate ceremony at the start of the year.Speaking ahead of this ...<a class='more",
+        "title": "McLaren raises two questions in response to right of review rejection",
+        "summary": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency.On Friday, the FIA stewards handled McLaren's right of review petition against the Briton’s penalty, which lost him fourth to George Russell and cost McLaren enough points to slip behind ...<a class='m",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-11T11:31:14.000Z",
+        "url": "https://www.motorsport.com/f1/news/mclaren-raises-two-questions-in-response-to-right-of-review-rejection/10882425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-12T11:37:02.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Jolyon Palmer admits he doubted whether Lewis Hamilton would ever win another F1 race",
-        "summary": "Former Formula 1 driver and F1 pundit Jolyon Palmer has admitted he was not sure Lewis Hamilton would win another grand prix, after the Briton's difficult first season with Ferrari.Asked for his highlight of the 2026 season on F1 TV's post-race show after the Abu Dhabi Grand Prix, Palmer chose the seven-time champion's breakthrough win for Ferrari at the Barcelona-Catalunya Grand ...<a class='more' href=",
+        "title": "Red Bull takes blame for Isack Hadjar's form dip after he 'exceeded expectations'",
+        "summary": "A look at Isack Hadjar’s results since Formula 1’s summer break shows two podium finishes and just one other top-five result. Those cold statistics, however, do not come close to reflecting how impressively fast the young Frenchman has been at times.Hadjar was forced to sit out three race weekends immediately after the summer break due to his wrist injury and returned to action with a ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/jolyon-palmer-admits-he-doubted-whether-lewis-hamilton-would-ever-win-another-f1-race/10882192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-11T11:19:08.000Z",
+        "url": "https://www.motorsport.com/f1/news/red-bull-takes-blame-for-isack-hadjars-dip-in-results-after-he-went-well-beyond-expectations/10882272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-12T10:39:55.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Gianpiero Lambiase reveals the Max Verstappen lessons he will take to McLaren",
-        "summary": "McLaren is not just recruiting a championship-winning strategist when Gianpiero Lambiase arrives in Woking; it is bringing in a decade of frontline intelligence on how Max Verstappen breaks down a grand prix.Speaking on Formula 1’s F1 Nation podcast after Sunday’s 2026 Abu Dhabi Grand Prix sealed his 75th and final victory on Verstappen’s pitwall, Lambiase was asked by Jolyon Palmer how ...<a class='more",
+        "title": "McLaren's Abu Dhabi right of review rejected",
+        "summary": "McLaren has lost its bid to overturn a five-second penalty for Lando Norris at the Abu Dhabi Grand Prix - so Red Bull has retained third in the 2026 Formula 1 constructors' championship.Norris finished fourth at Yas Marina last Sunday but was penalised for cutting the Turn 6-7 chicane, while defending from George Russell on the inside late on.The Mercedes driver therefore jumped up to ...<a class='mo",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/the-little-tricks-he-uses-what-gianpiero-lambiase-is-taking-from-11-seasons-with-verstappen-to-mcla/10881513/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-11T10:40:16.000Z",
+        "url": "https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-12T09:01:47.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Lewis Hamilton: Ferrari would have won F1 title with better engine",
-        "summary": "Lewis Hamilton has claimed that Ferrari would have become world champions in the 2026 Formula 1 season if it boasted a power unit like Mercedes.The Silver Arrows secured its ninth constructors’ title and finished 191 points ahead of runner-up Ferrari, with Hamilton’s Mercedes successor Kimi Antonelli taking the drivers’ crown.It came at the start of the new regulation cycle which ...<a class='more' h",
+        "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
+        "summary": "After spending 2026 pursuing a path toward Formula 1, Herta is turning the page to a fresh start in the #22 Menards Chevrolet for Team Penske’s fourth entry in the 2027 Indianapolis 500. Rather than waiting on the sidelines in a reserve role, Herta is committing to racing—and aiming for a full-time IndyCar return in 2028. A Fresh Start andClosing the Door on F1During a small Team ...<a class='more' h",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-11T10:33:10.000Z",
+        "url": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-11T19:36:56.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Isack Hadjar reveals family sacrifice behind his F1 career: 'Didn't make them suffer to be average'",
-        "summary": "Most Formula 1 breakthroughs trace back to motorsport dynasties or corporate war chests. Isack Hadjar’s began with a Paris family of four - none of them from racing - willing to bend their entire lives around a teenager’s refusal to quit.Sitting down with Anas Bukhash on #ABtalks, the 22-year-old Red Bull Racing driver pulled back the curtain on the financial and emotional toll behind his ...<a class='mo",
+        "title": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership",
+        "summary": "Former Haas Formula 1 team principal Guenther Steiner believes Gianpiero Lambiase lasted so long as Max Verstappen's race engineer because he knew how to involve the four-time world champion.Lambiase and Verstappen signed off their time working together with victory at the Abu Dhabi Grand Prix, a decade after the pair won their first race together in Spain in 2016.Speaking on The Red Flags ...<a clas",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/isack-hadjar-opens-up-on-his-mother-funding-his-f1-dream-i-didnt-make-my-family-suffer-just-to-be-a/10882106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-11T10:26:20.000Z",
+        "url": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-11T17:00:02.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "BioWare gets tributes from the presenter and the winner of Best RPG at The Game Awards",
-        "summary": "Casey Hudson and Konrad Tomaszkiewicz both had nice things to say about the groundbreaking RPG giant closed by Electronic Arts earlier this year.",
+        "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
+        "summary": "In case you've forgotten, it's been almost 20 years since the first BioShock, and technology has come a long way since then.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/mass-effect/bioware-gets-tributes-from-the-presenter-and-the-winner-of-best-rpg-at-the-game-awards/",
-        "seendate": "2026-12-11T04:35:26.000Z",
+        "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
+        "seendate": "2026-12-11T22:48:52.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo",
-        "summary": "They bagged Warcraft and Pong too.",
+        "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+        "summary": "The only thing better than bugs is bugs at sea—especially when they're free.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
-        "seendate": "2026-12-11T04:07:42.000Z",
+        "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+        "seendate": "2026-12-11T20:56:18.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "'I f**kin' love Johnny Silverhand': Keanu Reeves announces new Cyberpunk anthology on Netflix",
-        "summary": "Night City Stories will feature eight episodes from seven different animation studios.",
+        "title": "The 6 biggest no-shows of The Game Awards",
+        "summary": "Somehow Gabe didn't ride a superyacht through the back wall of the theater to announce Half-Life 3.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
-        "seendate": "2026-12-11T03:48:05.000Z",
+        "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
+        "seendate": "2026-12-11T20:19:01.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Judas is coming in 2027 and tracking your choices with a hand-implanted soul",
-        "summary": "That whole \"new technology\" teaser was part of Judas' in-game world.",
+        "title": "How to reach Gamorga in Silksong",
+        "summary": "Find a way to land on the lightning-wracked island.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
-        "seendate": "2026-12-11T03:45:24.000Z",
+        "url": "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift/",
+        "seendate": "2026-12-11T19:51:47.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
-        "summary": "The swearing wasn't unexpected. The game was.",
+        "title": "Exodus might not be the Mass Effect successor I'm looking for",
+        "summary": "If only because I really want everyone to stop talking.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
-        "seendate": "2026-12-11T03:12:07.000Z",
+        "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
+        "seendate": "2026-12-11T18:23:25.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
       {
-        "title": "Amazon trials step-climbing robot delivery dog in Texas",
-        "summary": "Company says the new system is ‘collaborative’ as it joins fleet of unmanned warehouse robots and aerial dronesIt has unnerving red eyes, feet that work as wheels and it won’t let kerbs or tree roots get in the way of you and your parcel. Amazon has begun trials of a new robotic delivery dog that could work alongside human couriers, and unlike existing trundling delivery systems, can also climb stairs.<",
+        "title": "AI is about to bestow income inequality we’ve never seen before",
+        "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machinesAre Americans ready for the wave of inequality that is about to overcome them?The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
-        "seendate": "2026-12-09T22:39:12.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+        "seendate": "2026-12-11T11:00:04.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -312,6 +312,14 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
         "seendate": "2026-12-11T01:56:36.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Amazon trials step-climbing robot delivery dog in Texas",
+        "summary": "Company says the new system is ‘collaborative’ as it joins fleet of unmanned warehouse robots and aerial dronesIt has unnerving red eyes, feet that work as wheels and it won’t let kerbs or tree roots get in the way of you and your parcel. Amazon has begun trials of a new robotic delivery dog that could work alongside human couriers, and unlike existing trundling delivery systems, can also climb stairs.<",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+        "seendate": "2026-12-09T22:39:12.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -329,17 +337,25 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
         "seendate": "2026-12-09T22:43:14.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
-        "summary": "For the first time, Nvidia CEO confirms he held security clearances in the past, and lawmakers want to understand whether he had access to national security secretsNvidia CEO Jensen Huang expressed regret as he appeared before a classified hearing in Washington DC on Thursday after becoming embroiled in what US intelligence believes to be an international espionage scandal.“I did not protect [my devi",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-        "seendate": "2026-12-10T20:24:42.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’",
+        "summary": "Exotic fish, turtles and cephalopods are the visible signs of a warming ocean ecosystem that adapting in ways both fascinating and worryingMatt Wilbur has known for months that this El Niño would be different. The recurring weather pattern always brings warmer temperatures to the Pacific Ocean around San Diego, where he dives. But he didn’t expect the water to get this hot.On recent dives, he’s consi",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california",
+        "seendate": "2026-12-11T17:16:48.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+        "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollutionElon Musk’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detecte",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+        "seendate": "2026-12-11T16:07:57.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "This nut could survive anything. Why are its crops coming up empty in California?",
         "summary": "For decades, pistachios seemed particularly well suited to the US state. Now growers are confronting an agricultural puzzle with no easy answers“Blank, blank, blank, blank, blank.”Richard Matoian has grabbed a pair of hand clippers and is slicing open pistachios, one after another, in his orchard on the west side of Fresno, California. The crop is still ripening but each nut on the first tree reveals",
@@ -362,22 +378,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
         "seendate": "2026-12-09T16:30:03.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast",
-        "summary": "Experts say the climate crisis is fueling an unexpectedly strong weather pattern – and there’s little chance of a white ChristmasNew Yorkers and others on the US east coast have in recent days been basking in sunny warm weather, out in T-shirts and shirts, sitting on coffee terraces and slurping ice-cream … in December.El Niño-related weather patterns are causing unseasonably warm weather in New York",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
-        "seendate": "2026-12-08T11:00:46.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
-        "summary": "The Bipartisan American Affordablity and Jobs Act ensures neither affordability nor jobs. But it poses a colossal danger to the environmentThe 417-page<a href=\"https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html?emc=edit_na_20261201&amp;nl=breaking-news&amp;nlt=article_link_expanded&amp;segment_id=2305",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
-        "seendate": "2026-12-08T11:00:45.000Z",
         "domain": "theguardian.com"
       }
     ],
