@@ -1,5 +1,5 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-12T12:01:15.039Z",
+  "generatedAt": "2026-12-13T09:50:22.533Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
@@ -88,19 +88,19 @@ window.NEWS_CACHE = {
     ],
     "economy": [
       {
+        "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+        "summary": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipesBernie remembers when her favorite recipe for a chocolate bundt cake required just a single box of cake mix.Adding in Kahlúa liqueur and topping it with a homemade syrup turned a simple mixture into a divine treat. But over the years, Bernie, a",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+        "seendate": "2026-12-12T12:00:33.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
         "summary": "Global stock markets fall over fears US will continue to raise interest ratesOil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister.The US House of Representatives approved a resolution on Thursday <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
         "seendate": "2026-12-11T10:10:35.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "AI is about to bestow income inequality we’ve never seen before",
-        "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machinesAre Americans ready for the wave of inequality that is about to overcome them?The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-        "seendate": "2026-12-11T11:00:04.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -214,90 +214,114 @@ window.NEWS_CACHE = {
     ],
     "f1": [
       {
-        "title": "McLaren raises two questions in response to right of review rejection",
-        "summary": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency.On Friday, the FIA stewards handled McLaren's right of review petition against the Briton’s penalty, which lost him fourth to George Russell and cost McLaren enough points to slip behind ...<a class='m",
+        "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
+        "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the Formula 1 Commission and the power unit manufacturers.The fact that the framework establishes the basic technical principles for the years from 2030 onwards is well known – a ...<a class='m",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/mclaren-raises-two-questions-in-response-to-right-of-review-rejection/10882425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-12T11:37:02.000Z",
+        "url": "https://www.motorsport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882522/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-13T09:11:32.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Red Bull takes blame for Isack Hadjar's form dip after he 'exceeded expectations'",
-        "summary": "A look at Isack Hadjar’s results since Formula 1’s summer break shows two podium finishes and just one other top-five result. Those cold statistics, however, do not come close to reflecting how impressively fast the young Frenchman has been at times.Hadjar was forced to sit out three race weekends immediately after the summer break due to his wrist injury and returned to action with a ...<a class='more'",
+        "title": "Why Isack Hadjar says he didn’t enjoy racing before Formula 1: “Frustration, pain, tears”",
+        "summary": "Most Formula 1 drivers look back on their karting and feeder-series years with nostalgia. Isack Hadjar is not one of them.On Anas Bukhash’s #ABtalks podcast, the 22-year-old Red Bull Racing driver offered a strikingly blunt verdict on the road that brought him to Formula 1, contrasting his family-funded climb with peers backed by deep pockets from childhood. \"I believe a lot of drivers ...<a class='m",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/red-bull-takes-blame-for-isack-hadjars-dip-in-results-after-he-went-well-beyond-expectations/10882272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-12T10:39:55.000Z",
+        "url": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-12T19:00:04.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "McLaren's Abu Dhabi right of review rejected",
-        "summary": "McLaren has lost its bid to overturn a five-second penalty for Lando Norris at the Abu Dhabi Grand Prix - so Red Bull has retained third in the 2026 Formula 1 constructors' championship.Norris finished fourth at Yas Marina last Sunday but was penalised for cutting the Turn 6-7 chicane, while defending from George Russell on the inside late on.The Mercedes driver therefore jumped up to ...<a class='mo",
+        "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
+        "summary": "1997 Formula 1 champion Jacques Villeneuve believes Lewis Hamilton has spent the final races of 2026 taking control of Ferrari from Charles Leclerc.The seven-time champion finished ahead of Leclerc in the drivers' championship for the first time since joining Ferrari in 2025, taking fifth on 283 points to Leclerc's 262, and the pair's battles on track have been one of the stories of the ...<a class='more",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-12T09:01:47.000Z",
+        "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-12T18:00:05.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
-        "summary": "After spending 2026 pursuing a path toward Formula 1, Herta is turning the page to a fresh start in the #22 Menards Chevrolet for Team Penske’s fourth entry in the 2027 Indianapolis 500. Rather than waiting on the sidelines in a reserve role, Herta is committing to racing—and aiming for a full-time IndyCar return in 2028. A Fresh Start andClosing the Door on F1During a small Team ...<a class='more' h",
+        "title": "Haas’s 2027 upside-down rear wing prototype worked so well it made an early race debut",
+        "summary": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed, however, is that Bearman did it with a prototype of the team’s new upside-down rear wing that wasn’t initially meant to be raced.It is a curious detail because the wing ...<a class='more' h",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-11T19:36:56.000Z",
+        "url": "https://www.motorsport.com/f1/news/haas-upside-down-rear-wing-in-abu-dhabi/10882486/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-12T17:01:31.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership",
-        "summary": "Former Haas Formula 1 team principal Guenther Steiner believes Gianpiero Lambiase lasted so long as Max Verstappen's race engineer because he knew how to involve the four-time world champion.Lambiase and Verstappen signed off their time working together with victory at the Abu Dhabi Grand Prix, a decade after the pair won their first race together in Spain in 2016.Speaking on The Red Flags ...<a clas",
+        "title": "Toto Wolff hands gift to FIA president at prize giving ceremony in China",
+        "summary": "Mercedes Formula 1 boss Toto Wolff was supposed to pick up a trophy at the FIA Awards in Shanghai.First, though, he had something to hand over himself: a used piston from the Mercedes engine that powered George Russell to victory in Singapore last year. The gift was for FIA president Mohammed Ben Sulayem, who was invited to read the inscription aloud.“In recognition of your extraordinary ...<a class=",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-11T17:00:02.000Z",
+        "url": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-12T16:00:47.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
-        "summary": "In case you've forgotten, it's been almost 20 years since the first BioShock, and technology has come a long way since then.",
+        "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
+        "summary": "I'm telling you, The Legend of Melda has Lore Implications.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
-        "seendate": "2026-12-11T22:48:52.000Z",
+        "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
+        "seendate": "2026-12-12T21:02:18.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
-        "summary": "The only thing better than bugs is bugs at sea—especially when they're free.",
+        "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+        "summary": "It's also considering options for a potential acquisition, as a treat.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-        "seendate": "2026-12-11T20:56:18.000Z",
+        "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+        "seendate": "2026-12-12T20:41:42.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "The 6 biggest no-shows of The Game Awards",
-        "summary": "Somehow Gabe didn't ride a superyacht through the back wall of the theater to announce Half-Life 3.",
+        "title": "How to use the Knight Sword in Path of Exile 2",
+        "summary": "It yearns to be returned to its rightful master.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
-        "seendate": "2026-12-11T20:19:01.000Z",
+        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item/",
+        "seendate": "2026-12-12T18:23:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "How to reach Gamorga in Silksong",
-        "summary": "Find a way to land on the lightning-wracked island.",
+        "title": "How to fish in Silksong",
+        "summary": "Unlock the ability to catch reelbugs on Pharloom's seas.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift/",
-        "seendate": "2026-12-11T19:51:47.000Z",
+        "url": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
+        "seendate": "2026-12-12T16:25:12.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Exodus might not be the Mass Effect successor I'm looking for",
-        "summary": "If only because I really want everyone to stop talking.",
+        "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
+        "summary": "\"I had mentally prepared for the situation that we found ourselves in.\"",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
-        "seendate": "2026-12-11T18:23:25.000Z",
+        "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
+        "seendate": "2026-12-12T15:41:46.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
+      {
+        "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+        "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusiveNvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday’s closed door session provided some fr",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+        "seendate": "2026-12-12T12:00:35.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+        "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromisedA spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks.The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar br",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+        "seendate": "2026-12-12T11:22:22.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
+        "summary": "Families who limit their internet use for religious reasons are seeking help to deal with cost of living crisis and access essential servicesIn a few square miles of one of England’s fastest-growing cities, it is normal for most residents not to use the internet, send texts or watch TV. But as the AI revolution gathers pace, there are fears that Salford’s Haredi Jews – many of whom restrict their use of tec",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world",
+        "seendate": "2026-12-12T10:00:33.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "AI is about to bestow income inequality we’ve never seen before",
         "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machinesAre Americans ready for the wave of inequality that is about to overcome them?The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While",
@@ -313,33 +337,17 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
         "seendate": "2026-12-11T01:56:36.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Amazon trials step-climbing robot delivery dog in Texas",
-        "summary": "Company says the new system is ‘collaborative’ as it joins fleet of unmanned warehouse robots and aerial dronesIt has unnerving red eyes, feet that work as wheels and it won’t let kerbs or tree roots get in the way of you and your parcel. Amazon has begun trials of a new robotic delivery dog that could work alongside human couriers, and unlike existing trundling delivery systems, can also climb stairs.<",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
-        "seendate": "2026-12-09T22:39:12.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Labour party confirms its systems were hit by ‘cyber incident’",
-        "summary": "Incident comes as UK’s National Cyber Security Centre warns organisations to take action over ‘critical vulnerability’ in a Microsoft serviceThe Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools.A spokesperson for the party confirmed on Wednesday that it was investigating a “cyber incident affecting some of our systems and have taken",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
-        "seendate": "2026-12-10T11:01:11.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
-        "summary": "Communications minister Anika Wells says ban is having ‘real impact’, but for some teenagers the change has barely registered Get our breaking news email, free app or daily news podcast</",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
-        "seendate": "2026-12-09T22:43:14.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+        "summary": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirrorDeath Valley national park, famed for its dramatic and harsh desert landscapes, has undergone a transformation after last week’s record rains. Vast low-lying salt flats that stretch across roughly 200 sq miles and sweep into towering peaks on all sides have been left gleaming under a large ancient",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+        "seendate": "2026-12-12T15:00:37.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’",
         "summary": "Exotic fish, turtles and cephalopods are the visible signs of a warming ocean ecosystem that adapting in ways both fascinating and worryingMatt Wilbur has known for months that this El Niño would be different. The recurring weather pattern always brings warmer temperatures to the Pacific Ocean around San Diego, where he dives. But he didn’t expect the water to get this hot.On recent dives, he’s consi",
@@ -371,17 +379,17 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
         "seendate": "2026-12-10T13:30:28.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Dow will pay for Louisiana tap water tests for likely cancer-causing toxin after investigation",
-        "summary": "Move comes after Floodlight/Guardian investigation revealed facility near New Orleans released 40 tons of chemical in 2024Dow will pay for new water tests after a Floodlight/Guardian investigation revealed this week that one of the company’s facilities outside New Orleans released massive amounts of a likely carcinogenic toxin into the air and Mississippi River.The new tests were announced on",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
-        "seendate": "2026-12-09T16:30:03.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "science": [
+      {
+        "title": "World’s tiniest Christmas tree created at 1/50,000th the width of a human hair",
+        "summary": "Scientists used 39 carbon and 17 hydrogen atoms to make fir-shaped molecule visible only with specialist microscopesWhile capital cities around the world compete to display the largest Christmas tree, scientists have created the world’s tiniest – and made it twinkle.Researchers have created a fir tree-shaped molecule comprised of just 39 carbon atoms and 17 hydrogen atoms and which is 1/50,000th the",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created",
+        "seendate": "2026-12-12T12:00:37.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Rare cat-sized crocodile roamed land in North America 100m years ago, study finds",
         "summary": "Scientists discover that rare species previously only found in Asia and Europe hunted on land in what is today IdahoA crocodile ancestor the size of a house cat hunted small animals 100m years ago on land in what today is Idaho – rather than prowl swamps, marshes and other waters like its modern descendants, according to a new study describing North Am",
@@ -412,14 +420,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
         "seendate": "2026-12-11T09:37:53.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
-        "summary": "Plants are simply not expecting to be laser-blasted, researchers say, one of many reasons the latest tools can sharply cut toxic chemicals and costs for farmersRutgers University professor Thierry Besançon once traded the lush stone fruit fields of Lorraine in his native France for wheat, sorghum and corn in the US state of North Carolina.For the scientist, who had tended specialty produce such as mi",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
-        "seendate": "2026-12-10T13:00:28.000Z",
         "domain": "theguardian.com"
       }
     ]
