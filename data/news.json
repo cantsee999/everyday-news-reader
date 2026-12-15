@@ -1,8 +1,32 @@
 {
-  "generatedAt": "2026-12-14T10:19:34.175Z",
+  "generatedAt": "2026-12-15T16:18:20.118Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
+      {
+        "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+        "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a hous",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+        "seendate": "2026-12-15T05:00:12.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Morocco appoints first ambassador to Israel to deepen ties",
+        "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new governmentMorocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government.“This is an exciting ⁠event for all citizens of Israel, p",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+        "seendate": "2026-12-14T22:54:23.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+        "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research findsKenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation.Organised groups known locally as “goons” have unleashed chaos at political rallies and <a hre",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+        "seendate": "2026-12-14T13:33:39.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
         "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to serviceSomali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier.After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbo",
@@ -12,45 +36,29 @@
         "domain": "theguardian.com"
       },
       {
-        "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-        "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research findsKenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation.Organised groups known locally as “goons” have unleashed chaos at political rallies and <a hre",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-        "seendate": "2026-12-14T06:00:27.000Z",
-        "domain": "theguardian.com"
-      },
-      {
         "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
         "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in BrusselsThe EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security.The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Coun",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
         "seendate": "2026-12-14T05:00:27.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-        "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekersEritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees. <a href=\"https://www.theguardian.com/",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-        "seendate": "2026-12-11T11:48:18.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-        "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekersTell us: are you affected by UK’s ban on entries from Eritrea?All Eritreans have been banned from visiting the UK in an unprecedented move by the UK governme",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-        "seendate": "2026-12-10T17:42:51.000Z",
         "domain": "theguardian.com"
       }
     ],
     "conflict": [
       {
-        "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-        "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to serviceSomali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier.After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbo",
+        "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+        "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a hous",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-        "seendate": "2026-12-14T09:57:54.000Z",
+        "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+        "seendate": "2026-12-15T05:00:12.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Morocco appoints first ambassador to Israel to deepen ties",
+        "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new governmentMorocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government.“This is an exciting ⁠event for all citizens of Israel, p",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+        "seendate": "2026-12-14T22:54:23.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -58,7 +66,15 @@
         "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research findsKenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation.Organised groups known locally as “goons” have unleashed chaos at political rallies and <a hre",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-        "seendate": "2026-12-14T06:00:27.000Z",
+        "seendate": "2026-12-14T13:33:39.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+        "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to serviceSomali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier.After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbo",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+        "seendate": "2026-12-14T09:57:54.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -68,67 +84,67 @@
         "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
         "seendate": "2026-12-14T05:00:27.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-        "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekersEritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees. <a href=\"https://www.theguardian.com/",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-        "seendate": "2026-12-11T11:48:18.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-        "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekersTell us: are you affected by UK’s ban on entries from Eritrea?All Eritreans have been banned from visiting the UK in an unprecedented move by the UK governme",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-        "seendate": "2026-12-10T17:42:51.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "economy": [
       {
-        "title": "Is the US economy struggling or booming? Depends on your subway stop",
-        "summary": "In cities such as New York and Philadelphia, you can map the extremes of the ‘K-shaped’ economy street by streetWant to see a booming economy? Visit New York City or Philadelphia. Want to see an economy in trouble? Visit the very same cities.In New York, vacancies on Madison Avenue are at a 20-year l",
+        "title": "Warren Buffett’s will sets aside millions for his longtime employees",
+        "summary": "Billionaire leaves millions to family, assistant and CFO, and $100,000 for Berkshire Hathaway workers of six months or moreWarren Buffett’s will spells out that his wife will receive $100m and his three kids will each get $20m, but the billionaire also set aside money for all the longtime employees at Berkshire Hathaway headquarters.Deb",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
-        "seendate": "2026-12-13T12:00:05.000Z",
+        "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+        "seendate": "2026-12-15T00:34:43.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
-        "summary": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipesBernie remembers when her favorite recipe for a chocolate bundt cake required just a single box of cake mix.Adding in Kahlúa liqueur and topping it with a homemade syrup turned a simple mixture into a divine treat. But over the years, Bernie, a",
+        "title": "Three people injured in plane collision on the ground at New York’s JFK airport",
+        "summary": "Authorities say two planes, carrying a total of 310 passengers, clipped tails amid conditions of heavy fogThree people were injured in a collision between two planes on the ground at New York’s JFK international airport early on Tuesday, the latest in a series of recent safety-related <a href=\"https://www.theguardian.com/us-news/2026/dec/07/military",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
-        "seendate": "2026-12-12T12:00:33.000Z",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
+        "seendate": "2026-12-15T13:55:23.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-        "summary": "Global stock markets fall over fears US will continue to raise interest ratesOil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister.The US House of Representatives approved a resolution on Thursday <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us",
+        "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+        "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-        "seendate": "2026-12-11T10:10:35.000Z",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+        "seendate": "2026-12-14T15:35:35.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
-        "summary": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7%US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November.The S&amp;P fell 2.9% Thursday, while the Dow closed at 3.1%, or over 1,500 points, and the tech-heavy Nasdaq index was down",
+        "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+        "summary": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegalDonald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination.Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, levelin",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-        "seendate": "2026-12-10T22:02:47.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+        "seendate": "2026-12-14T17:21:14.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-        "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next yearThe US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months.In a unanimous decision, members of the central bank’s rate-setting board on Wednesday rai",
+        "title": "Kristen Welker on prepping for Meet the Press, exhilarating interviews – and grilling Trump",
+        "summary": "‘Common Ground’ series, pairing Democrats and Republicans, has become important franchise for NBCAfter more than three years as moderator of television’s longest-running show, NBC’s Meet the Press, Kristen Welker has developed a reputation among the US’s top lawmakers for difficult questions and extreme persistence.“I love doing Kristen’s show, but you’ve got to watch her,” said Senator John Kennedy,",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-        "seendate": "2026-12-09T22:49:18.000Z",
+        "url": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
+        "seendate": "2026-12-14T11:00:21.000Z",
         "domain": "theguardian.com"
       }
     ],
     "literature": [
+      {
+        "title": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock?",
+        "summary": "A painfully relevant retelling of the Middle East crisis that brought higher prices to ordinary people across the worldOne morning in 1919, Robert Graves went to visit his friend TE Lawrence, who had retired to All Souls College, Oxford, having failed to secure a state for the Arabs after the first world war. Graves found Lawrence deep in conversation with an American oilman, who was asking if it would be “",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/15/embargo-by-philip-delves-broughton-what-can-we-learn-from-the-70s-oil-shock",
+        "seendate": "2026-12-15T07:00:15.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Afternoon Hours of a Hermit by Patrick Cottrell review – grief, gender and the search for self-knowledge",
+        "summary": "A writer reflects on the death of his brother and their difficult family dynamic in this tense novel set in suburban AmericaDan Moran, the narrator of Patrick Cottrell’s second novel, Afternoon Hours of a Hermit, is a Korean-American writer in his late 30s who teaches fiction in New York. He returns to his adoptive parents’ home in a predominantly white Milwaukee suburb to attend a memorial dinner for his y",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/15/afternoon-hours-of-a-hermit-by-patrick-cottrell-review-grief-gender-and-the-search-for-self-knowledge",
+        "seendate": "2026-12-15T09:00:17.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "The Comets by Eoin McNamee review – powerful tales from Northern Ireland",
         "summary": "Danger, violence and heartbreak combine in an essential collection of shorter fiction spanning decades of love and lossMostly grounded in the uneasy borderlands between Northern Ireland and the Irish republic, and often drawing on factual material, Eoin McNamee’s unsettling narratives could be characterised as a form of urban mythology in which danger, violence and heartbreak are inextricably entwined. From",
@@ -152,232 +168,216 @@
         "url": "https://www.theguardian.com/books/picture/2026/dec/13/tom-gauld-on-the-readers-guide-to-prepping-for-an-emergency-cartoon",
         "seendate": "2026-12-13T16:00:08.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Stone cold classic: the shape-shifting genius of Nobel laureate Anne Carson",
-        "summary": "Poetry, essays, a novel in verse … The work of the Canadian author, who was awarded this year’s Nobel prize in literature, combines ancient love stories with a deadpan modern sensibility‘Yesterday I won the Nobel Prize. / Odd day.” Titled “9 October”, this is the poem, in its entirety, that Canadian poet Anne Carson wrote after&nbsp",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/13/stone-cold-classic-the-shape-shifting-genius-of-nobel-laureate-anne-carson",
-        "seendate": "2026-12-13T15:00:06.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "What Kitty, Mary and Lydia did next … Which of Jane Austen’s minor characters deserves a main role?",
-        "summary": "Sisters, aunts and castoff lovers … Jane Austen’s novels are populated by well-drawn extras. With The Other Bennet Sister returning for a Christmas special, which bit-part players are due their turn in the spotlight?Jane Austen’s heroines have serious main character energy. Most beloved of all is surely quick-witted and sensitive Lizzy Bennet in Pride and Prejudice, but many readers also have a place in the",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/13/what-kitty-mary-and-lydia-did-next-which-of-jane-austens-minor-characters-deserves-a-main-role",
-        "seendate": "2026-12-13T10:00:02.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "entertainment": [
       {
-        "title": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
-        "summary": "Musician behind Somebody That I Used to Know is claiming that he has ‘not received a single dollar’ from 2025 hitThe musician Gotye has sued Doechii and her record label over the sampling of his hit Somebody That I Used to Know in her track Anxiety, claiming in a lawsuit that he never approved use of the song and has “not received a single dollar” from the 2025 hit.Neither party in the copyright case",
+        "title": "The 50 best albums of 2026: No 4 – Robyn: Sexistential",
+        "summary": "After 2018’s muted Honey, Robyn returned to pop’s centre with a playful, curious record about becoming a single mother by day and a champion shagger by night• Share your top five albums of the year​ on socials with our handy template• Th",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
-        "seendate": "2026-12-11T20:24:34.000Z",
+        "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
+        "seendate": "2026-12-15T14:00:02.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "JK Rowling to skip world premiere of Harry Potter TV series amid backlash",
-        "summary": "Author will not attend London unveiling of big-budget HBO series amidst protests at other events over her trans viewsJK Rowling may be all over the Wizarding World of Harry Potter – except the red carpet.The divisive author will not attend the world premiere of HBO’s ambitious new <a href=\"https://www.theguardian.com/tv-and-radio/harry-potter-",
+        "title": "Bah humbug! Why are there no great Christmas films any more?",
+        "summary": "Streaming services are once again flooding viewers with festive movies but true rewatchable staples, like Elf and Home Alone, are hard to findA quick scroll through the charts provided by the major streaming services reveals exactly what you’d expect in the month of December: Christmas movies everywhere. What’s most striking, though, is the relatively narrow release window that dominates these charts. Some",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/jk-rowling-harry-potter-tv-series-premiere",
-        "seendate": "2026-12-11T19:00:39.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
+        "seendate": "2026-12-15T10:00:19.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
-        "summary": "Franchise head Rod Fergusson reveals what players can expect from the newly announced 2028 BioShock remake and teases the long-awaited fourth game in the series, Bioshock Memento MoriWhen you need troubled games shipped, you call Rod Fergusson. Earning a reputation as the industry’s “closer”, having wrapped up stalled titles from Bulletstorm to Gears of War to Diablo IV, Fergusson has made a career of parac",
+        "title": "‘I wanted it to be timeless’: how All I Want for Christmas Is You became a holiday classic",
+        "summary": "Originally released in 1994, Mariah Carey’s festive anthem is in its 24th week at No 1 in the USThe bags of bite-size Halloween candy had barely hit the clearance shelves but as I walked into Target the day after Halloween, I was suddenly surrounded by all manner of Christmas flotsam and jetsam. As I shopped amid the plastic Disney and Harry Potter ornaments, ugly novelty sweaters and mass-produced Elves-on",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori",
-        "seendate": "2026-12-11T16:00:47.000Z",
+        "url": "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic",
+        "seendate": "2026-12-15T11:00:07.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Jimmy Kimmel on Trump’s golf breaks: ‘No accountability, no shame’",
-        "summary": "The late-night host discussed Trump’s many days off the job and his new self-awarded ‘honorary special agent’ prizeOn his late-night show, Jimmy Kimmel mocked Donald Trump’s plan to hire foreign workers for his Florida resorts and his newest made-up award.Kimmel kicked off",
+        "title": "Best movies of 2026 in the US: No 4 – Tender Loving Care",
+        "summary": "Mike Leigh bowed out with a film about friendship and family as warm as it is stinging – beautifully acted and thrillingly realThe best movies of 2026 in the USMore on the best culture of 2026",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/culture/2026/dec/11/jimmy-kimmel-trump-golf",
-        "seendate": "2026-12-11T15:44:22.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care",
+        "seendate": "2026-12-15T12:00:08.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
-        "summary": "A heartfelt appeal for audiences not to spoil the movie won’t erase the flood of post-credit scenes, trailer easter eggs and titbits from the directors themselves that hint at what’s to comeImagine Marvel selling us a jigsaw puzzle in instalments, charging us for the privilege of acquiring the corner pieces, then asking us not to tell anyone what the picture looks like. Actually, you don’t have to imagine t",
+        "title": "Dionne Warwick, 86, announces retirement from performing: ‘My feet are getting a little tired’",
+        "summary": "Singer behind hits including Walk on By and I Say a Little Prayer bids farewell to fans after more than six decades on stageDionne Warwick has announced the end of an illustrious performing career that stretches back more than six decades.The singer, known for Walk on By, Do You Know the Way to San Jose and many more hits, posted a farewell message on social media. <a href=\"https://www.theguardia",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
-        "seendate": "2026-12-11T12:41:42.000Z",
+        "url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
+        "seendate": "2026-12-15T08:40:55.000Z",
         "domain": "theguardian.com"
       }
     ],
     "f1": [
       {
-        "title": "Fred Vasseur resigns from Ferrari F1 team principal role",
-        "summary": "Fred Vasseur has resigned as Ferrari team principal with immediate effect after four years in charge of the Formula 1 team.The Scuderia announced that it had accepted Vasseur's resignation on Monday morning, and will now be looking to find the Frenchman's successor. CEO Benedetto Vigna will assume his duties on an interim basis, as Ferrari assesses candidates ahead of the 2027 ...<a class='more' href='ht",
+        "title": "Williams chooses 50th anniversary for 2027 season launch date",
+        "summary": "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was officially incorporated 50 years ago. The team will then hold a two-week \"immersive fan experience\" in Waterloo, London from 11-28 February, with a handful of display cars from the team's history, including a showcar with the 2027 ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-14T09:25:07.000Z",
+        "url": "https://www.motorsport.com/f1/news/williams-chooses-50th-anniversary-for-2027-season-launch-date/10883001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-15T15:28:18.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Kimi Antonelli’s record-breaking F1 season in numbers",
-        "summary": "Youngest polesitterPrevious record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GPKimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the Chinese Grand Prix. The Italian outpaced team-mate George Russell by 0.222s to clinch pole at Shanghai ...<a class='more' hre",
+        "title": "Lando Norris reveals how F1 title eased his self-doubt: \"My lows are not as low\"",
+        "summary": "Lando Norris has revealed he no longer experiences the same levels of self-doubt following his 2025 Formula 1 world title: \"My lows are not as low.\"Norris won last year's world championship at the final round in Abu Dhabi, holding off Max Verstappen by just two points.With McLaren far adrift of a resurgent Mercedes at the start of the new rules era, though, Norris was unable to defend his ...<a class",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-14T08:11:16.000Z",
+        "url": "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-15T15:03:33.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Aston Martin terminates controversial F1 sponsorship deal with military contractor",
-        "summary": "The Aston Martin Formula 1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel.Aston Martin quietly announced the deal with Ondas on 18 November, with the Florida-based company featured on the nose of the AMR26 driven by Fernando Alonso and Lance Stroll in Las Vegas, Qatar and Abu ...<a class='more' href=",
+        "title": "Lewis Hamilton reacts to Fred Vasseur’s Ferrari F1 exit",
+        "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal.Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time world champion to Ferrari but also played a key role in his rise through the ranks of junior formulae. Then backed by McLaren, Hamilton won the F3 Euro Series and GP2 titles ...<a class='mo",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-13T19:28:59.000Z",
+        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-15T14:38:23.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "The story behind F1's world championship trophy",
-        "summary": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ultimate achievement in F1, it is a link between generations of champions. Engraved on its surface are the names of the drivers who have shaped the championship, creating a connection between past, present and ...<a class='more' href",
+        "title": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion",
+        "summary": "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion.The 20-year-old became F1’s youngest ever world champion after a dominant 2026 by taking the crown with four rounds remaining, while third-placed Russell finished 148 points behind.Mercedes mastering the regulation ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-13T16:00:03.000Z",
+        "url": "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-15T14:00:10.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "How delayed growth and an inferiority complex forged Red Bull’s Isack Hadjar",
-        "summary": "Standing 167 cm (5'6\") tall - 10 centimetres below the 2026 Formula 1 grid average of 177 cm - Isack Hadjar revealed that when he first climbed into single-seaters, the physical gap in the machinery was extreme enough to leave him fighting his own cockpit as much as his rivals.Appearing on Anas Bukhash’s #ABtalks podcast, the 22-year-old Red Bull Racing star opened up about experiencing ...<a class='more",
+        "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
+        "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1 world champion.After signing with the German brand then – which was made official one year later – Antonelli proved he was deserving of that support with success at every level. He won the WSK Euro Series and the ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-13T13:00:01.000Z",
+        "url": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-15T12:01:41.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
-        "summary": "\"The technology part became the noose that's tightening,\" as Daniel Thron said.",
+        "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
+        "summary": "\"We do things the way we do them.\"",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
-        "seendate": "2026-12-14T01:00:46.000Z",
+        "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/",
+        "seendate": "2026-12-15T12:51:24.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
-        "summary": "The man who was once young Batman (and Sonic, and Ezio) may just be regular Batman in games to come.",
+        "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
+        "summary": "Patch 12.2 is getting delayed, and further patches might take more time, too.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
-        "seendate": "2026-12-13T22:58:37.000Z",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+        "seendate": "2026-12-15T11:21:21.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
-        "summary": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the early days of Doom's development.",
+        "title": "Nvidia confirms how to pronounce ‘en-vid-ee-uh’ after politicians kept getting it wrong at Jensen Huang’s congress hearing",
+        "summary": "One for the oldies, perhaps?",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
-        "seendate": "2026-12-13T19:31:40.000Z",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
+        "seendate": "2026-12-15T11:11:52.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
-        "summary": "One of the best ideas they had for Deadly Shadows.",
+        "title": "OpenAI claims its new ChatGPT feature is better at using your computer than you",
+        "summary": "New autonomous Skydive feature can \"complete complex tasks in a fraction of the time it would take a human.\"",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
-        "seendate": "2026-12-13T18:41:21.000Z",
+        "url": "https://www.pcgamer.com/software/ai/openai-claims-its-new-chatgpt-feature-is-better-at-using-your-computer-than-you/",
+        "seendate": "2026-12-15T11:02:22.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
-        "summary": "The aquatic survival sim's captain sails us through the waters of his Steam library.",
+        "title": "Crowning the greatest FPS mode of all time through 1v1 combat—THE FINALS!",
+        "summary": "It all comes down to this: Team Deathmatch or Capture the Flag?",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
-        "seendate": "2026-12-13T17:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/fps/crowning-the-greatest-fps-mode-of-all-time-through-1v1-combat-the-finals/",
+        "seendate": "2026-12-14T21:33:23.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
       {
-        "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-        "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSBHow ‘FSB Centre 16’ has escalated Russian cyber-attacks against UKRussia launched a major cyber-attack on British energy systems, the UK has said, the firs",
+        "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+        "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weaponsUK politics live – latest updates<a href=\"https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-        "seendate": "2026-12-14T08:05:06.000Z",
+        "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+        "seendate": "2026-12-15T11:11:55.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Meta users around world report problems accessing Instagram, Facebook and WhatsApp",
-        "summary": "Tens of thousands have reported issues accessing social media platforms, according to outage tracker DowndetectorBusiness live – latest updatesTens of thousands of users across the globe have reported issues accessing Facebook, Inst",
+        "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+        "summary": "UK’s second biggest supermarket says breach linked to specialist site used to pre-order Christmas foodBusiness live – latest updatesSainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thou",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-        "seendate": "2026-12-14T09:35:13.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+        "seendate": "2026-12-15T16:08:57.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-        "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research findsKenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation.Organised groups known locally as “goons” have unleashed chaos at political rallies and <a hre",
+        "title": "Even AI agents get distracted by video games, study finds",
+        "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers sayIt’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game.Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris, Pong or Frogger",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-        "seendate": "2026-12-14T06:00:27.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+        "seendate": "2026-12-15T09:00:16.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
-        "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territoryAdvocates say the decision by the Trump administration’s Federal Communications Commission (FCC) to approve the permit request for <a href=\"https://www.theguardian.com/s",
+        "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+        "summary": "Issues affected Word, Teams, Powerpoint and Outlook in Europe while India’s largest airline cancelled 287 flightsMicrosoft service outages in India and western Europe hit business operations and forced India’s largest airline to cancel nearly 300 flights on Monday.In India, the tech giant’s Azure cloud computing service suffered outages. In Europe, “network-level issues” affected Microsoft’s 365 serv",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-        "seendate": "2026-12-13T15:54:09.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+        "seendate": "2026-12-14T18:26:54.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
-        "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusiveNvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday’s closed door session provided some fr",
+        "title": "The age of tech-dread is here – and I am ready to be more analogue than ever | Zoe Williams",
+        "summary": "Hackers are coming for our savings, our data and our fridges, while I’m suddenly dreaming of vinyl records, battery-fuelled torches and five-pound notesOn a true crime podcast the other day, someone was describing the amazing breakthroughs in DNA detection. Where once a perpetrator would have had to leave a full hair neatly on their victim in order to be identified, we’re getting towards the point where you",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
-        "seendate": "2026-12-12T12:00:35.000Z",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/14/age-of-tech-dread-shift-to-analogue",
+        "seendate": "2026-12-14T16:51:13.000Z",
         "domain": "theguardian.com"
       }
     ],
     "climate": [
       {
-        "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
-        "summary": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirrorDeath Valley national park, famed for its dramatic and harsh desert landscapes, has undergone a transformation after last week’s record rains. Vast low-lying salt flats that stretch across roughly 200 sq miles and sweep into towering peaks on all sides have been left gleaming under a large ancient",
+        "title": "The EPA is shuttering its web archive – a critical tool in fighting the climate crisis and pollution",
+        "summary": "Researchers, historians and activists are calling on the agency to reverse its decision, saying it will make it more difficult to fight for environmental justiceThe US Environmental Protection Agency (EPA) is planning to shut down a massive public archive of records that chronicles decades of the agency’s policies and responses to environmental disasters. The searchable da",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-        "seendate": "2026-12-12T15:00:37.000Z",
+        "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
+        "seendate": "2026-12-15T16:00:01.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’",
-        "summary": "Exotic fish, turtles and cephalopods are the visible signs of a warming ocean ecosystem that adapting in ways both fascinating and worryingMatt Wilbur has known for months that this El Niño would be different. The recurring weather pattern always brings warmer temperatures to the Pacific Ocean around San Diego, where he dives. But he didn’t expect the water to get this hot.On recent dives, he’s consi",
+        "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+        "summary": "US president speaks at ceremony for trade and transportation corridor linking countries including Uzbekistan and Armenia to EuropeTrump faces criticism for hosting G20 at his own resorts<a href=\"https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-put",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california",
-        "seendate": "2026-12-11T17:16:48.000Z",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+        "seendate": "2026-12-15T15:58:58.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-        "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollutionElon Musk’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detecte",
+        "title": "Jumbo squid may invade California waters warmed by El Niño",
+        "summary": "Scientists near Monterey Bay have spotted at least one large group of the voracious eaters, which can weigh as much as a small personThe last time a major El Niño warmed the waters off the coast of California, thousands of jumbo squid appeared in Monterey Bay. So when scientists with Monterey Bay Aquarium Research Institute (MBARI) saw a squad of jumbo squid during a remotely operated vehicle expedition off",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-        "seendate": "2026-12-11T16:07:57.000Z",
+        "url": "https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino",
+        "seendate": "2026-12-15T13:00:09.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "This nut could survive anything. Why are its crops coming up empty in California?",
-        "summary": "For decades, pistachios seemed particularly well suited to the US state. Now growers are confronting an agricultural puzzle with no easy answers“Blank, blank, blank, blank, blank.”Richard Matoian has grabbed a pair of hand clippers and is slicing open pistachios, one after another, in his orchard on the west side of Fresno, California. The crop is still ripening but each nut on the first tree reveals",
+        "title": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
+        "summary": "Elon Musk-owned company wants land next to rocket launch site that is important to threatened shorebirdsThe Texas parks and wildlife commission met on Friday morning to discuss the sale of Boca Chica state park in southern Texas to SpaceX, which owns a rocket launch site nextdoor to the parkland called Starbase.Environmental groups have criticized a potential sale, with one group saying it was concer",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
-        "seendate": "2026-12-10T15:00:31.000Z",
+        "url": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
+        "seendate": "2026-12-14T15:47:29.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
-        "summary": "The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coastThe Trump administration suspended funding from a powerful California coastal regulatory agency on Wednesday, deepening a conflict over what is permissible along the Golden state’s 1,100-mile coastline.For months, the federal government has clashed with",
+        "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+        "summary": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streamsNew testing has found microplastics in every water sample pulled from the Chesapeake Bay over the last two years.The Chesapeake Bay watershed is home to 18 million people who draw thei",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
-        "seendate": "2026-12-10T13:30:28.000Z",
+        "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+        "seendate": "2026-12-14T13:00:52.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -388,6 +388,14 @@
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created",
         "seendate": "2026-12-12T12:00:37.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
+        "summary": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate mazes, replicate rail networks and even apparently remember and learn. But how are these brainless blobs doing it? To understand the extraordinary capabilities",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
+        "seendate": "2026-12-15T05:00:13.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -412,14 +420,6 @@
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
         "seendate": "2026-12-10T19:24:11.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
-        "summary": "Researchers raise concern over ‘newer threats’ to lung health amid increase in home wood-burning in EnglandOlder people who heat their homes with solid fuel experience faster declines in their lung function, researchers have said.The finding comes from a 19-year study of nearly 20,000 people aged over 50 and living in England. Every two years they filled",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
-        "seendate": "2026-12-11T06:00:49.000Z",
         "domain": "theguardian.com"
       }
     ]
