@@ -1,5 +1,5 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-15T16:18:20.118Z",
+  "generatedAt": "2026-12-16T10:00:11.542Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
@@ -88,6 +88,30 @@ window.NEWS_CACHE = {
     ],
     "economy": [
       {
+        "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
+        "summary": "Instead of joint communiques, multilateral declarations or policies, this summit was largely a commercial transactionAway from the video call with Vladimir Putin denying he had ever invaded Ukraine and the insistence by Xi Jinping that China’s dominance of world manufacturing was a contribution to multilateralism, Donald Trump had an array of profitable side hustles going at the G20 summit at his Florida es",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
+        "seendate": "2026-12-15T17:03:47.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+        "summary": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next monthAfter months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally agreed to dates – from 19 January to 20 January – for the president to be deposed as part of his $10bn defamation lawsuit against the BBC, according to a court order.The parties set the d",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+        "seendate": "2026-12-15T17:36:26.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+        "summary": "Strategy from new CEO Meg O’Neill seeks ‘almost double’ returns of existing investment to drive debt reduction planBP has pushed back its forecast for the global decline in oil and gas demand to 2035 as it set out plans to make bigger returns from fossil fuels even at low market prices.The company previously predicted that global demand would peak in 2030, so its revised forecast suggests a longer pe",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+        "seendate": "2026-12-15T19:02:17.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Warren Buffett’s will sets aside millions for his longtime employees",
         "summary": "Billionaire leaves millions to family, assistant and CFO, and $100,000 for Berkshire Hathaway workers of six months or moreWarren Buffett’s will spells out that his wife will receive $100m and his three kids will each get $20m, but the billionaire also set aside money for all the longtime employees at Berkshire Hathaway headquarters.Deb",
         "source": "theguardian.com",
@@ -102,33 +126,25 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
         "seendate": "2026-12-15T13:55:23.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-        "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-        "seendate": "2026-12-14T15:35:35.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-        "summary": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegalDonald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination.Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, levelin",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-        "seendate": "2026-12-14T17:21:14.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Kristen Welker on prepping for Meet the Press, exhilarating interviews – and grilling Trump",
-        "summary": "‘Common Ground’ series, pairing Democrats and Republicans, has become important franchise for NBCAfter more than three years as moderator of television’s longest-running show, NBC’s Meet the Press, Kristen Welker has developed a reputation among the US’s top lawmakers for difficult questions and extreme persistence.“I love doing Kristen’s show, but you’ve got to watch her,” said Senator John Kennedy,",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
-        "seendate": "2026-12-14T11:00:21.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "literature": [
+      {
+        "title": "Virtue and Rosalind by Anne Serre review – thrilling novel of dream-like associations",
+        "summary": "The French author shuns the usual conventions of plot in favour of light and playful mini-stories that invite us to make left-field connections The author of 18 works of fiction, several of which have won major French literary prizes, Anne Serre gained wider recognition last year when her superb novel A&nbsp;Leopard-Skin Hat, about the deep relationship between a man known as “the Narrator” and his mentally",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/16/virtue-and-rosalind-by-anne-serre-review-thrilling-novel-of-dream-like-associations",
+        "seendate": "2026-12-16T07:00:32.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "This Is What Happens When Women Read by Julianna Glasse review – the evangelical who swapped the Bible for De Beauvoir",
+        "summary": "A Christian pop star finds liberation through books, but something about her journey of awakening jarsIn the dying days of Julianna Glasse’s marriage, her husband, the American baseball star Ben Zobrist, called her upstairs to their bedroom. On the floor was a pile of books belonging to Glasse, which he had found secreted around the house. Among them was Plato’s Republic, Simone de Beauvoir’s The Second Sex",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/16/this-is-what-happens-when-women-read-by-julianna-glasse-review-the-evangelical-who-swapped-the-bible-for-de-beauvoir",
+        "seendate": "2026-12-16T09:00:33.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock?",
         "summary": "A painfully relevant retelling of the Middle East crisis that brought higher prices to ordinary people across the worldOne morning in 1919, Robert Graves went to visit his friend TE Lawrence, who had retired to All Souls College, Oxford, having failed to secure a state for the Arabs after the first world war. Graves found Lawrence deep in conversation with an American oilman, who was asking if it would be “",
@@ -152,25 +168,33 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/books/2026/dec/14/the-comets-by-eoin-mcnamee-review-powerful-tales-from-northern-ireland",
         "seendate": "2026-12-14T07:00:27.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Can we afford to stop growing?",
-        "summary": "Whether to embrace economic growth is a question that’s divided the left since the industrial revolution. But without it progressive politics becomes much harderThis winter, 80% of English house­holds&nbsp;will get £100 off their energy bills. Andy Burnham has promised to prioritise the cost of living, giving ordinary people “breathing space” after the spikes in food, energy and housing costs of the past de",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing",
-        "seendate": "2026-12-13T12:00:03.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Tom Gauld on the reader’s guide to prepping for an emergency – cartoon",
-        "summary": "Continue reading...",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/picture/2026/dec/13/tom-gauld-on-the-readers-guide-to-prepping-for-an-emergency-cartoon",
-        "seendate": "2026-12-13T16:00:08.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "entertainment": [
+      {
+        "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+        "summary": "Ridiculous plot lurches and borderline gibberish storylines means that the new Avengers saga is a hollow, MacGuffin-stuffed misfireThey’re back … for another risk-free, zero-jeopardy spectacular in a massive Marvel megamovie, a weightless, frictionless epic on the theme of parental angst. It is also a projected box office cash-bonanza for which we can only paraphrase the apocryphal words of digital entrepre",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+        "seendate": "2026-12-15T23:00:21.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
+        "summary": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’Johnny Depp, formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series on the enigmatic and embattled actor nex",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+        "seendate": "2026-12-15T20:48:36.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Seth Meyers on the Mar-a-Lago G20: ‘Perfect encapsulation of everything that’s wrong with Trumpism’",
+        "summary": "Late-night hosts discussed Trump hosting world leaders at his own resort in Florida and his ‘honorary FBI agent’ awardLate-night hosts mocked the optics of Donald Trump hosting the G20 summit at his own resorts in Florida. <a href=\"https://www.theguardian.com/culture/2026/dec/15/seth-meyers-",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/culture/2026/dec/15/seth-meyers-trump-g20-mar-a-lago",
+        "seendate": "2026-12-15T16:03:06.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "The 50 best albums of 2026: No 4 – Robyn: Sexistential",
         "summary": "After 2018’s muted Honey, Robyn returned to pop’s centre with a playful, curious record about becoming a single mother by day and a champion shagger by night• Share your top five albums of the year​ on socials with our handy template• Th",
@@ -186,118 +210,126 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
         "seendate": "2026-12-15T10:00:19.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "‘I wanted it to be timeless’: how All I Want for Christmas Is You became a holiday classic",
-        "summary": "Originally released in 1994, Mariah Carey’s festive anthem is in its 24th week at No 1 in the USThe bags of bite-size Halloween candy had barely hit the clearance shelves but as I walked into Target the day after Halloween, I was suddenly surrounded by all manner of Christmas flotsam and jetsam. As I shopped amid the plastic Disney and Harry Potter ornaments, ugly novelty sweaters and mass-produced Elves-on",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic",
-        "seendate": "2026-12-15T11:00:07.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Best movies of 2026 in the US: No 4 – Tender Loving Care",
-        "summary": "Mike Leigh bowed out with a film about friendship and family as warm as it is stinging – beautifully acted and thrillingly realThe best movies of 2026 in the USMore on the best culture of 2026",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care",
-        "seendate": "2026-12-15T12:00:08.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Dionne Warwick, 86, announces retirement from performing: ‘My feet are getting a little tired’",
-        "summary": "Singer behind hits including Walk on By and I Say a Little Prayer bids farewell to fans after more than six decades on stageDionne Warwick has announced the end of an illustrious performing career that stretches back more than six decades.The singer, known for Walk on By, Do You Know the Way to San Jose and many more hits, posted a farewell message on social media. <a href=\"https://www.theguardia",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
-        "seendate": "2026-12-15T08:40:55.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "f1": [
       {
-        "title": "Williams chooses 50th anniversary for 2027 season launch date",
-        "summary": "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was officially incorporated 50 years ago. The team will then hold a two-week \"immersive fan experience\" in Waterloo, London from 11-28 February, with a handful of display cars from the team's history, including a showcar with the 2027 ...<a class='more'",
+        "title": "Why Ferrari's deficit in F1 is not just about power",
+        "summary": "According to Lewis Hamilton, Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better, a view shared by several of its rivals. Last summer, Lando Norris even suggested that the Scuderia would “embarrass” the opposition with a more competitive engine.The reality, however, is considerably more complex than that, as its now former team ...<a class='more' hr",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/williams-chooses-50th-anniversary-for-2027-season-launch-date/10883001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-15T15:28:18.000Z",
+        "url": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-16T09:37:13.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Lando Norris reveals how F1 title eased his self-doubt: \"My lows are not as low\"",
-        "summary": "Lando Norris has revealed he no longer experiences the same levels of self-doubt following his 2025 Formula 1 world title: \"My lows are not as low.\"Norris won last year's world championship at the final round in Abu Dhabi, holding off Max Verstappen by just two points.With McLaren far adrift of a resurgent Mercedes at the start of the new rules era, though, Norris was unable to defend his ...<a class",
+        "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
+        "summary": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur.Speaking on Sky Sports News after Vasseur resigned from his role as team principal with immediate effect citing \"personal reasons\", the 1997 Formula 1 world champion aimed his sharpest fire straight at Maranello’s cockpit - accusing Lewis Hamilton and Charles Leclerc of turning Ferrari’s 2026 season ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-15T15:03:33.000Z",
+        "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-16T00:40:18.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Lewis Hamilton reacts to Fred Vasseur’s Ferrari F1 exit",
+        "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
+        "summary": "Fred Vasseur’s sudden resignation on 14 December shook Maranello, yet Lewis Hamilton still controls how long his Ferrari chapter runs.Speaking on Sky Sports News hours after Vasseur stepped down citing \"personal reasons\", former Formula 1 driver and Sky pundit Martin Brundle reiterated that the 41-year-old’s Ferrari deal - currently running through 2027 - includes a unilateral driver ...<a class='more' h",
+        "source": "motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-16T00:30:16.000Z",
+        "domain": "motorsport.com"
+      },
+      {
+        "title": "Cadillac F1 overhaul continues as Marc Hynes and Pat Symonds leave",
+        "summary": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad.Hynes, Lewis Hamilton's former right-hand man and a long-time business associate of founding team boss Graeme Lowdon, joined Cadillac full-time ahead of its 2026 debut campaign as chief racing officer. But as first reported by Racer and ...<a class=",
+        "source": "motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-15T19:46:11.000Z",
+        "domain": "motorsport.com"
+      },
+      {
+        "title": "Lewis Hamilton, Charles Leclerc react to Fred Vasseur’s Ferrari F1 exit",
         "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal.Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time world champion to Ferrari but also played a key role in his rise through the ranks of junior formulae. Then backed by McLaren, Hamilton won the F3 Euro Series and GP2 titles ...<a class='mo",
         "source": "motorsport.com",
         "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-15T14:38:23.000Z",
-        "domain": "motorsport.com"
-      },
-      {
-        "title": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion",
-        "summary": "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion.The 20-year-old became F1’s youngest ever world champion after a dominant 2026 by taking the crown with four rounds remaining, while third-placed Russell finished 148 points behind.Mercedes mastering the regulation ...<a class='more'",
-        "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-15T14:00:10.000Z",
-        "domain": "motorsport.com"
-      },
-      {
-        "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
-        "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1 world champion.After signing with the German brand then – which was made official one year later – Antonelli proved he was deserving of that support with success at every level. He won the WSK Euro Series and the ...<a class='more'",
-        "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-15T12:01:41.000Z",
+        "seendate": "2026-12-15T16:57:11.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
-        "summary": "\"We do things the way we do them.\"",
+        "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
+        "summary": "Look, having Spirit City: Lofi Sessions on in the background all day makes me more productive, I swear.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/",
-        "seendate": "2026-12-15T12:51:24.000Z",
+        "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
+        "seendate": "2026-12-15T23:32:02.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
-        "summary": "Patch 12.2 is getting delayed, and further patches might take more time, too.",
+        "title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
+        "summary": "Matchmaking is coming back to Splitgate, Arena Reloaded, and Empulse, new projects \"across multiple genres\" are being prototyped, and some lessons have been learned.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
-        "seendate": "2026-12-15T11:21:21.000Z",
+        "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
+        "seendate": "2026-12-15T22:25:04.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Nvidia confirms how to pronounce ‘en-vid-ee-uh’ after politicians kept getting it wrong at Jensen Huang’s congress hearing",
-        "summary": "One for the oldies, perhaps?",
+        "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+        "summary": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
-        "seendate": "2026-12-15T11:11:52.000Z",
+        "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+        "seendate": "2026-12-15T20:18:58.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "OpenAI claims its new ChatGPT feature is better at using your computer than you",
-        "summary": "New autonomous Skydive feature can \"complete complex tasks in a fraction of the time it would take a human.\"",
+        "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+        "summary": "\"Game development is a completely different world to how it was six months ago,\" says Facepunch Studios founder Garry Newman.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/software/ai/openai-claims-its-new-chatgpt-feature-is-better-at-using-your-computer-than-you/",
-        "seendate": "2026-12-15T11:02:22.000Z",
+        "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+        "seendate": "2026-12-15T19:07:27.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Crowning the greatest FPS mode of all time through 1v1 combat—THE FINALS!",
-        "summary": "It all comes down to this: Team Deathmatch or Capture the Flag?",
+        "title": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
+        "summary": "\"I always keep the A, B, C version of a battle plan.\"",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/fps/crowning-the-greatest-fps-mode-of-all-time-through-1v1-combat-the-finals/",
-        "seendate": "2026-12-14T21:33:23.000Z",
+        "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
+        "seendate": "2026-12-15T17:50:41.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
+      {
+        "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+        "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeksCyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash.Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeate",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+        "seendate": "2026-12-16T06:02:47.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+        "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and BeijingThe future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami.“If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+        "seendate": "2026-12-16T05:06:20.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
+        "summary": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be savedApple has withheld the public release of controversial new features for its watch product that allow users to record summaries of their conversations, and recall the transcript of the last 15 seconds of a discussion, after privacy concerns.Earlier this year,",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
+        "seendate": "2026-12-16T05:21:33.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
+        "summary": "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative stone at industrial speed and scale.Its founder says the new technology will help revive a dwindling heritage craft by creating new work for skilled masons and making the",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+        "seendate": "2026-12-16T08:00:33.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
         "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weaponsUK politics live – latest updates<a href=\"https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real",
@@ -305,55 +337,15 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
         "seendate": "2026-12-15T11:11:55.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-        "summary": "UK’s second biggest supermarket says breach linked to specialist site used to pre-order Christmas foodBusiness live – latest updatesSainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thou",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-        "seendate": "2026-12-15T16:08:57.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Even AI agents get distracted by video games, study finds",
-        "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers sayIt’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game.Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris, Pong or Frogger",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-        "seendate": "2026-12-15T09:00:16.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
-        "summary": "Issues affected Word, Teams, Powerpoint and Outlook in Europe while India’s largest airline cancelled 287 flightsMicrosoft service outages in India and western Europe hit business operations and forced India’s largest airline to cancel nearly 300 flights on Monday.In India, the tech giant’s Azure cloud computing service suffered outages. In Europe, “network-level issues” affected Microsoft’s 365 serv",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
-        "seendate": "2026-12-14T18:26:54.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "The age of tech-dread is here – and I am ready to be more analogue than ever | Zoe Williams",
-        "summary": "Hackers are coming for our savings, our data and our fridges, while I’m suddenly dreaming of vinyl records, battery-fuelled torches and five-pound notesOn a true crime podcast the other day, someone was describing the amazing breakthroughs in DNA detection. Where once a perpetrator would have had to leave a full hair neatly on their victim in order to be identified, we’re getting towards the point where you",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/14/age-of-tech-dread-shift-to-analogue",
-        "seendate": "2026-12-14T16:51:13.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "climate": [
       {
-        "title": "The EPA is shuttering its web archive – a critical tool in fighting the climate crisis and pollution",
-        "summary": "Researchers, historians and activists are calling on the agency to reverse its decision, saying it will make it more difficult to fight for environmental justiceThe US Environmental Protection Agency (EPA) is planning to shut down a massive public archive of records that chronicles decades of the agency’s policies and responses to environmental disasters. The searchable da",
+        "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
+        "summary": "Researchers, historians and activists are calling on EPA to reverse its decision to ‘retire’ huge public archive of recordsThe US Environmental Protection Agency (EPA) is planning to shut down a huge public archive of records that chronicles decades of the agency’s policies and responses to environmental disasters. The searchable database of more than 116,000 documents",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
         "seendate": "2026-12-15T16:00:01.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
-        "summary": "US president speaks at ceremony for trade and transportation corridor linking countries including Uzbekistan and Armenia to EuropeTrump faces criticism for hosting G20 at his own resorts<a href=\"https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-put",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-        "seendate": "2026-12-15T15:58:58.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -379,9 +371,41 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
         "seendate": "2026-12-14T13:00:52.000Z",
         "domain": "theguardian.com"
+      },
+      {
+        "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
+        "summary": "Climate advocates say the Bipartisan American Affordability and Jobs Act will make it easier to build US pipelines and potentially resurrect Keystone XLA new permitting law is about to fast-track construction of fossil fuel pipelines in the US, alarming environmental groups.The law could help projects that inspired intense public opposition, including the Mountain Valley pipeline expansion in West Vi",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
+        "seendate": "2026-12-14T11:00:19.000Z",
+        "domain": "theguardian.com"
       }
     ],
     "science": [
+      {
+        "title": "Europe takes €260m step towards becoming independent space power",
+        "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bnEuropean nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to become an independent space power amid geopolitical and security tensions.They gave the green light to a €260m fund during a s",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
+        "seendate": "2026-12-15T18:24:28.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "‘A repository for knowledge’: rare Jurassic fossils from Dorset saved for UK",
+        "summary": "Exclusive: five museums secure collection of 81 specimens, some of which may have been discovered by pioneering fossil hunter Mary AnningIn a cramped museum storeroom in Lyme Regis, Paul Davis, a palaeontologist and geology curator, is sorting through boxes in search of an object that gives a glimpse into life millions of years ago. “Here it is!” he says. “Bingo! It may not look like much to the untrained e",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
+        "seendate": "2026-12-16T06:00:31.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The plants with ingenious defences against butterfly eggs",
+        "summary": "Some aristolochia have developed a pre-emptive strike in the battle with leaf-devouring birdwing caterpillarsCaterpillars can strip plant leaves bare, but one plant has fought back with a unique defence: it eliminates the eggs of caterpillars before they hatch on the leaves.Aristolochia plants typically use poisons to kill off cater",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/16/plant-aristolochia-birdwing-butterfly-eggs-caterpillars",
+        "seendate": "2026-12-16T06:00:31.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "World’s tiniest Christmas tree created at 1/50,000th the width of a human hair",
         "summary": "Scientists used 39 carbon and 17 hydrogen atoms to make fir-shaped molecule visible only with specialist microscopesWhile capital cities around the world compete to display the largest Christmas tree, scientists have created the world’s tiniest – and made it twinkle.Researchers have created a fir tree-shaped molecule comprised of just 39 carbon atoms and 17 hydrogen atoms and which is 1/50,000th the",
@@ -396,30 +420,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
         "seendate": "2026-12-15T05:00:13.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn",
-        "summary": "The brilliance of the ‘morning star’ means it will soon be visible even from the middle of a townUp before sunrise this week? Then you are in for a treat. The brilliant light of Venus will be visible even from the middle of a town. The chart shows the view looking south-east from London at 6am GMT on 15 December, but the view will be largely unchanged all week.About an hour before sunrise, Venus will",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/dec/14/starwatch-early-risers-treat-venus-brightens-pre-dawn",
-        "seendate": "2026-12-14T06:00:25.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Rare cat-sized crocodile roamed land in North America 100m years ago, study finds",
-        "summary": "Scientists discover that rare species previously only found in Asia and Europe hunted on land in what is today IdahoA crocodile ancestor the size of a house cat hunted small animals 100m years ago on land in what today is Idaho – rather than prowl swamps, marshes and other waters like its modern descendants, according to a new study describing North Am",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
-        "seendate": "2026-12-11T09:00:10.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-        "summary": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claimIt might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests.Scientists have found that people who reported drinking more beer or sharing their bed with others at such events were more attractive",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-        "seendate": "2026-12-10T19:24:11.000Z",
         "domain": "theguardian.com"
       }
     ]
