@@ -1,8 +1,16 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-16T10:00:11.542Z",
+  "generatedAt": "2026-12-17T02:54:53.138Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
+      {
+        "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+        "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargoThe UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo.The report was completed in Aug",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+        "seendate": "2026-12-16T16:31:39.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
         "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a hous",
@@ -33,19 +41,19 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
         "seendate": "2026-12-14T09:57:54.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-        "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in BrusselsThe EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security.The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Coun",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-        "seendate": "2026-12-14T05:00:27.000Z",
         "domain": "theguardian.com"
       }
     ],
     "conflict": [
       {
+        "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+        "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargoThe UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo.The report was completed in Aug",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+        "seendate": "2026-12-16T16:31:39.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
         "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a hous",
         "source": "theguardian.com",
@@ -76,55 +84,47 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
         "seendate": "2026-12-14T09:57:54.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-        "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in BrusselsThe EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security.The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Coun",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-        "seendate": "2026-12-14T05:00:27.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "economy": [
       {
-        "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
-        "summary": "Instead of joint communiques, multilateral declarations or policies, this summit was largely a commercial transactionAway from the video call with Vladimir Putin denying he had ever invaded Ukraine and the insistence by Xi Jinping that China’s dominance of world manufacturing was a contribution to multilateralism, Donald Trump had an array of profitable side hustles going at the G20 summit at his Florida es",
+        "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
+        "summary": "Healthcare workers and medical facilities begin to feel impacts of Trump’s cuts to Medicaid and Medicare Angel Hendrickson works in home care in LaPorte, Indiana, caring for clients with debilitating illnesses.In January, Hendrickson, 27, became one of the more than 343,000 peop",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
-        "seendate": "2026-12-15T17:03:47.000Z",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
+        "seendate": "2026-12-16T12:00:37.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-        "summary": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next monthAfter months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally agreed to dates – from 19 January to 20 January – for the president to be deposed as part of his $10bn defamation lawsuit against the BBC, according to a court order.The parties set the d",
+        "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
+        "summary": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential electionSmartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting technology’s role in the 2020 presidential election, is doubling down on efforts to get details on the network’s decision <a href=\"https://www.theguardian.com/media/2026/sep/03/maria-bartiromo",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-        "seendate": "2026-12-15T17:36:26.000Z",
+        "url": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
+        "seendate": "2026-12-16T20:59:39.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-        "summary": "Strategy from new CEO Meg O’Neill seeks ‘almost double’ returns of existing investment to drive debt reduction planBP has pushed back its forecast for the global decline in oil and gas demand to 2035 as it set out plans to make bigger returns from fossil fuels even at low market prices.The company previously predicted that global demand would peak in 2030, so its revised forecast suggests a longer pe",
+        "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+        "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a yearThe galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.The surging growth of datacenters to service",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-        "seendate": "2026-12-15T19:02:17.000Z",
+        "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+        "seendate": "2026-12-16T11:01:36.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Warren Buffett’s will sets aside millions for his longtime employees",
-        "summary": "Billionaire leaves millions to family, assistant and CFO, and $100,000 for Berkshire Hathaway workers of six months or moreWarren Buffett’s will spells out that his wife will receive $100m and his three kids will each get $20m, but the billionaire also set aside money for all the longtime employees at Berkshire Hathaway headquarters.Deb",
+        "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+        "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yardsAuthorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators a",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
-        "seendate": "2026-12-15T00:34:43.000Z",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+        "seendate": "2026-12-16T18:58:28.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Three people injured in plane collision on the ground at New York’s JFK airport",
-        "summary": "Authorities say two planes, carrying a total of 310 passengers, clipped tails amid conditions of heavy fogThree people were injured in a collision between two planes on the ground at New York’s JFK international airport early on Tuesday, the latest in a series of recent safety-related <a href=\"https://www.theguardian.com/us-news/2026/dec/07/military",
+        "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
+        "summary": "Lemme, which the reality TV star co-founded in 2022, is bought by German rival The Quality GroupBusiness live – latest updatesThe reality TV star Kourtney Kardashian Barker has sold her Lemme vitamin and supplement brand for a reporte",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
-        "seendate": "2026-12-15T13:55:23.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+        "seendate": "2026-12-16T12:25:49.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -172,127 +172,127 @@ window.NEWS_CACHE = {
     ],
     "entertainment": [
       {
-        "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
-        "summary": "Ridiculous plot lurches and borderline gibberish storylines means that the new Avengers saga is a hollow, MacGuffin-stuffed misfireThey’re back … for another risk-free, zero-jeopardy spectacular in a massive Marvel megamovie, a weightless, frictionless epic on the theme of parental angst. It is also a projected box office cash-bonanza for which we can only paraphrase the apocryphal words of digital entrepre",
+        "title": "Jimmy Kimmel on Trump and Xi Jinping: ‘The last two guys picked for the dodgeball team’",
+        "summary": "Late-night hosts discussed Trump sucking up to China at the G20 summit hosted at the president’s Florida resortsLate-night hosts recapped Donald Trump’s praise for China and other risible remarks at the G20 summit at his resorts in Florida. <a href=\"https://www.theguardian.com/culture/2026/d",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
-        "seendate": "2026-12-15T23:00:21.000Z",
+        "url": "https://www.theguardian.com/culture/2026/dec/16/jimmy-kimmel-trump-g20-xi-jinping",
+        "seendate": "2026-12-16T16:26:40.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
-        "summary": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’Johnny Depp, formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series on the enigmatic and embattled actor nex",
+        "title": "Give Me Some Sugah review – Taraji P Henson is irresistible in uplifting Netflix baking tale",
+        "summary": "Henson gets her sweetest role in years in heartwarming drama alongside Aunjanue Ellis-Taylor and Joey Bada$$Like a zesty lemon bar made with love from scratch, Give Me Some Sugah takes an otherwise sour and saccharine mix and transforms it into an utterly delicious surprise. Based on the true story of the same-name bakery that has been a fixture on Chicago’s South Shore for nearly 20 years, the Netflix film",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
-        "seendate": "2026-12-15T20:48:36.000Z",
+        "url": "https://www.theguardian.com/culture/2026/dec/16/give-me-some-sugah-netflix-movie-review",
+        "seendate": "2026-12-16T15:57:22.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Seth Meyers on the Mar-a-Lago G20: ‘Perfect encapsulation of everything that’s wrong with Trumpism’",
-        "summary": "Late-night hosts discussed Trump hosting world leaders at his own resort in Florida and his ‘honorary FBI agent’ awardLate-night hosts mocked the optics of Donald Trump hosting the G20 summit at his own resorts in Florida. <a href=\"https://www.theguardian.com/culture/2026/dec/15/seth-meyers-",
+        "title": "The lion, the witch and the Woodbine: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+        "summary": "The three-time Oscar winner seemed superb casting for Narnia’s supreme monarch in Greta Gerwig’s The Magician’s Nephew. And then the trailer was releasedTo look at Greta Gerwig’s forthcoming adaptation of The Magician’s Nephew is to see one potential pitfall after another. It is based on a book that has never been adapted for screen before, partly because everyone stops caring about Narnia around the time o",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/culture/2026/dec/15/seth-meyers-trump-g20-mar-a-lago",
-        "seendate": "2026-12-15T16:03:06.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "seendate": "2026-12-16T15:05:22.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "The 50 best albums of 2026: No 4 – Robyn: Sexistential",
-        "summary": "After 2018’s muted Honey, Robyn returned to pop’s centre with a playful, curious record about becoming a single mother by day and a champion shagger by night• Share your top five albums of the year​ on socials with our handy template• Th",
+        "title": "Doechii blames record label for uncleared Gotye sample amid $10m lawsuit",
+        "summary": "Rapper says label was ‘solely responsible’ for payments to musician after her hit Anxiety sampled Somebody That I Used to KnowThe musician Gotye has sued Doechii and her record label over the sampling of his hit Somebody That I Used to Know in her track Anxiety, claiming in a lawsuit that he never approved use of the song and has “not received a single dollar” from the 2025 hit.Neither party in the c",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
-        "seendate": "2026-12-15T14:00:02.000Z",
+        "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+        "seendate": "2026-12-16T15:06:23.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Bah humbug! Why are there no great Christmas films any more?",
-        "summary": "Streaming services are once again flooding viewers with festive movies but true rewatchable staples, like Elf and Home Alone, are hard to findA quick scroll through the charts provided by the major streaming services reveals exactly what you’d expect in the month of December: Christmas movies everywhere. What’s most striking, though, is the relatively narrow release window that dominates these charts. Some",
+        "title": "Is 2026 the year games awards finally got political?",
+        "summary": "People in the creative industries are increasingly using awards shows to express political convictions. It’s no surprise that game developers also want to be heardAt the glitzy Game Awards last week, not long after Lady Gaga stunned the live audience in Los Angeles by <a href=\"https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-ga",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
-        "seendate": "2026-12-15T10:00:19.000Z",
+        "url": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
+        "seendate": "2026-12-16T15:00:41.000Z",
         "domain": "theguardian.com"
       }
     ],
     "f1": [
       {
-        "title": "Why Ferrari's deficit in F1 is not just about power",
-        "summary": "According to Lewis Hamilton, Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better, a view shared by several of its rivals. Last summer, Lando Norris even suggested that the Scuderia would “embarrass” the opposition with a more competitive engine.The reality, however, is considerably more complex than that, as its now former team ...<a class='more' hr",
+        "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
+        "summary": "Until two days ago, Fred Vasseur was due to be at Ferrari's annual Christmas lunch with the media on Wednesday in his usual role as team principal of the Formula 1 team. His resignation on Monday, however, followed by the team's official statement, swept away that certainty and opened a new chapter.The news inevitably took most of the attention during the lunch, held in Maranello and instead ...<a class=",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-16T09:37:13.000Z",
+        "url": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-16T17:24:23.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
-        "summary": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur.Speaking on Sky Sports News after Vasseur resigned from his role as team principal with immediate effect citing \"personal reasons\", the 1997 Formula 1 world champion aimed his sharpest fire straight at Maranello’s cockpit - accusing Lewis Hamilton and Charles Leclerc of turning Ferrari’s 2026 season ...<a class='more'",
+        "title": "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"",
+        "summary": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in Maranello, Vigna wanted to express his gratitude to the Frenchman before settling into a long media session.A new team principal will be named, but the impression is that Vigna, who ...<a class=",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-16T00:40:18.000Z",
+        "url": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-16T17:07:40.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
-        "summary": "Fred Vasseur’s sudden resignation on 14 December shook Maranello, yet Lewis Hamilton still controls how long his Ferrari chapter runs.Speaking on Sky Sports News hours after Vasseur stepped down citing \"personal reasons\", former Formula 1 driver and Sky pundit Martin Brundle reiterated that the 41-year-old’s Ferrari deal - currently running through 2027 - includes a unilateral driver ...<a class='more' h",
+        "title": "Ferrari reveals name and launch date for 2027 F1 car",
+        "summary": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello.The Italian marque’s CEO Benedetto Vigna revealed the name and launch date at Ferrari's annual Christmas lunch with select media, including Motorsport.com, at the Scuderia's headquarters in Maranello.F1 is holding its second ...<a class='mor",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-16T00:30:16.000Z",
+        "url": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-16T17:01:03.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Cadillac F1 overhaul continues as Marc Hynes and Pat Symonds leave",
-        "summary": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad.Hynes, Lewis Hamilton's former right-hand man and a long-time business associate of founding team boss Graeme Lowdon, joined Cadillac full-time ahead of its 2026 debut campaign as chief racing officer. But as first reported by Racer and ...<a class=",
+        "title": "Cadillac F1 owners cleared from criminal investigation in United States",
+        "summary": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies.The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September.Said complaint alleged that Walter used his organisations - TWG Global, alongside Delaware Life Insurance and ...<a class='mo",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-15T19:46:11.000Z",
+        "url": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-16T16:53:58.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Lewis Hamilton, Charles Leclerc react to Fred Vasseur’s Ferrari F1 exit",
-        "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal.Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time world champion to Ferrari but also played a key role in his rise through the ranks of junior formulae. Then backed by McLaren, Hamilton won the F3 Euro Series and GP2 titles ...<a class='mo",
+        "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027",
+        "summary": "Lando Norris believes Mercedes is poised to continue its title winning form in the 2027 Formula 1 season, but has \"very good confidence\" in his McLaren squad going toe to toe with the works' team.Following a dominant start, Mercedes and Kimi Antonelli wrapped up both world championships with several rounds to spare. Mercedes' advantage gradually shrunk as Ferrari, McLaren and Red Bull all ...<a class='mo",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-15T16:57:11.000Z",
+        "url": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-16T15:00:04.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
-        "summary": "Look, having Spirit City: Lofi Sessions on in the background all day makes me more productive, I swear.",
+        "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
+        "summary": "CJ Cowan worked on several early Halo games, and also held a key narrative role on Destiny and The Taken King.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
-        "seendate": "2026-12-15T23:32:02.000Z",
+        "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+        "seendate": "2026-12-16T22:24:36.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
-        "summary": "Matchmaking is coming back to Splitgate, Arena Reloaded, and Empulse, new projects \"across multiple genres\" are being prototyped, and some lessons have been learned.",
+        "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
+        "summary": "Everyone can now grab their free skill point, courtesy of ResurrectEndlessFlame.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
-        "seendate": "2026-12-15T22:25:04.000Z",
+        "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+        "seendate": "2026-12-16T21:05:07.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
-        "summary": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
+        "title": "Marathon is getting a free 'Starter Edition' in early 2027",
+        "summary": "The Marathon Starter Edition is slated to go live in March alongside the big Evolved update.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
-        "seendate": "2026-12-15T20:18:58.000Z",
+        "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+        "seendate": "2026-12-16T20:25:45.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
-        "summary": "\"Game development is a completely different world to how it was six months ago,\" says Facepunch Studios founder Garry Newman.",
+        "title": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
+        "summary": "Google reverses decision to disable search for schools that reject its AI tools after FTC hits it with a $1 billion fine.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
-        "seendate": "2026-12-15T19:07:27.000Z",
+        "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
+        "seendate": "2026-12-16T19:40:48.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
-        "summary": "\"I always keep the A, B, C version of a battle plan.\"",
+        "title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
+        "summary": "Tainted Grail: A King Foretold comes out next year.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
-        "seendate": "2026-12-15T17:50:41.000Z",
+        "url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
+        "seendate": "2026-12-16T18:31:07.000Z",
         "domain": "pcgamer.com"
       }
     ],
@@ -307,39 +307,55 @@ window.NEWS_CACHE = {
         "domain": "theguardian.com"
       },
       {
-        "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-        "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and BeijingThe future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami.“If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters",
+        "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+        "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps a",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-        "seendate": "2026-12-16T05:06:20.000Z",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+        "seendate": "2026-12-16T15:25:57.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
-        "summary": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be savedApple has withheld the public release of controversial new features for its watch product that allow users to record summaries of their conversations, and recall the transcript of the last 15 seconds of a discussion, after privacy concerns.Earlier this year,",
+        "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+        "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a yearThe galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.The surging growth of datacenters to service",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
-        "seendate": "2026-12-16T05:21:33.000Z",
+        "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+        "seendate": "2026-12-16T11:01:36.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
-        "summary": "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative stone at industrial speed and scale.Its founder says the new technology will help revive a dwindling heritage craft by creating new work for skilled masons and making the",
+        "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+        "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology“Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases.Previously, users of BSL had to fingerspell these terms, letter by letter. A group of deaf teachers, sign linguists and computer exp",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
-        "seendate": "2026-12-16T08:00:33.000Z",
+        "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+        "seendate": "2026-12-16T11:08:31.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-        "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weaponsUK politics live – latest updates<a href=\"https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real",
+        "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+        "summary": "Revelations expected to raise further questions over suitability to lead world’s most valuable AI chip companyA timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his returnNvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previ",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-        "seendate": "2026-12-15T11:11:55.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+        "seendate": "2026-12-16T09:47:16.000Z",
         "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+        "summary": "Samples from homes showed elevated levels of ‘potentially toxic’ Pfas, study by Harvard researchers findsA new study led by researchers at Harvard has found that in the weeks following the January 2025 wildfires in Los Angeles, there were elevated levels of “potentially toxic” <a href=\"https://www.theguardian.com/e",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+        "seendate": "2026-12-16T14:42:15.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+        "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a yearThe galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.The surging growth of datacenters to service",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+        "seendate": "2026-12-16T11:01:36.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
         "summary": "Researchers, historians and activists are calling on EPA to reverse its decision to ‘retire’ huge public archive of recordsThe US Environmental Protection Agency (EPA) is planning to shut down a huge public archive of records that chronicles decades of the agency’s policies and responses to environmental disasters. The searchable database of more than 116,000 documents",
@@ -362,22 +378,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
         "seendate": "2026-12-14T15:47:29.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
-        "summary": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streamsNew testing has found microplastics in every water sample pulled from the Chesapeake Bay over the last two years.The Chesapeake Bay watershed is home to 18 million people who draw thei",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
-        "seendate": "2026-12-14T13:00:52.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
-        "summary": "Climate advocates say the Bipartisan American Affordability and Jobs Act will make it easier to build US pipelines and potentially resurrect Keystone XLA new permitting law is about to fast-track construction of fossil fuel pipelines in the US, alarming environmental groups.The law could help projects that inspired intense public opposition, including the Mountain Valley pipeline expansion in West Vi",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
-        "seendate": "2026-12-14T11:00:19.000Z",
         "domain": "theguardian.com"
       }
     ],
