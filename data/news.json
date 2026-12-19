@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-18T01:50:55.214Z",
+  "generatedAt": "2026-12-19T01:46:01.101Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
+      {
+        "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+        "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removalAn Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+        "seendate": "2026-12-18T20:06:26.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
         "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territoryDonald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.The US-b",
@@ -33,19 +41,19 @@
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
         "seendate": "2026-12-15T05:00:12.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Morocco appoints first ambassador to Israel to deepen ties",
-        "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new governmentMorocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government.“This is an exciting ⁠event for all citizens of Israel, p",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-        "seendate": "2026-12-14T22:54:23.000Z",
         "domain": "theguardian.com"
       }
     ],
     "conflict": [
       {
+        "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+        "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removalAn Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+        "seendate": "2026-12-18T20:06:26.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
         "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territoryDonald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.The US-b",
         "source": "theguardian.com",
@@ -76,17 +84,17 @@
         "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
         "seendate": "2026-12-15T05:00:12.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Morocco appoints first ambassador to Israel to deepen ties",
-        "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new governmentMorocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government.“This is an exciting ⁠event for all citizens of Israel, p",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-        "seendate": "2026-12-14T22:54:23.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "economy": [
+      {
+        "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+        "summary": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the USEver since the midterm elections, Lina Khan has been fielding calls from newly elected officials around the US who are asking for her advice.Her tenure as chair of the Fede",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+        "seendate": "2026-12-18T11:00:05.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
         "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firmLutnick testifies to Senate committee – follow live<a href=\"https://www.theguardian.com/us-news/2026/nov/22/howard-lutnick-nvidia-c",
@@ -96,39 +104,55 @@
         "domain": "theguardian.com"
       },
       {
+        "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
+        "summary": "State grappling with dramatic increase in cases of silicosis among mostly Latino workers installing countertopsCalifornia occupational health officials have approved a first-in-the-nation ban on the fabrication of certain artificial stone products as the state faces a worsening public health crisis of countertop workers contracting an incurable lung disease.Thursday’s unanimous vote",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+        "seendate": "2026-12-18T01:28:32.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
+        "summary": "Legislation limits current practice of hiring outside delivery companies, providing stronger worker protectionsThe New York City council approved legislation on Thursday aimed at overhauling Amazon’s delivery operations, with a landmark bill meant to improve street safety and enhance worker protections across the city.The council voted 41-8 to pass the Delivery Protection Act, which makes New York th",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+        "seendate": "2026-12-17T23:08:01.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
         "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect usersThe European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app.The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially min",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
         "seendate": "2026-12-17T13:16:11.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-        "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay togetherFormer Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service.The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in ea",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-        "seendate": "2026-12-17T12:00:38.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-        "summary": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential electionSmartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting technology’s role in the 2020 presidential election, is doubling down on efforts to get details on the network’s decision <a href=\"https://www.theguardian.com/media/2026/sep/03/maria-bartiromo",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
-        "seendate": "2026-12-16T20:59:39.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-        "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a yearThe galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.The surging growth of datacenters to service",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-        "seendate": "2026-12-16T11:01:36.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "literature": [
+      {
+        "title": "The White North Has Thy Bones by Dorian Ravenscroft review – this gothic novel is a delight",
+        "summary": "After a doomed Arctic expedition, the handful of survivors make unreliable narrators in a playful and chilling debutIt is 1860; HMS Melpomene has been lost in the Arctic on its hunt for the missing Franklin expedition, and only five survivors have limped home to England. Now one of them has murdered his family and been hanged for it. Journalist Harry Lambert is sent to glean a few quotes from the murderer’s",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/18/the-white-north-has-thy-bones-by-dorian-ravenscroft-review-this-gothic-novel-is-a-delight",
+        "seendate": "2026-12-18T07:00:02.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Elizabeth Gilbert: ‘The chaos and perversion of Alice in Wonderland creeped me out’",
+        "summary": "The Eat, Pray, Love author on how Pema Chödrön helped her through divorce and depression, the thrill of Vladimir Nabokov and being inspired by Hilary MantelMy earliest reading memory I faked reading before I got the hang of it. I have a distinct memory of sitting in a doctor’s surgery with my mother and paging through a women’s magazine as if&nbsp;I&nbsp;were completely absorbed in the",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/18/elizabeth-gilbert-the-chaos-and-perversion-of-alice-in-wonderland-creeped-me-out",
+        "seendate": "2026-12-18T10:00:04.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The best recent crime and thrillers – review roundup",
+        "summary": "A Knock at the Door by Louise Candlish; The Patriot by Ajay Chowdhury; The Christmas Tree Murders by Katie Lumsden; The Advent of Death by Alexandra Benedict; The Murdered Husband Returns by Mina SakuraiA Knock at the Door by Louise Cand",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/18/the-best-recent-and-thrillers-review-roundup",
+        "seendate": "2026-12-18T12:00:08.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Music Sets You Free by Ryuichi Sakamoto review – a synth pop pioneer’s testament",
         "summary": "He was sampled by Mariah Carey and inspired REM – but the composer remained intensely private until this memoirInfluential Japanese musician Ryuichi Sakamoto is perhaps best&nbsp;known for the ghostly theme to the David Bowie-starring film Merry&nbsp;Christmas, Mr Lawrence (an international hit in its own right, its harmonic line would later inspire REM’s Losing My Religion) and his Oscar-winning score for",
@@ -144,202 +168,186 @@
         "url": "https://www.theguardian.com/books/2026/dec/17/the-winter-guest-by-sarah-moss-audiobook-review-a-festive-tale-of-reckless-confessions",
         "seendate": "2026-12-17T14:00:41.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Meta planned to scan and destroy books to train AI systems, documents show",
-        "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m booksMeta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company by authors and publishers.Under the project, codenamed Project Vellum, the company allegedly set out to bu",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-        "seendate": "2026-12-16T18:39:55.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Virtue and Rosalind by Anne Serre review – thrilling novel of dream-like associations",
-        "summary": "The French author shuns the usual conventions of plot in favour of light and playful mini-stories that invite us to make left-field connections The author of 18 works of fiction, several of which have won major French literary prizes, Anne Serre gained wider recognition last year when her superb novel A&nbsp;Leopard-Skin Hat, about the deep relationship between a man known as “the Narrator” and his mentally",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/16/virtue-and-rosalind-by-anne-serre-review-thrilling-novel-of-dream-like-associations",
-        "seendate": "2026-12-16T07:00:32.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "This Is What Happens When Women Read by Julianna Glasse review – the evangelical who swapped the Bible for De Beauvoir",
-        "summary": "A Christian pop star finds liberation through books, but something about her journey of awakening jarsIn the dying days of Julianna Glasse’s marriage, her husband, the American baseball star Ben Zobrist, called her upstairs to their bedroom. On the floor was a pile of books belonging to Glasse, which he had found secreted around the house. Among them was Plato’s Republic, Simone de Beauvoir’s The Second Sex",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/16/this-is-what-happens-when-women-read-by-julianna-glasse-review-the-evangelical-who-swapped-the-bible-for-de-beauvoir",
-        "seendate": "2026-12-16T09:00:33.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "entertainment": [
       {
-        "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
-        "summary": "Olivia Rodrigo, Bad Bunny and Billie Eilish spoke out on ICE while Macklemore emerged as the year’s unlikely comradeOne of the most talked-about moments at the 2026 Grammys came when Billie Eilish accepted her award for song of t",
+        "title": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
+        "summary": "You need a degree in Marvel studies to enjoy its latest superhero outing – but charming sci-fi Project Hail Mary and the refreshingly simple Star Wars: Starfighter are beacons of hope for next yearWhat did we learn about Hollywood and geek cinema in 2026? Among other things, that the perfect Star Wars movie can be sold to audiences with no prior knowledge of Star Wars, while the ultimate Avengers movie dema",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
-        "seendate": "2026-12-17T17:20:39.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
+        "seendate": "2026-12-18T15:50:11.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "The 50 best albums of 2026: No 2 – Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
-        "summary": "Chronicling a love story from first infatuation to final regrets, these vivid songs by an acutely self-aware artist plunge the listener into the immediacy of every feeling• Share your top five albums of the year​ on socials with our handy template• <a href=\"https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-a",
+        "title": "Jimmy Kimmel on Congress overriding Trump’s Epstein files veto: ‘Maga fever has finally broken’",
+        "summary": "Late-night hosts discussed the unforced error of Trump vetoing the second Epstein files transparency act, which was quickly overruled by CongressLate-night hosts dissected Donald Trump’s veto of the second Epstein files transparency act",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/17/the-50-best-albums-of-2026-no-2-olivia-rodrigo-you-seem-pretty-sad-for-a-girl-so-in-love",
-        "seendate": "2026-12-17T14:00:40.000Z",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/jimmy-kimmel-epstein-veto-trump",
+        "seendate": "2026-12-18T15:42:13.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Seth Meyers on Mar-a-Lago G20: ‘The corruption of Trumpism was on full display’",
-        "summary": "Late-night hosts discussed the summit’s Trump-branded products and gold statue as the president dithered on an Epstein files billLate-night hosts mocked Donald Trump’s performance at the G20 summit and his refusal to pass a bipartisan transparency law for files related to <a href=\"https://www.th",
+        "title": "The 50 best albums of 2026: No 1 – Tinashe: Popstar",
+        "summary": "The US pop star mirrors her conflicted attitude to success – swaggering and stressed – in a wildly adventurous spread of club-pop held together by her keen melodic sensibility• Tinashe on making the album of the year• <a href=\"https://uploads.guim.co.uk/2026/12/14/cult_eoy_ALBUMS_SHARE.pn",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/culture/2026/dec/17/late-night-seth-meyers-trump-g20-mar-a-lago-epstein-files-bill",
-        "seendate": "2026-12-17T15:56:50.000Z",
+        "url": "https://www.theguardian.com/music/2026/dec/18/the-50-best-albums-of-2026-no-1-tinashe-popstar",
+        "seendate": "2026-12-18T14:00:09.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
-        "summary": "British promoter went from Brighton club nights to global stadiums, and brokered a series of major philanthropic eventsHarvey Goldsmith, the British concert promoter behind giant events such as Live Aid, has died aged 80 after a brief illness.A statement described the news as “a profound shock to his family and friends”, and heralded him as “the last of an era, a true giant of the business who helped",
+        "title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
+        "summary": "On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune: Part Three, two blockbusters-to-be sharing a prime release dateSome weekends at the AMC Empire in Times Square, one of the highest-grossing movie theaters in the US, the multiplex’s 25 screens will be playing as many as 40 different movies. The Empire’s offerings typically encompass wide-release mains",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
-        "seendate": "2026-12-17T13:58:14.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+        "seendate": "2026-12-18T13:36:46.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
-        "summary": "The director added that his favourite Bond film is Sean Connery’s Thunderball and that Pattinson ‘will have that inner darkness but also the hint of humour in his eyes’Robert Pattinson will be a “rock star” James Bond says Denis Villeneuve, the director who cast Pattinson in the role for the next film in the 007 series.Villeneuve was speakin",
+        "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+        "summary": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followupHakan Abrak looks delighted, and he has every reason to: his game studio, IO Interactive, released a huge hit game this year in the form of 007 First Light. La",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
-        "seendate": "2026-12-17T13:08:11.000Z",
+        "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+        "seendate": "2026-12-18T14:00:10.000Z",
         "domain": "theguardian.com"
       }
     ],
     "f1": [
       {
-        "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
-        "summary": "Fred Vasseur’s abrupt 14 December resignation did not just leave Ferrari scrambling for leadership - it raised an uncomfortable question about what sits on Maranello’s drawing boards for 2027.With no permanent replacement lined up and CEO Benedetto Vigna stepping in as an emergency interim boss, Sky Sports F1 reporter Craig Slater wondered whether the 58-year-old walked away after seeing ...<a class='mor",
+        "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
+        "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its two charities stopped doctors amputating his foot 42 years ago.All 11 teams, plus F1 and the FIA, will have representatives on the startline in London on 24 April for the 2027 marathon, with the money raised split equally ...<a class='more' h",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-17T19:00:04.000Z",
+        "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-18T20:00:02.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit",
-        "summary": "Ferrari is racing to find a permanent replacement for Fred Vasseur before the 2027 Formula 1 season begins, and Sky Sports pundit Karun Chandhok believes the Scuderia has its most valuable advisor sitting inside the garage.Speaking on Sky Sports News after Vasseur resigned with immediate effect on 14 December citing \"personal reasons\", the former F1 driver implored Ferrari’s hierarchy to ...<a class='mor",
+        "title": "Cadillac opens factory for F1 2030 V8 engines",
+        "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations.Located in Concord, North Carolina, next to GM’s Charlotte Technical Center, 238,000-square-foot facility \"brings together the people, tools and advanced testing and manufacturing capabilities ...<a class='",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-17T18:00:03.000Z",
+        "url": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-18T19:58:50.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "How a grandfather's F1 surprise kept getting bigger: \"Best present I've ever had\"",
-        "summary": "A FaceTime call between an Austin content creator and her grandfather became one of the warmest fan stories of Formula 1's 2026 United States Grand Prix weekend.Caroline Dobbs posted the clip five days before the race at the Circuit of the Americas. The on-screen caption calls her grandfather, known to the family as Papa Joe, the \"biggest racing fan ever\". By 17 December the reel had gone ...<a class='mo",
+        "title": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat",
+        "summary": "Max Verstappen has never hidden his indifference to end-of-season galas - or to finishing anywhere other than P1.On Saturday 12 December, the four-time Formula 1 world champion missed the 2026 FIA Awards in Shanghai, marking the second consecutive year he skipped the governing body’s annual prize-giving ceremony after illness kept him away from Tashkent in 2025.Rather than joining ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-17T17:29:23.000Z",
+        "url": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-18T19:00:04.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
-        "summary": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as “our year” during its title drought in the ground effect era.The Silver Arrows dominated its way to a ninth constructors’ title and 10th drivers’ crown via Kimi Antonelli this season to end a barren championship run that stretched back to 2021.That is because Mercedes failed to master the switch to ...<a class='more' href",
+        "title": "Red Bull adds another Dutch talent to its F1 junior programme",
+        "summary": "Having won the Spanish Formula 4 title, Kasper Schormans has become the latest member of Red Bull’s development programme, aimed at bringing young talent into Formula 1.Schormans is the second Dutch member of the Red Bull Junior Team, alongside Rocco Coronel.The 17-year-old from Born, in the Dutch province of Limburg, has made a flying start to his single-seater career over the past ...<a class='more",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-17T17:00:03.000Z",
+        "url": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-18T17:07:59.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Max Verstappen moved to tears by Gianpiero Lambiase farewell video",
-        "summary": "Max Verstappen wiped away tears as he watched a compilation of his best moments with his now-former race engineer Gianpiero Lambiase, who he won four consecutive Formula 1 titles with.Their time together began with victory in Spain on Verstappen's Red Bull debut in 2016 and finished with another win at this month's Abu Dhabi finale.During an interview with Viaplay, hosted by former driver ...<a class",
+        "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
+        "summary": "Whoever replaces Fred Vasseur at Ferrari inherits more than a power-unit deficit - they inherit a garage that spent late 2026 tripping over itself.Asked by Jake Humphrey on an emergency episode of High Performance Racing whether Maranello’s next boss should immediately establish a number-one driver between Lewis Hamilton and Charles Leclerc, former Aston Martin and Alpine chief Otmar ...<a class='more' h",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-17T16:54:24.000Z",
+        "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-18T15:00:03.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "6 underappreciated games to buy in the Steam Winter Sale",
-        "summary": "It's that time of year again! Here are some of our less obvious suggestions for your Steam Sale shopping cart.",
+        "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+        "summary": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
-        "seendate": "2026-12-18T00:27:20.000Z",
+        "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+        "seendate": "2026-12-19T00:11:02.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
-        "summary": "Strategy publisher doubles down on AI use following recent controversy, mandating it company-wide.",
+        "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+        "summary": "Rules for third-party events on Steam are being changed to make things better for organizers, and to avoid the problem that brought down the Next Fest planned for February.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
-        "seendate": "2026-12-17T21:04:26.000Z",
+        "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+        "seendate": "2026-12-18T22:18:01.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
-        "summary": "The hardcore ruleset is available for testing right now before it launches next year.",
+        "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+        "summary": "Fly before you buy.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
-        "seendate": "2026-12-17T21:02:52.000Z",
+        "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+        "seendate": "2026-12-18T20:04:21.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "The first 10 GTA 6 mods we want when it comes to PC",
-        "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
+        "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+        "summary": "Epic hasn't said what kind of issue, whether technical or administrative, has created the problem.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
-        "seendate": "2026-12-17T19:28:13.000Z",
+        "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+        "seendate": "2026-12-18T18:10:17.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
-        "summary": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
+        "title": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
+        "summary": "CD Projekt wants you to be fully immersed in \"being a professional monster hunter.\"",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
-        "seendate": "2026-12-17T18:14:30.000Z",
+        "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
+        "seendate": "2026-12-18T17:20:22.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
       {
-        "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-        "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yardsAuthorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators a",
+        "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+        "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record• Have you protected your passwords? What to do if you’re caught in a data hackBritain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-        "seendate": "2026-12-16T18:58:28.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+        "seendate": "2026-12-18T08:22:11.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
-        "summary": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here?Somehow, suddenly, everything started looking the same. At some point in the past six months, every high street and every shop in the country became indistinguishable from one another. Look at your own town or city – how many restaurants, takeaways, corner sho",
+        "title": "Doctors fear AI could hurt patients, but they’re still training it",
+        "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose diseaseFor roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist.Shaping the technology from the inside has its draw. “I can at least try my best to ensure",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
-        "seendate": "2026-12-17T08:36:01.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+        "seendate": "2026-12-18T12:51:48.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-        "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay togetherFormer Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service.The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in ea",
+        "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+        "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups sayThe British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “<a href=\"https://www.theguardian.com/global-development/2026/jul/29/uk-immigration-ai-age-facial-recognition-ch",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-        "seendate": "2026-12-17T12:00:38.000Z",
+        "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+        "seendate": "2026-12-18T09:00:02.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
-        "summary": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your painAs it often does, the opening sketch of Saturday Night Live got to the heart of the matter. The actor Bowen Yang, in the role of Nvidia boss Jensen Huang, said that in his evidence to Congress he would be",
+        "title": "HSBC prevents AI agents from accessing customer accounts",
+        "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technologyHSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”.The leading British bank, which has 41 million global customers, said banking needed a “safe route” for agents before it fully embraced the technology and let",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-        "seendate": "2026-12-17T06:00:05.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+        "seendate": "2026-12-17T13:33:05.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-        "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on studentsGoogle has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products meant for schools.As part of the agreement with the US Federal Trade Commission, the tech company agreed t",
+        "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+        "summary": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in planA potential ban on smartphones for primary schoolchildren and free bus travel for 16- and 17-year-olds were among measures intended to “reclaim childhood” in Andy Burnham’s 10-year plan.The prime minister told children and young adults “we are backing you as a country” as he announced his",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-        "seendate": "2026-12-16T19:09:31.000Z",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
+        "seendate": "2026-12-17T18:44:07.000Z",
         "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "Scientists discover first new land mammal in the US for 88 years",
+        "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountainsScientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote San Juan mountains of south-west Colorado.The tiny mammal, measuring just 76mm (3in) long and weighing less than 5g, will be called the Miipʉvʉch",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+        "seendate": "2026-12-18T22:38:28.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Crack in California cliffside amid record tides prompts emergency repair work",
         "summary": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appearedAn alarming crack in a southern California cliffside below a luxury hotel has prompted emergency repair work, as record high tides and storms continue to hit the region’s shoreline during an El Niño year.Video captured by an observer this week showed debris toppled down a slope and dust spewed int",
@@ -371,17 +379,25 @@
         "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
         "seendate": "2026-12-16T14:42:15.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-        "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a yearThe galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.The surging growth of datacenters to service",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-        "seendate": "2026-12-16T11:01:36.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "science": [
+      {
+        "title": "Woman experienced ‘hibernation-like’ state in winter for more than 30 years",
+        "summary": "Scientists investigate patient who became torpid every winter and displayed traits found in hibernating animalsIn winter many animals go into hibernation, a state of reduced metabolic activity with markedly low body temperature. This adaptation helps them survive the cold weather and reduced food supply. As a rule primates, including humans, do not hibernate.This is why a recent <a href=\"https://pure",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+        "seendate": "2026-12-18T06:00:04.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Natural look or a trick for treats? Canine scientists scrutinise ‘puppy-dog eyes’",
+        "summary": "Researchers to investigate when the doleful expression first emerges and want to enlist pets and their owners to helpIt is a doleful, imploring look that can make dog owners melt. Now researchers are exploring just when canine companions develop the ability to pull the puppy-dog eyes – and they want retriever owners to help.Experts are hoping to unpick at what age <a href=\"https://www.theguardian.com",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes",
+        "seendate": "2026-12-18T13:10:16.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
         "summary": "Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel cameraNasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large. Many of these initial images from the <a href=\"https://science.nasa.gov/missio",
@@ -404,22 +420,6 @@
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/science/audio/2026/dec/17/science-time-royal-institution-christmas-lectures-interstellar-podcast",
         "seendate": "2026-12-17T05:00:05.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
-        "summary": "Clinical trial to assess efficacy of Tamiflu in sickest patients finds it may cause harmA common antiviral treatment for the flu does not improve survival in critically ill patients and may even cause harm, according to a clinical trial that assessed the drug’s effectiveness in intensive care units.Tamiflu, or oseltamivir, has been prescribed for influenza for more than two decades, with studies show",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
-        "seendate": "2026-12-16T23:30:57.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "How London’s foxes learned to outfox their country cousins and urban rivals",
-        "summary": "City residents are familiar with confident urban colonies – and now a study proves their resourcefulness and ingenuityFoxes are no newcomers to London, having colonised the capital more than 90 years ago and formed, in the process, one of the world’s oldest urban colonies.But while they are loved and loathed in equal measure by the city’s residents, at least they have been putting those decades to go",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/16/how-londons-foxes-learned-to-outfox-their-country-cousins-and-urban-rivals",
-        "seendate": "2026-12-16T18:11:18.000Z",
         "domain": "theguardian.com"
       }
     ]
