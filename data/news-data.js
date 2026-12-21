@@ -1,8 +1,16 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-20T01:31:13.071Z",
+  "generatedAt": "2026-12-21T01:40:17.990Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
+      {
+        "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+        "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consentAn academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent.The study, <a href=\"https://www.nature.com/articles",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+        "seendate": "2026-12-20T06:00:59.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
         "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removalAn Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he",
@@ -33,19 +41,19 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
         "seendate": "2026-12-16T16:31:39.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-        "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a hous",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-        "seendate": "2026-12-15T05:00:12.000Z",
         "domain": "theguardian.com"
       }
     ],
     "conflict": [
       {
+        "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+        "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consentAn academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent.The study, <a href=\"https://www.nature.com/articles",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+        "seendate": "2026-12-20T06:00:59.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
         "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removalAn Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he",
         "source": "theguardian.com",
@@ -76,17 +84,17 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
         "seendate": "2026-12-16T16:31:39.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-        "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a hous",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-        "seendate": "2026-12-15T05:00:12.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "economy": [
+      {
+        "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breachesIn 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports. These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+        "seendate": "2026-12-20T14:00:07.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
         "summary": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the USEver since the midterm elections, Lina Khan has been fielding calls from newly elected officials around the US who are asking for her advice.Her tenure as chair of the Fede",
@@ -118,23 +126,31 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
         "seendate": "2026-12-17T23:08:01.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-        "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect usersThe European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app.The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially min",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-        "seendate": "2026-12-17T13:16:11.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "literature": [
+      {
+        "title": "Need a last-minute Christmas present? The best books to give every type of reader",
+        "summary": "What to buy the spy fiction fan who’s finished the Slow Horses series, or the Booker‑inspired newcomer to weird fiction? A guide to literary stocking-fillers for everyone in your lifeChristmas is, I think we can all agree, a complete nightmare. It may be more blessed to give than to receive, but when it comes to scarves, biscuits in fancy boxes, soaps and scented candles, it is cursed both to give and to re",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader",
+        "seendate": "2026-12-20T12:00:09.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Kink, wine or walking: which of the new book clubs is right for you?",
         "summary": "Reading groups have had a glow up. As a serial attender, here’s my guide to the best of the bunch – and my surefire rules for successOne of my book clubs recently met to discuss Laurie Lee’s Village Christmas, a romantic but never sentimental look at the England of carol singing, present wrapping, rustic fires and festive feasts. It",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/books/2026/dec/19/kink-wine-or-walking-which-of-the-new-book-clubs-is-right-for-you",
         "seendate": "2026-12-19T09:00:32.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Tom Gauld on Scrooge – cartoon",
+        "summary": "Continue reading...",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/picture/2026/dec/20/tom-gauld-on-scrooge-cartoon",
+        "seendate": "2026-12-20T16:00:09.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -151,22 +167,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/books/2026/dec/18/elizabeth-gilbert-the-chaos-and-perversion-of-alice-in-wonderland-creeped-me-out",
         "seendate": "2026-12-18T10:00:04.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "The best recent crime and thrillers – review roundup",
-        "summary": "A Knock at the Door by Louise Candlish; The Patriot by Ajay Chowdhury; The Christmas Tree Murders by Katie Lumsden; The Advent of Death by Alexandra Benedict; The Murdered Husband Returns by Mina SakuraiA Knock at the Door by Louise Cand",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/18/the-best-recent-and-thrillers-review-roundup",
-        "seendate": "2026-12-18T12:00:08.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Music Sets You Free by Ryuichi Sakamoto review – a synth pop pioneer’s testament",
-        "summary": "He was sampled by Mariah Carey and inspired REM – but the composer remained intensely private until this memoirInfluential Japanese musician Ryuichi Sakamoto is perhaps best&nbsp;known for the ghostly theme to the David Bowie-starring film Merry&nbsp;Christmas, Mr Lawrence (an international hit in its own right, its harmonic line would later inspire REM’s Losing My Religion) and his Oscar-winning score for",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/17/music-sets-you-free-by-ryuichi-sakamoto-review-a-synth-pop-pioneers-testament",
-        "seendate": "2026-12-17T07:00:06.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -214,90 +214,114 @@ window.NEWS_CACHE = {
     ],
     "f1": [
       {
-        "title": "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems",
-        "summary": "When Max Verstappen finally broke his decade-long Marina Bay drought to claim his first Singapore Grand Prix victory on 11 October 2026, he did it without a working microphone.Reflecting on a decade together during their farewell episode of Red Bull Racing’s Talking Bull podcast, Verstappen pointed to that 62-lap night race as the ultimate proof of the instinctive shorthand he built with ...<a class='mor",
+        "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+        "summary": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver.Hamilton and Leclerc were far more evenly matched in their second season as team-mates. The seven-time champion won in Barcelona in June and Leclerc secured a win at the British Grand Prix a month later. The Maranello duo ended the season fifth ...<a class",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-19T16:00:04.000Z",
+        "url": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-20T23:55:12.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola",
-        "summary": "Twelve laps, a few burnouts, and the culmination of a year that has already gone down in the history of motor racing and Italian sport. Andrea Kimi Antonelli set Autodromo Enzo e Dino Ferrari ablaze with passion on Saturday, amidst Emilia-Romagna’s fog and mist – typical from the region in December.Two stints of six laps each, interspersed with burnouts on the main straight. This is the ...<a class='more",
+        "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
+        "summary": "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans.Reflecting on a decade together during their farewell episode of Red Bull Racing’s Talking Bull podcast, outgoing race engineer Gianpiero Lambiase pointed out how close Max Verstappen came to rewriting the record books even further in 2023. \"What people perhaps don't quite realise is that had ...<a class='more",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-19T14:46:39.000Z",
+        "url": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-20T16:00:04.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"",
-        "summary": "Emily in Paris star Lily Collins has shared details on the hot laps experience with Cadillac Formula 1 driver Sergio Perez, which was filmed as part of the upcoming series of the Netflix show.Collins was promoting the sixth season of the romantic comedy, which will be released on 24 December. Netflix has said the final season takes Collins’s character to Greece and Monaco, and Collins was ...<a class='mo",
+        "title": "Oscar Piastri under \"no illusion\" McLaren's 2027 F1 car will \"magically solve all my problems\"",
+        "summary": "McLaren Formula 1 driver Oscar Piastri has tempered expectations for 2027 after finishing a difficult 2026 season with three consecutive podiums.The Australian driver claimed next year's McLaren is unlikely to fix the problems that left him without a grand prix win in 2026, and said the work to close the gap is still largely his.He ended the year seventh in the standings with 200 points ...<a class='",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-19T14:30:02.000Z",
+        "url": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-20T14:30:04.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Martin Brundle recalls Kim Kardashian Monaco GP run-in and admits F1 grid walk still scares him",
-        "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle has admitted that his famous F1 grid walk still leaves him nervous almost three decades after he first tried it.Speaking on The Chris Evans Breakfast Show on Virgin Radio, Brundle discussed what draws him to live broadcasting.“You know what, when you’re a bit frightened you feel alive, and that’s what I like about live ...<a class='more' hr",
+        "title": "Why Martin Brundle names Ayrton Senna as greatest F1 driver",
+        "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle explained why he rates Ayrton Senna as the greatest driver of all time, and how the Brazilian’s approach differed from Michael Schumacher’s.Speaking on The Chris Evans Breakfast Show on Virgin Radio, the former Benetton driver noted that Sir Jackie Stewart and Sir Stirling Moss both named Juan Manuel Fangio as the best ever, and ...<a class='mo",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/martin-brundle-recalls-kim-kardashian-monaco-gp-run-in-and-admits-f1-grid-walk-still-scares-him/10883907/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-19T13:30:02.000Z",
+        "url": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-20T13:30:03.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Otmar Szafnauer questions Ferrari's handling of Fred Vasseur's shock F1 exit",
-        "summary": "Former Formula 1 team principal Otmar Szafnauer is not taking Ferrari’s official line on Fred Vasseur’s sudden exit at face value.Speaking to host Jake Humphrey on an emergency episode of High Performance Racing hours after Vasseur resigned with immediate effect on 14 December, the former Aston Martin and Alpine boss bluntly labelled Maranello’s top seat \"a poisoned chalice\" - and ...<a class='more' href",
+        "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
+        "summary": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started.Sitting beside Max Verstappen one last time on Red Bull Racing’s Talking Bull podcast following their final race together in Abu Dhabi, outgoing race engineer Gianpiero Lambiase exposed a decade-old secret from May 2016 - and saved a razor-sharp callback for their goodbye. When Red Bull promoted ...<a class='mo",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-calls-ferrari-job-a-poisoned-chalice-and-questions-personal-reasons-behind-fred-vas/10883099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-19T13:00:02.000Z",
+        "url": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-20T13:00:03.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
-        "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
+        "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+        "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-        "seendate": "2026-12-20T00:19:38.000Z",
+        "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+        "seendate": "2026-12-21T01:05:14.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-        "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
+        "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+        "summary": "\"It's a great example of the saying, 'a rising tide lifts all boats.'\"",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-        "seendate": "2026-12-19T22:50:57.000Z",
+        "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+        "seendate": "2026-12-20T21:27:12.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
-        "summary": "CD Projekt and BioWare have a lot of shared history.",
+        "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+        "summary": "Grand Theft Articuno.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-        "seendate": "2026-12-19T22:41:17.000Z",
+        "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+        "seendate": "2026-12-20T20:41:10.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
-        "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+        "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+        "summary": "What could it mean?",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-        "seendate": "2026-12-19T20:09:16.000Z",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+        "seendate": "2026-12-20T19:59:36.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
-        "summary": "Like a Thanksgiving meal, the sides are the best part.",
+        "title": "What's your top videogame track of 2026?",
+        "summary": "Looking back on the year.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-        "seendate": "2026-12-19T18:43:29.000Z",
+        "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+        "seendate": "2026-12-20T18:00:00.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
+      {
+        "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+        "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts sayA wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations.Cybersecurity companies specialising in helping organisations deal with hacks are",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+        "seendate": "2026-12-19T17:00:41.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "How long can organisations keep your data, and should you be concerned?",
+        "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many yearsCustomers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their information had been stolen.You may have moved o",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+        "seendate": "2026-12-20T12:00:05.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+        "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressuresLeading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist.A Guardian investigation has found the fashion retailer Asos has in",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+        "seendate": "2026-12-19T14:00:38.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
         "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record• Have you protected your passwords? What to do if you’re caught in a data hackBritain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national",
@@ -313,33 +337,17 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
         "seendate": "2026-12-18T12:51:48.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-        "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups sayThe British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “<a href=\"https://www.theguardian.com/global-development/2026/jul/29/uk-immigration-ai-age-facial-recognition-ch",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-        "seendate": "2026-12-18T09:00:02.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "HSBC prevents AI agents from accessing customer accounts",
-        "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technologyHSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”.The leading British bank, which has 41 million global customers, said banking needed a “safe route” for agents before it fully embraced the technology and let",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-        "seendate": "2026-12-17T13:33:05.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
-        "summary": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in planA potential ban on smartphones for primary schoolchildren and free bus travel for 16- and 17-year-olds were among measures intended to “reclaim childhood” in Andy Burnham’s 10-year plan.The prime minister told children and young adults “we are backing you as a country” as he announced his",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
-        "seendate": "2026-12-17T18:44:07.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
+        "summary": "Can the giant sequoias prevail in an era of megafires?Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to reach astonishing heights – with some soaring taller than the Statue of Liberty.Humans have long revered these mighty trees, which grow only under precise conditions in a narrow band on the western slope of California’s Sierra Nevada. <a href=\"https:/",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
+        "seendate": "2026-12-20T12:00:11.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Scientists discover first new land mammal in the US for 88 years",
         "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountainsScientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote San Juan mountains of south-west Colorado.The tiny mammal, measuring just 76mm (3in) long and weighing less than 5g, will be called the Miipʉvʉch",
@@ -370,14 +378,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
         "seendate": "2026-12-17T14:00:41.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
-        "summary": "Samples from homes showed elevated levels of ‘potentially toxic’ Pfas, study by Harvard researchers findsA new study led by researchers at Harvard has found that in the weeks following the January 2025 wildfires in Los Angeles, there were elevated levels of “potentially toxic” <a href=\"https://www.theguardian.com/e",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
-        "seendate": "2026-12-16T14:42:15.000Z",
         "domain": "theguardian.com"
       }
     ],
