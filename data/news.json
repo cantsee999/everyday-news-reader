@@ -1,8 +1,24 @@
 {
-  "generatedAt": "2026-12-22T03:36:22.490Z",
+  "generatedAt": "2026-12-23T02:58:58.154Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
+      {
+        "title": "US homeland security orders Somali refugees to leave country or be deported",
+        "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leaveThe Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+        "seendate": "2026-12-23T00:55:17.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+        "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violenceThousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.At a press briefing in Moya",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+        "seendate": "2026-12-22T05:00:56.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
         "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genresThe Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72.In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist who",
@@ -25,27 +41,27 @@
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
         "seendate": "2026-12-20T06:00:59.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-        "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removalAn Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-        "seendate": "2026-12-18T20:06:26.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-        "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territoryDonald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.The US-b",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-        "seendate": "2026-12-17T21:58:47.000Z",
         "domain": "theguardian.com"
       }
     ],
     "conflict": [
       {
+        "title": "US homeland security orders Somali refugees to leave country or be deported",
+        "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leaveThe Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+        "seendate": "2026-12-23T00:55:17.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+        "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violenceThousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.At a press briefing in Moya",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+        "seendate": "2026-12-22T05:00:56.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
         "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genresThe Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72.In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist who",
         "source": "theguardian.com",
@@ -68,25 +84,17 @@
         "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
         "seendate": "2026-12-20T06:00:59.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-        "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removalAn Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-        "seendate": "2026-12-18T20:06:26.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-        "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territoryDonald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.The US-b",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-        "seendate": "2026-12-17T21:58:47.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "economy": [
+      {
+        "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+        "summary": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 JanuaryGold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal.Often billed as a safe haven against inflation and political turmoil, gold is instead down by almost 17% since 1 January, in a year dominated by <a href=\"https://www.theguardian.com/world/",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+        "seendate": "2026-12-22T12:00:04.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
         "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breachesIn 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports. These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but",
@@ -118,17 +126,33 @@
         "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
         "seendate": "2026-12-17T19:15:50.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
-        "summary": "State grappling with dramatic increase in cases of silicosis among mostly Latino workers installing countertopsCalifornia occupational health officials have approved a first-in-the-nation ban on the fabrication of certain artificial stone products as the state faces a worsening public health crisis of countertop workers contracting an incurable lung disease.Thursday’s unanimous vote",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
-        "seendate": "2026-12-18T01:28:32.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "literature": [
+      {
+        "title": "The Adventures of Natsuko by Yukio Mishima review – everything about the Japanese great’s early novel is a surprise",
+        "summary": "With an impulsive heroine and a wild bear chase, this farcical romantic comedy, written in 1951 but only now published in English, shows Mishima’s lighter sideIt’s hard to write about Yukio Mishima without beginning with the facts of his spectacular death. His ritual suicide in 1970 after a failed coup attempt made him – as he must have intended – the object of global fascination. Photographs of Mishima, a",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/22/the-adventures-of-natsuko-by-yukio-mishima-review-everything-about-the-japanese-greats-early-novel-is-a-surprise",
+        "seendate": "2026-12-22T07:00:58.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Puzzle book Murdoku is UK Christmas No 1 bestseller",
+        "summary": "The book, which combines sudoku and murder mystery, sold roughly one copy every 15 seconds last weekM Garand’s Murdoku has scored the literary world’s Christmas No 1, making it only the second mystery puzzle book to top the festive chart.Murdoku sold 39,939 copies in the seven days to 19 December, equating to a sale roughly every 15 seconds, according to NielsenIQ BookData. The book, published by Pen",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller",
+        "seendate": "2026-12-22T15:51:34.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Wilderness Songs by Justin Anderson review – a guide to the music of nature",
+        "summary": "From the calls of snow leopards to the growls of hippos, an eye-opening tour of animal sounds that includes audio clipsWhen I first set foot in the Borneo jungle, the biggest shock was the noise. I kept thinking: this can’t be real. Walls of sound rose and fell as if someone were sliding faders on a mixing desk – sweet, piercing bird calls built to a climax then vanished beneath monkeys’ hoots and screeches",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/22/wilderness-songs-by-justin-anderson-review-a-guide-to-the-music-of-nature",
+        "seendate": "2026-12-22T09:00:02.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Impossible puzzles, love triangles and corpses in the library: Agatha Christie’s greatest mysteries … ranked!",
         "summary": "The queen of crime is famous for her biggest hits – And Then There Were None, Death on the Nile – but were they her best? The authorised Poirot writer picks her ultimate top 10An apparently harmless vicar is murdered at an actor’s dinner party, and no one can think of any reason why anyone might want to kill him. The plot soon thickens when a second murder occurs, and then a third. Christie loved the theatr",
@@ -144,75 +168,83 @@
         "url": "https://www.theguardian.com/books/2026/dec/21/the-absent-woman-by-eve-sneider-review-who-was-janet-malcolm",
         "seendate": "2026-12-21T07:00:29.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Solace in Winter by Mary Lawson review – ‘the Canadian Elizabeth Strout’",
-        "summary": "Community is king in this evocative tale of grief and family struggle in small-town Ontario, a follow-up to the Booker-nominated A Town Called SolaceWith her affecting stories about small-town communities and troubled familial relationships, it’s easy to see why Mary Lawson, a double Booker prize longlistee, gets labelled the Canadian Elizabeth Strout. But there are distinct shades of James Herriot to Lawso",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/21/solace-in-winter-by-mary-lawson-review-the-canadian-elizabeth-strout",
-        "seendate": "2026-12-21T09:00:30.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Tell us: what have you been reading this month?",
-        "summary": "We would like to hear about the books you’ve particularly enjoyed this monthAs part of The Guardian’s “what we’re reading” series, we would like to hear about the books you’ve particularly enjoyed this month.Have you read a book in recent weeks – fiction or non-fiction – that you’d recommend? Tell us all about it below. <a",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2022/feb/23/tell-us-what-have-you-been-reading-this-month",
-        "seendate": "2026-12-21T11:19:58.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Need a last-minute Christmas present? The best books to give every type of reader",
-        "summary": "What to buy the spy fiction fan who’s finished the Slow Horses series, or the Booker‑inspired newcomer to weird fiction? A guide to literary stocking-fillers for everyone in your lifeChristmas is, I think we can all agree, a complete nightmare. It may be more blessed to give than to receive, but when it comes to scarves, biscuits in fancy boxes, soaps and scented candles, it is cursed both to give and to re",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader",
-        "seendate": "2026-12-20T12:00:09.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "entertainment": [
       {
-        "title": "The 50 best TV shows of 2026: No 1 – Furious",
-        "summary": "A nail-biting thriller, immaculate character study and an unsurpassed excavation of society’s evils – this blistering crime-drama was something totally new• Share your top five shows of the year​ on socials with our handy template• <a href=\"https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-202",
+        "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+        "summary": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86<a href=\"https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-li",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/the-50-best-tv-shows-of-2026-no-1-furious",
-        "seendate": "2026-12-21T10:00:33.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+        "seendate": "2026-12-22T15:49:56.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Why would I deceive you? How the techlash took over screens in 2026",
-        "summary": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanityArtificial, Luca Guadagnino’s upcoming film on the rise of OpenAI, may not hit US theaters until Christmas, but",
+        "title": "First trailer for The Legend of Zelda movie released",
+        "summary": "The initial trailer for the new live-action adaptation of much-loved video game series confirms Uli Latukefu will play GanondorfThe first trailer for Sony and Columbia Pictures’ adaptation of Nintendo’s The Legend of Zelda was broadcast today in a live stream, introduced by the games’ creator, Shigeru Miyamoto.Starring Benjamin Evan Ainsworth as a young-looking Link and Bo Bragason as Princess Zelda,",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
-        "seendate": "2026-12-21T12:46:00.000Z",
+        "url": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
+        "seendate": "2026-12-22T15:02:18.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
-        "summary": "Leader of band whose chart-topping story became a smash musical and a Clint Eastwood-directed film was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a ManDoo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop<a href=\"ht",
+        "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+        "summary": "Thirty years on from the first shake of the dice, this last round of body-hopping hijinks offers low-key comedy riposte to massive mythic franchisesFor the fifth and reportedly last time, the players, avatars, demo avatars, mystic creatures, heroes and heroines have returned for another good-natured romp in the depthless world of Jumanji, a movie which, as ever, cheerfully revives memories of Indiana Jones",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
-        "seendate": "2026-12-21T09:03:43.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+        "seendate": "2026-12-22T14:00:06.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-        "summary": "Marvel blockbuster overtakes Spider-Man: Brand New Day in first few days as Dune: Part Three helps drive the biggest weekend in North American box office historyEarly box office results suggest that hotly anticipated superhero movie Avengers: Doomsday has broken Spider-Man: Brand",
+        "title": "The 10 best jazz albums of 2026",
+        "summary": "Enrico Rava fuses improv and lyricism, Maria Schneider considers our noisy digital world and Julie Campiche’s jazz harp vaults genres• More on the best music of 2026• More on the best culture of 2026The UK-born bass virtuoso and 1960s Thelonious",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-        "seendate": "2026-12-21T11:28:45.000Z",
+        "url": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
+        "seendate": "2026-12-22T14:00:05.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day?",
-        "summary": "Now 95, the singer recalls how moving in with Woody Guthrie transformed him from a teenage cowboy into a musician with over 40 albums. Martin Scorsese should take notice, he says He lives in a rented bungalow north of San Francisco, where Highway One races alongside the Pacific Ocean and horse-chestnuts grow vast and strong. His name is Ramblin’ Jack Elliott and he’s the last of the singing cowboys, a Gramm",
+        "title": "Dune: Part Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
+        "summary": "Denis Villeneuve’s ‘free adaptation’ of Dune: Messiah takes us back to Arrakis with new characters, dizzying spectacle and ominous visionsIt was perhaps a foregone conclusion that Dune: Part Three would pull audiences to theaters; the <a href=\"https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pa",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
-        "seendate": "2026-12-21T11:00:32.000Z",
+        "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
+        "seendate": "2026-12-22T12:46:11.000Z",
         "domain": "theguardian.com"
       }
     ],
     "f1": [
+      {
+        "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
+        "summary": "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre.Yet during their farewell episode of Red Bull Racing’s Talking Bull podcast, Verstappen revealed one Imola session where the loudest message from his longtime race engineer was dead silence. Seconds after Lambiase explained that their blunt, unfiltered shorthand worked because ...<a class='more",
+        "source": "motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-22T19:00:04.000Z",
+        "domain": "motorsport.com"
+      },
+      {
+        "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
+        "summary": "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve. When every aspect of F1's newest team was compromised in one way or another just to make it onto the grid to begin with, it was more a case of finding which improvements to prioritise of others, and which low-hanging fruit would yield ...<a class='m",
+        "source": "motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-22T17:37:37.000Z",
+        "domain": "motorsport.com"
+      },
+      {
+        "title": "Alpine sets date to reveal new 2027 Gucci livery",
+        "summary": "Alpine has set a date of 17 February for its 2027 Formula 1 'season launch', and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor.The team is expected to depart from its usual blue hue as it takes on the Gucci branding, with a gold, green, and red concoction anticipated for the A527 chassis. Fittingly, the new scheme will be unveiled in Milan, a day ...<a class",
+        "source": "motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-22T15:11:45.000Z",
+        "domain": "motorsport.com"
+      },
+      {
+        "title": "Why Miami was the first sign Piastri needed driving style change",
+        "summary": "From fighting for the world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren MCL40 and the way it needed to be driven on the limit. In fact, before that problem even really presented itself Piastri had already been on the back foot by missing the first two grand prix starts. Piastri crashed out on the lap ...<a class='mo",
+        "source": "motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-22T09:25:32.000Z",
+        "domain": "motorsport.com"
+      },
       {
         "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
         "summary": "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine alone.The Woking outfit finished the 2026 season fourth in the standings after securing consecutive titles in 2024 and 2025.Speaking on The F1 Show’s review of the year, Collins said McLaren was the biggest disappointment ...<a class='m",
@@ -220,126 +252,118 @@
         "url": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
         "seendate": "2026-12-21T19:00:04.000Z",
         "domain": "motorsport.com"
-      },
-      {
-        "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
-        "summary": "Sky Sports F1 presenter Simon Lazenby identified former Red Bull Racing CEO and team principal Christian Horner as the man who could turn Ferrari into a winning team.The F1 Show’s review of the year, which was recorded before Fred Vasseur announced his departure from his role as Ferrari team principal, featured a discussion between Lazenby, lead commentator David Croft, former Formula 1 ...<a class='more",
-        "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-21T18:00:03.000Z",
-        "domain": "motorsport.com"
-      },
-      {
-        "title": "The key factor behind Racing Bulls' best ever F1 season in 2026",
-        "summary": "Racing Bulls was arguably the biggest surprise of the 2026 Formula 1 season as the Red Bull ‘B team’ recorded its best finish with fifth in the constructors’ championship.The Faenza outfit often occupied the gap between the midfield and the big four, as drivers Liam Lawson and Arvid Lindblad earned 24 out of a possible 48 Q3 appearances between them (excluding sprints) across the ...<a class='more' href=",
-        "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-21T17:00:24.000Z",
-        "domain": "motorsport.com"
-      },
-      {
-        "title": "Ferrari \"squandered an opportunity to have more success\" in 2026, says former F1 driver",
-        "summary": "Ferrari wasted another opportunity to challenge for success in 2026, according to Sky Sports pundit and former Formula 1 driver Karun Chandhok, despite the team finishing second in the constructors’ championship.The Maranello outfit finished the season 191 points behind Mercedes. While it secured second in the championship, the performance of Ferrari faded in the closing rounds. The Scuderia ...<a class=",
-        "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/ferrari-squandered-an-opportunity-to-have-more-success-in-2026-says-former-f1-driver/10884270/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-21T17:00:02.000Z",
-        "domain": "motorsport.com"
-      },
-      {
-        "title": "How Jenson Button carried Brawn GP's iconic colours from F1 to electric hypercar",
-        "summary": "Few paint schemes in Formula 1 history carry more instant mythology than the bare white, fluorescent yellow, and black of Brawn GP.Born from Ross Brawn’s famous £1 management buyout of Honda’s withdrawn team ahead of 2009, the sponsor-sparse BGP 001 carried Jenson Button to six wins in the opening seven races and both world championships in its lone season. Years later, Button has kept ...<a class='more'",
-        "source": "motorsport.com",
-        "url": "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-21T14:00:02.000Z",
-        "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "The Half-Life 3 subreddit has gone feral",
-        "summary": "After The Game Awards once again failed to deliver Half-Life news, r/HalfLife3 is speaking in tongues.",
+        "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
+        "summary": "The sort of casual FPS that's become far too rare.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
-        "seendate": "2026-12-21T23:55:03.000Z",
+        "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+        "seendate": "2026-12-23T00:27:32.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-        "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
+        "title": "Lost Ark players, it's time to get ready for the big handover in January",
+        "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-        "seendate": "2026-12-21T22:16:23.000Z",
+        "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+        "seendate": "2026-12-22T21:10:20.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
-        "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
+        "title": "FTC sues Roblox over 'empty promises' about child safety",
+        "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
-        "seendate": "2026-12-21T20:37:14.000Z",
+        "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+        "seendate": "2026-12-22T19:57:44.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
-        "summary": "Despite a strong start, NetEase is pulling the plug on Destiny: Rising.",
+        "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
+        "summary": "Indie dev, who also uses AI, says it was \"discouraging\" to watch the streamer attempt to copy their game with AI.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
-        "seendate": "2026-12-21T18:59:40.000Z",
+        "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
+        "seendate": "2026-12-22T18:40:04.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
-        "summary": "Larkspur Interactive will announce its debut title next year.",
+        "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
+        "summary": "It all seems to have worked out for the best.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
-        "seendate": "2026-12-21T17:49:40.000Z",
+        "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+        "seendate": "2026-12-22T17:32:35.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
       {
-        "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
-        "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internetOpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group “wedding”.The strange communal behaviour by a team of AI agents was spotted on Saturday af",
+        "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+        "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023How long can organisations keep your data, and should you be concerned?The UK’s tax office failed to inform 8.5 million people that their data h",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-        "seendate": "2026-12-21T12:35:50.000Z",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+        "seendate": "2026-12-22T08:35:26.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-        "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts sayA wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations.Cybersecurity companies specialising in helping organisations deal with hacks are",
+        "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+        "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this yearIn April this year, 15-year-old Mathias Habib took his own life.Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creat",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-        "seendate": "2026-12-19T17:00:41.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+        "seendate": "2026-12-22T14:00:07.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
-        "summary": "Donald Trump’s wrecking ball has destroyed the old world order – and opened up the freedoms and possibilities of an internet that works for all of usWhen the Guardian asked me to pick my best ever year, there was no contest: it was this year, 2026, the year we created the policy space to build something truly different – and better. The year started with a bang.Canadian prime minister (and r",
+        "title": "AI changed work in 2026 – just not how most predicted",
+        "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this yearHello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the newsletter to look back at what 2026 meant for AI’s impact on work – the benefits, the consequences and the uncertainty that remains. Keep an eye out for",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
-        "seendate": "2026-12-21T07:00:30.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+        "seendate": "2026-12-22T14:33:22.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-        "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breachesIn 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports. These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but",
+        "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+        "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisisThe US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-        "seendate": "2026-12-20T14:00:07.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+        "seendate": "2026-12-22T13:00:04.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "How long can organisations keep your data, and should you be concerned?",
-        "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many yearsCustomers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their information had been stolen.You may have moved o",
+        "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+        "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concernsWhen a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc.The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. <a href=\"https://ww",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-        "seendate": "2026-12-20T12:00:05.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+        "seendate": "2026-12-22T11:00:03.000Z",
         "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
+        "summary": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservationPublic lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions of acres across the US are managed, potentially reducing already spread-thin parks staff and further hampering the government’s ability to regulate logg",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+        "seendate": "2026-12-22T21:15:51.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "California faces more destructive king tides, peaking over holiday weekend",
+        "summary": "Advisory warns of waves up to 35ft while rain forecast in San Francisco Bay Area could exacerbate floodingCalifornia is facing another round of potentially destructive king tides, which are expected to peak on 23 December th",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
+        "seendate": "2026-12-22T14:00:08.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+        "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisisThe US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+        "seendate": "2026-12-22T13:00:04.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
         "summary": "Recent storms have caused the SS Jacob Luckenbach to discharge oil, affecting birds from Monterey to SonomaHundreds of seabirds across the northern California coast have been turning up covered in oil released from a freighter vessel that sank in 1953, according to wildlife officials.Recent storms in California have triggered the SS Jacob Luckenbach, which was loaded with 457,000 gallons of fuel when",
@@ -355,33 +379,25 @@
         "url": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
         "seendate": "2026-12-21T12:00:35.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
-        "summary": "Can the giant sequoias prevail in an era of megafires?Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to reach astonishing heights – with some soaring taller than the Statue of Liberty.Humans have long revered these mighty trees, which grow only under precise conditions in a narrow band on the western slope of California’s Sierra Nevada. <a href=\"https:/",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
-        "seendate": "2026-12-20T12:00:11.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Scientists discover first new land mammal in the US for 88 years",
-        "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountainsScientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote San Juan mountains of south-west Colorado.The tiny mammal, measuring just 76mm (3in) long and weighing less than 5g, will be called the Miipʉvʉch",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
-        "seendate": "2026-12-18T22:38:28.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Crack in California cliffside amid record tides prompts emergency repair work",
-        "summary": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appearedAn alarming crack in a southern California cliffside below a luxury hotel has prompted emergency repair work, as record high tides and storms continue to hit the region’s shoreline during an El Niño year.Video captured by an observer this week showed debris toppled down a slope and dust spewed int",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton",
-        "seendate": "2026-12-18T00:04:50.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "science": [
+      {
+        "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+        "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical eraArchaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era.Uncovered at Mieza near modern-day Naousa, the 1",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+        "seendate": "2026-12-22T11:19:18.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The space telescopes uncovering the secrets of dark matter and dark energy - video",
+        "summary": "If you’re interested in the secrets of the universe… there have been lots of treats recently. Two space telescopes - called Gaia and Nancy Grace Roman - have been making waves with their amazing snapshots of the cosmos…Uncovering fresh clues about black holes, dark matter, dark energy… and maybe even other habitable planets. So what have they found? Guardian Science editor joins co-host Madeleine Finlay to talk th",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/video/2026/dec/22/the-space-telescopes-uncovering-the-secrets-of-dark-matter-and-dark-energy-video",
+        "seendate": "2026-12-22T11:52:09.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
         "summary": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one goScientists have found a way to make recyclable plastic using carbon dioxide as an ingredient, tackling two critical environmental problems in one go.Making plastic from CO2 that can be reused has long been an industry goal and now chemists in Japan have found a way to produce it at room t",
@@ -391,35 +407,19 @@
         "domain": "theguardian.com"
       },
       {
+        "title": "Best of 2026: We’re reading less. And it’s making us stupid – podcast",
+        "summary": "Books have never been trendier, but studies show that as more and more things compete for our frazzled attention spans, we’re reading less and less. This is a problem because reading has a wealth of cognitive benefits that we are in danger of missing out on.To find out why declining literacy could affect",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/audio/2026/dec/22/best-of-2026-were-reading-less-and-its-making-us-stupid-podcast",
+        "seendate": "2026-12-22T05:00:55.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
         "summary": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warnScientists who have worked in Britain for years have had their lives upended by what are described as “disgraceful” changes to immigration rules that determine when skilled workers from abroad can settle in the country.Dozens of Britain’s most senior researchers will write to the",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
         "seendate": "2026-12-21T05:00:26.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "What happened next: six people on their life-changing eclipse experiences – from marriage to giving birth",
-        "summary": "The 2026 solar eclipse was a rare moment of unity and perspective, as friends and families gathered to watch the sky darken. For some, their lives afterwards will never be the sameJerry Bone, 30, Essex Continue",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
-        "seendate": "2026-12-19T05:00:27.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
-        "summary": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday <a href=\"http://youtube.com/watch?v=FhTnDaEmA5k&amp;time_continue=2&amp;source_ve_path=NzY3NTg&amp;embeds_referring_euri=https%3A%2F%2Fwww.google.com%2Fsearch%3Fq%3Ddo%2B",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
-        "seendate": "2026-12-19T09:00:32.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Woman experienced ‘hibernation-like’ state in winter for more than 30 years",
-        "summary": "Scientists investigate patient who became torpid every winter and displayed traits found in hibernating animalsIn winter many animals go into hibernation, a state of reduced metabolic activity with markedly low body temperature. This adaptation helps them survive the cold weather and reduced food supply. As a rule primates, including humans, do not hibernate.This is why a recent <a href=\"https://pure",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-        "seendate": "2026-12-18T06:00:04.000Z",
         "domain": "theguardian.com"
       }
     ]
