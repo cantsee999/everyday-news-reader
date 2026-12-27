@@ -1,8 +1,24 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-26T02:41:08.999Z",
+  "generatedAt": "2026-12-27T02:04:40.128Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
+      {
+        "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+        "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty.</p",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+        "seendate": "2026-12-26T12:00:22.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+        "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad areaAn attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash.The heavy toll comes amid a <a href=\"https://www.theguardian.com/world/2026/sep/16/al-qaida-and-is-linked-violence-in-africas-sahel-",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+        "seendate": "2026-12-26T07:15:27.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
         "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groupsA US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation.In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he consider",
@@ -25,27 +41,27 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
         "seendate": "2026-12-23T00:55:17.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-        "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violenceThousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.At a press briefing in Moya",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-        "seendate": "2026-12-22T05:00:56.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-        "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genresThe Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72.In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist who",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-        "seendate": "2026-12-21T16:37:32.000Z",
         "domain": "theguardian.com"
       }
     ],
     "conflict": [
       {
+        "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+        "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty.</p",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+        "seendate": "2026-12-26T12:00:22.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+        "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad areaAn attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash.The heavy toll comes amid a <a href=\"https://www.theguardian.com/world/2026/sep/16/al-qaida-and-is-linked-violence-in-africas-sahel-",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+        "seendate": "2026-12-26T07:15:27.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
         "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groupsA US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation.In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he consider",
         "source": "theguardian.com",
@@ -68,31 +84,23 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
         "seendate": "2026-12-23T00:55:17.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-        "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violenceThousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.At a press briefing in Moya",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-        "seendate": "2026-12-22T05:00:56.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-        "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genresThe Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72.In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist who",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-        "seendate": "2026-12-21T16:37:32.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "economy": [
       {
-        "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
-        "summary": "Income inequality is rising, but everyone is still shopping – some on luxuries, some on necessities. How long can it last?If there’s any place to escape the gloominess of today’s economy, it would be here: on Madison Avenue in New York City, even the shopping bags glitter. Lipsticked women walk down Manhattan’s famous retail corridor bundled in long fur coats or luxuriously thick down jackets, toting their",
+        "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+        "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stabilityThe global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. <a href=\"https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threa",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
-        "seendate": "2026-12-23T12:30:32.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+        "seendate": "2026-12-26T08:00:16.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Western public opinion towards AI defined by distrust, survey finds",
+        "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey.The YouGov poll, conducted in December across Denmark, Fr",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+        "seendate": "2026-12-26T08:08:11.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -118,17 +126,17 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
         "seendate": "2026-12-23T14:38:20.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-        "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to endThe price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027.The price of Brent crude slipped by about 3% on Wednesday to $91.01 a barrel, ending a five-day run of rising prices that had lifted it fro",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-        "seendate": "2026-12-23T14:22:17.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "literature": [
+      {
+        "title": "The big books quiz of 2026",
+        "summary": "Test your wits against Bernardine Evaristo, William Boyd, Luke Kennard and more. Plus the year in books and guess the title from the cover Continue reading...",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026",
+        "seendate": "2026-12-26T09:00:18.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
         "summary": "The ceramicist once again mines his extraordinary family history to uncover the story of a frustrated poetWhen Edmund de Waal was training to be a potter in the&nbsp;early 1980s, his teacher Geoffrey Whiting told him that “the first thirty thousand pots are the worst”. How to Begin is a book about two apprenticeships, De Waal’s in&nbsp;British studio pottery and his grandmother Elisabeth’s in lyric poetry.",
@@ -159,14 +167,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
         "seendate": "2026-12-24T07:00:56.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Illuminati by Michael Taylor review – how did we get so obsessed with this secret society?",
-        "summary": "The story of a shambolic 18th-century cabal that spawned the world’s most tenacious conspiracy theoryIn their floppy-nosed polka-dot disguises, the two musicians of&nbsp;celebrated French-Canadian rock&nbsp;band Angine de Poitrine often salute each other by making pyramid signs with their hands. This gesture – also once employed by Jay-Z and Beyoncé – is&nbsp;thought by some to indicate membership of the Il",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/23/illuminati-by-michael-taylor-review-how-did-we-get-so-obsessed-with-this-secret-society",
-        "seendate": "2026-12-23T07:00:26.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -214,132 +214,140 @@ window.NEWS_CACHE = {
     ],
     "f1": [
       {
-        "title": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
-        "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle believes Lewis Hamilton’s problem at Ferrari is that he arrived without a team of his own.The Briton compared Hamilton's position at the Maranello outfit to the group Michael Schumacher built around him.Speaking on The Chris Evans Breakfast Show on Virgin Radio, in an interview posted before Fred Vasseur resigned as team ...<a class='more'",
+        "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
+        "summary": "Toto Wolff has just guided Mercedes back to a Formula 1 championship double, yet his name did not draw a single vote when Sky Sports F1 handed out its end-of-season managerial prize.Asked on the F1 Show Season Review Podcast to name her team principal of the year, former Aston Martin head of race strategy Bernie Collins went straight to Milton Keynes: \"I'm going to say ...<a class='more' href='https://ww",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-25T16:00:03.000Z",
+        "url": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-26T20:00:04.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Oscar Piastri: First time in my career I had to adapt so much",
-        "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was reflected in Piastri's trio of podium finishes, two third places in Las Vegas and Qatar preceded a second in Abu Dhabi - a race which could have resulted in victory, had the ...<a class='more' hr",
+        "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
+        "summary": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season Review Podcast, Karun Chandhok pinpointed exactly where McLaren’s intra-team battle broke open. \"Earlier in the year, he was a long way off on the Sundays,\" Chandhok said, reading straight from his season ...<a class='more' href",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-25T15:30:05.000Z",
+        "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-26T17:48:12.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
-        "summary": "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up.A new Honda partnership and a fresh set of chassis and engine regulations were marked as the opportunity for Aston Martin to strike, a plan years in the making and one that convinced Newey to leave Red Bull to head up the ...<a class='mo",
+        "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
+        "summary": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix took much longer than expected, because the team doesn’t yet have enough strength in depth.Just to get two cars to the grid for the Melbourne opener required the ...<a class='m",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-25T14:00:04.000Z",
+        "url": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-26T15:00:02.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
-        "summary": "Call it \"Max-Bull\" if you want - Guenther Steiner is already putting his chips on Milton Keynes for 2027.Asked during The Red Flags Podcast’s year-end wrap which squad carries the sharpest momentum out of Abu Dhabi, the ex-Haas chief bypassed champion Mercedes altogether: \"I will put my money on Max next year, on Red Bull,\" arguing they closed December \"firing on all cylinders\".Red ...<a class='more'",
+        "title": "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo",
+        "summary": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era.F1 switched to turbo hybrid power units and Mercedes overwhelmingly dominated that campaign, as Red Bull’s Renault engine lacked power and, early on, reliability.Ricciardo’s team-mate, reigning ...<a class='more' href='h",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-25T12:00:04.000Z",
+        "url": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-26T13:00:03.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Gianpiero Lambiase recalls first impression of Max Verstappen: \"I could be this kid's dad\"",
-        "summary": "Before 75 grand prix victories and four consecutive world championships turned them into Formula 1’s modern benchmark, Gianpiero Lambiase took one look at his new teenager in Milton Keynes and felt his age.Sitting beside Max Verstappen one final time on Red Bull Racing’s Talking Bull podcast - released 15 December alongside confirmation of Lambiase’s exit ahead of a 1 July 2027 move to ...<a class='more'",
+        "title": "F1 2026 recap: Williams fails to deliver",
+        "summary": "Williams was an unfortunate case of ‘over promising but under delivering’ in the 2026 Formula 1 season, as the squad slumped to ninth in the championship with just 16 points.It was certainly not what team boss James Vowles envisioned, having repeatedly stated that this year would be the turning point for Williams in its hunt back to the front. \"I've been very clear from the beginning that ...<a class='mo",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/lambiase-on-verstappens-first-win-i-could-be-this-kids-dad/10883613/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-25T10:05:01.000Z",
+        "url": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-26T12:00:05.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "Boxing Day PC gaming deals 2026",
-        "summary": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
+        "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+        "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
-        "seendate": "2026-12-25T20:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+        "seendate": "2026-12-26T18:29:55.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Genuine question: does anyone really care about DLSS 5 now?",
-        "summary": "From an AI pariah to a graphics feature most will never think about again.",
+        "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+        "summary": "Total fan mission victory.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
-        "seendate": "2026-12-25T18:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+        "seendate": "2026-12-26T18:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
-        "summary": "I was totally captivated by this game's warmth and charm this year.",
+        "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+        "summary": "We've got ours, let us know what your favourites were.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
-        "seendate": "2026-12-25T18:00:00.000Z",
+        "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+        "seendate": "2026-12-26T18:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-        "summary": "Big Walk would not have hit the same if it went all-in on replay value.",
+        "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+        "summary": "Featuring not as many shooters as you might assume.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-        "seendate": "2026-12-25T17:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+        "seendate": "2026-12-26T17:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-        "summary": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
+        "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+        "summary": "\"But actually Stardew Valley was based on Harves—\" shhhhhhh.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-        "seendate": "2026-12-25T16:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+        "seendate": "2026-12-26T16:00:00.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
       {
-        "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-        "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collectionsWhen the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different.The huge amount of traffic appeared not to be the work of a bad actor deliberatel",
+        "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+        "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption?The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too.The imminent arrival in cinemas of <a href=\"https://www.theguardian.com/film/2026/oct/06/artificial-sam-altman-a",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-        "seendate": "2026-12-24T07:00:54.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+        "seendate": "2026-12-26T11:00:22.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-        "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.Meta said it fundamentally disagreed with the findings and would appeal. Met",
+        "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+        "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary peopleArtificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI <a href=\"https://download.ssrn.com/2026/5/27/5162111.pdf?response-content-disposition=inline&amp;response-content-type=application%2Fpdf&amp;X-Amz-Security-Token=IQoJb",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-        "seendate": "2026-12-24T14:01:14.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "seendate": "2026-12-26T13:00:23.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-        "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictionsChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rar",
+        "title": "Western public opinion towards AI defined by distrust, survey finds",
+        "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey.The YouGov poll, conducted in December across Denmark, Fr",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-        "seendate": "2026-12-23T17:14:53.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+        "seendate": "2026-12-26T08:08:11.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-        "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spyCancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy.The admission by the CEO of Nvidia, Jensen Huang, that he <a href=\"https://www.theguardian.com/technolog",
+        "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+        "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stabilityThe global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. <a href=\"https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threa",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-        "seendate": "2026-12-23T14:38:20.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+        "seendate": "2026-12-26T08:00:16.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-        "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costsSending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them.Datacenters on US soil are largely powered by methane gas and gu",
+        "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+        "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shopsIf you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters.The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-        "seendate": "2026-12-24T12:00:22.000Z",
+        "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+        "seendate": "2026-12-25T06:00:45.000Z",
         "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+        "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lackingOne of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its effects will spread across the rest of the US in 2027, which could help reignite the country’s dormant political interest in the mounting climate crisis, ex",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+        "seendate": "2026-12-26T11:00:21.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Floating drones use UV light to clear US lakes of dangerous algae",
         "summary": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treatIn a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohio.Kendall Byrd and his colleagues at startup Caddis Technologies, have developed an autonomous drone that",
@@ -370,14 +378,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
         "seendate": "2026-12-24T12:00:22.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-        "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recordedMillions of Californians are bracing for a major high tide event over the holiday weekend, with the potential for severe flooding in coastal areas.The so-called “king tides” are due to arrive just as a cold snap sweeps across the region, bringing some of the coldest temperatures San Francisco has eve",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-        "seendate": "2026-12-23T21:46:48.000Z",
         "domain": "theguardian.com"
       }
     ],
