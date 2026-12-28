@@ -1,56 +1,64 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-27T02:04:40.128Z",
+  "generatedAt": "2026-12-28T02:29:37.576Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
       {
-        "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-        "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty.</p",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-        "seendate": "2026-12-26T12:00:22.000Z",
-        "domain": "theguardian.com"
+        "title": "The myth of unanimity : What Ghanaians actually think about the Anti - LGBTQ+ Bill – Ghanamma . com",
+        "summary": "",
+        "source": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2026/12/28/the-myth-of-unanimity-what-ghanaians-actually-think-about-the-anti-lgbtq-bill-320/",
+        "seendate": "20261228T010000Z",
+        "domain": "ghanamma.com"
       },
       {
-        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-        "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad areaAn attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash.The heavy toll comes amid a <a href=\"https://www.theguardian.com/world/2026/sep/16/al-qaida-and-is-linked-violence-in-africas-sahel-",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-        "seendate": "2026-12-26T07:15:27.000Z",
-        "domain": "theguardian.com"
+        "title": "Serbia elects president in shadow of deadly blast",
+        "summary": "Serbia&#x27;s Radomir ‌Saicic has won a ‌presidential race boycotted ‌by the main opposition party and overshadowed by a...",
+        "source": "canberratimes.com.au",
+        "url": "https://www.canberratimes.com.au/story/9414352/serbia-elects-president-in-shadow-of-deadly-blast/",
+        "seendate": "20261228T010000Z",
+        "domain": "canberratimes.com.au"
       },
       {
-        "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-        "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groupsA US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation.In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he consider",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-        "seendate": "2026-12-23T20:55:41.000Z",
-        "domain": "theguardian.com"
+        "title": "California Voice : Enough campaigning on fragile masculinity",
+        "summary": "When Hillary Clinton faced off against Donald Trump in 2016, the doors flew off.",
+        "source": "marinij.com",
+        "url": "https://www.marinij.com/2026/12/27/california-voice-enough-campaigning-on-fragile-masculinity/",
+        "seendate": "20261228T010000Z",
+        "domain": "marinij.com"
       },
       {
-        "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-        "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works.In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-        "seendate": "2026-12-23T06:00:25.000Z",
-        "domain": "theguardian.com"
+        "title": "NDC : Obi - Kwankwaso ticket most formidable , no rival can match",
+        "summary": "The Nigeria Democratic Congress (NDC) candidate for Calabar South, Akpabuyo and Bakassi Federal Constituency, Ededem Hogan, has described the party’s presidential ticket of Peter Obi and Senator Rabiu Musa Kwankwaso as the most formidable combination in the 2027 race.",
+        "source": "thesun.ng",
+        "url": "https://thesun.ng/ndc-obi-kwankwaso-ticket-most-formidable-no-rival-can-match-obi-hogan/",
+        "seendate": "20261228T010000Z",
+        "domain": "thesun.ng"
       },
       {
-        "title": "US homeland security orders Somali refugees to leave country or be deported",
-        "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leaveThe Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-        "seendate": "2026-12-23T00:55:17.000Z",
-        "domain": "theguardian.com"
+        "title": "8 Classic Thriller Books To Read Before Kicking the Bucket",
+        "summary": "Stephen King’s The Shining and William Golding’s Lord of the Flies are some of the classic thriller books you should add to your bucket list.",
+        "source": "collider.com",
+        "url": "https://collider.com/classic-thriller-books-to-read-bucket-list/",
+        "seendate": "20261228T010000Z",
+        "domain": "collider.com"
       }
     ],
     "conflict": [
       {
+        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+        "summary": "Thousands tried to pass through small entrances at venue in YaoundéAt ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yao",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+        "seendate": "2026-12-27T16:48:23.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
         "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty.</p",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-        "seendate": "2026-12-26T12:00:22.000Z",
+        "seendate": "2026-12-27T11:27:19.000Z",
         "domain": "theguardian.com"
       },
       {
@@ -75,14 +83,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
         "seendate": "2026-12-23T06:00:25.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "US homeland security orders Somali refugees to leave country or be deported",
-        "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leaveThe Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-        "seendate": "2026-12-23T00:55:17.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -138,6 +138,14 @@ window.NEWS_CACHE = {
         "domain": "theguardian.com"
       },
       {
+        "title": "Tom Gauld’s bookish board game – cartoon",
+        "summary": "Continue reading...",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/picture/2026/dec/27/tom-gaulds-bookish-board-game-cartoon",
+        "seendate": "2026-12-27T16:00:54.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
         "summary": "The ceramicist once again mines his extraordinary family history to uncover the story of a frustrated poetWhen Edmund de Waal was training to be a potter in the&nbsp;early 1980s, his teacher Geoffrey Whiting told him that “the first thirty thousand pots are the worst”. How to Begin is a book about two apprenticeships, De Waal’s in&nbsp;British studio pottery and his grandmother Elisabeth’s in lyric poetry.",
         "source": "theguardian.com",
@@ -159,14 +167,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/books/2026/dec/24/wintering-by-katherine-may-audiobook-review-finding-joy-in-the-season",
         "seendate": "2026-12-24T15:00:26.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
-        "summary": "The director brings us another joyously geeky novelistic interpretation of his alternative history of Hollywood’s 1970s underbellyHe’s done it again. In 2021 Quentin Tarantino published a&nbsp;novelisation of his 2019 film Once Upon a Time … in Hollywood. Now he’s repeated the trick for the sequel, The Further Mis-Adventures of&nbsp;Cliff Booth, scripted by Tarantino but directed by David Fincher, and starr",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
-        "seendate": "2026-12-24T07:00:56.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -214,85 +214,85 @@ window.NEWS_CACHE = {
     ],
     "f1": [
       {
-        "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
-        "summary": "Toto Wolff has just guided Mercedes back to a Formula 1 championship double, yet his name did not draw a single vote when Sky Sports F1 handed out its end-of-season managerial prize.Asked on the F1 Show Season Review Podcast to name her team principal of the year, former Aston Martin head of race strategy Bernie Collins went straight to Milton Keynes: \"I'm going to say ...<a class='more' href='https://ww",
+        "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
+        "summary": "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion. Ask Jody Scheckter why he walked away at 30, and you get the exact opposite philosophy.Speaking on the Road To Success podcast, Ferrari’s 1979 World Champion admitted he never treated grand prix weekends as entertainment - and could not resist poking at Hamilton’s ...<a class='more' href='https://",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-26T20:00:04.000Z",
+        "url": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-27T23:47:31.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
-        "summary": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season Review Podcast, Karun Chandhok pinpointed exactly where McLaren’s intra-team battle broke open. \"Earlier in the year, he was a long way off on the Sundays,\" Chandhok said, reading straight from his season ...<a class='more' href",
+        "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
+        "summary": "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year.The German marque forced itself into making a statement by being the first team to hit the track in January during a shakedown that preceded the behind closed doors test in Barcelona.It had been working behind the scenes since its takeover of Sauber ...<a class='",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-26T17:48:12.000Z",
+        "url": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-27T15:00:04.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
-        "summary": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix took much longer than expected, because the team doesn’t yet have enough strength in depth.Just to get two cars to the grid for the Melbourne opener required the ...<a class='m",
+        "title": "This is how close Max Verstappen really came to retiring from F1 in 2026",
+        "summary": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams.The Dutchman had been linked with McLaren – something that was blown rather out of proportion in some quarters – but particularly during the opening months of 2026, he questioned whether his future should lie in the ...<a class='more' hr",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-26T15:00:02.000Z",
+        "url": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-27T11:30:14.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo",
-        "summary": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era.F1 switched to turbo hybrid power units and Mercedes overwhelmingly dominated that campaign, as Red Bull’s Renault engine lacked power and, early on, reliability.Ricciardo’s team-mate, reigning ...<a class='more' href='h",
+        "title": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
+        "summary": "Formula 1 fans expecting the piercing shriek of the late 2000s to roar back in 2030 should dial down the nostalgia, according to Guenther Steiner.Appearing on The Red Flags Podcast, the former Haas team principal offered a blunt check on F1’s newly approved engine roadmap: \"People think we go back to the V8s of the old days - no. These are turbocharged V8s, so it will not be a V8 like ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-26T13:00:03.000Z",
+        "url": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-27T10:00:02.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "F1 2026 recap: Williams fails to deliver",
-        "summary": "Williams was an unfortunate case of ‘over promising but under delivering’ in the 2026 Formula 1 season, as the squad slumped to ninth in the championship with just 16 points.It was certainly not what team boss James Vowles envisioned, having repeatedly stated that this year would be the turning point for Williams in its hunt back to the front. \"I've been very clear from the beginning that ...<a class='mo",
+        "title": "The one aspect of F1's rule change that hasn't been as bad as feared",
+        "summary": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock.Firstly, there were fears that racing would become more artificial due to the increased focus on electrical power and the fact that the 2026 cars are fundamentally ‘energy starved’. Secondly, there were concerns about one ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-26T12:00:05.000Z",
+        "url": "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-27T09:44:35.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
-        "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
+        "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+        "summary": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
-        "seendate": "2026-12-26T18:29:55.000Z",
+        "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+        "seendate": "2026-12-27T18:01:35.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-        "summary": "Total fan mission victory.",
+        "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
+        "summary": "They aren't real, but my heart rate says otherwise.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-        "seendate": "2026-12-26T18:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
+        "seendate": "2026-12-27T18:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
-        "summary": "We've got ours, let us know what your favourites were.",
+        "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
+        "summary": "Significantly less crafting than expected, but there's a theme here if you squint.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
-        "seendate": "2026-12-26T18:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
+        "seendate": "2026-12-27T17:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
-        "summary": "Featuring not as many shooters as you might assume.",
+        "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+        "summary": "A majestic but incredibly boujee beast.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
-        "seendate": "2026-12-26T17:00:00.000Z",
+        "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+        "seendate": "2026-12-27T16:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-        "summary": "\"But actually Stardew Valley was based on Harves—\" shhhhhhh.",
+        "title": "Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself",
+        "summary": "Your smoke too tough. Your swag too different.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-        "seendate": "2026-12-26T16:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/",
+        "seendate": "2026-12-27T15:00:00.000Z",
         "domain": "pcgamer.com"
       }
     ],
@@ -308,7 +308,7 @@ window.NEWS_CACHE = {
       },
       {
         "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-        "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary peopleArtificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI <a href=\"https://download.ssrn.com/2026/5/27/5162111.pdf?response-content-disposition=inline&amp;response-content-type=application%2Fpdf&amp;X-Amz-Security-Token=IQoJb",
+        "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary peopleArtificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve per",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
         "seendate": "2026-12-26T13:00:23.000Z",
@@ -341,6 +341,14 @@ window.NEWS_CACHE = {
     ],
     "climate": [
       {
+        "title": "Natural return: New Yorkers can now choose to be composted after death",
+        "summary": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique pathAbout 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more attractively termed by Green-Wood Cemetery as “natural return”.Four years after the practice was legalized by the state of New York, the majesti",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
+        "seendate": "2026-12-27T13:00:51.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
         "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lackingOne of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its effects will spread across the rest of the US in 2027, which could help reignite the country’s dormant political interest in the mounting climate crisis, ex",
         "source": "theguardian.com",
@@ -370,14 +378,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
         "seendate": "2026-12-24T13:00:25.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-        "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costsSending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them.Datacenters on US soil are largely powered by methane gas and gu",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-        "seendate": "2026-12-24T12:00:22.000Z",
         "domain": "theguardian.com"
       }
     ],
