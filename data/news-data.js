@@ -1,50 +1,24 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-28T02:29:37.576Z",
+  "generatedAt": "2026-12-29T04:29:38.990Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
       {
-        "title": "The myth of unanimity : What Ghanaians actually think about the Anti - LGBTQ+ Bill – Ghanamma . com",
-        "summary": "",
-        "source": "ghanamma.com",
-        "url": "https://www.ghanamma.com/2026/12/28/the-myth-of-unanimity-what-ghanaians-actually-think-about-the-anti-lgbtq-bill-320/",
-        "seendate": "20261228T010000Z",
-        "domain": "ghanamma.com"
+        "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+        "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book.In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the li",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+        "seendate": "2026-12-28T13:00:20.000Z",
+        "domain": "theguardian.com"
       },
       {
-        "title": "Serbia elects president in shadow of deadly blast",
-        "summary": "Serbia&#x27;s Radomir ‌Saicic has won a ‌presidential race boycotted ‌by the main opposition party and overshadowed by a...",
-        "source": "canberratimes.com.au",
-        "url": "https://www.canberratimes.com.au/story/9414352/serbia-elects-president-in-shadow-of-deadly-blast/",
-        "seendate": "20261228T010000Z",
-        "domain": "canberratimes.com.au"
+        "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+        "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+        "seendate": "2026-12-28T05:00:10.000Z",
+        "domain": "theguardian.com"
       },
-      {
-        "title": "California Voice : Enough campaigning on fragile masculinity",
-        "summary": "When Hillary Clinton faced off against Donald Trump in 2016, the doors flew off.",
-        "source": "marinij.com",
-        "url": "https://www.marinij.com/2026/12/27/california-voice-enough-campaigning-on-fragile-masculinity/",
-        "seendate": "20261228T010000Z",
-        "domain": "marinij.com"
-      },
-      {
-        "title": "NDC : Obi - Kwankwaso ticket most formidable , no rival can match",
-        "summary": "The Nigeria Democratic Congress (NDC) candidate for Calabar South, Akpabuyo and Bakassi Federal Constituency, Ededem Hogan, has described the party’s presidential ticket of Peter Obi and Senator Rabiu Musa Kwankwaso as the most formidable combination in the 2027 race.",
-        "source": "thesun.ng",
-        "url": "https://thesun.ng/ndc-obi-kwankwaso-ticket-most-formidable-no-rival-can-match-obi-hogan/",
-        "seendate": "20261228T010000Z",
-        "domain": "thesun.ng"
-      },
-      {
-        "title": "8 Classic Thriller Books To Read Before Kicking the Bucket",
-        "summary": "Stephen King’s The Shining and William Golding’s Lord of the Flies are some of the classic thriller books you should add to your bucket list.",
-        "source": "collider.com",
-        "url": "https://collider.com/classic-thriller-books-to-read-bucket-list/",
-        "seendate": "20261228T010000Z",
-        "domain": "collider.com"
-      }
-    ],
-    "conflict": [
       {
         "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
         "summary": "Thousands tried to pass through small entrances at venue in YaoundéAt ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yao",
@@ -68,21 +42,47 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
         "seendate": "2026-12-26T07:15:27.000Z",
         "domain": "theguardian.com"
-      },
+      }
+    ],
+    "conflict": [
       {
-        "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-        "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groupsA US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation.In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he consider",
+        "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+        "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book.In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the li",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-        "seendate": "2026-12-23T20:55:41.000Z",
+        "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+        "seendate": "2026-12-28T13:00:20.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-        "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works.In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year",
+        "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+        "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-        "seendate": "2026-12-23T06:00:25.000Z",
+        "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+        "seendate": "2026-12-28T05:00:10.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+        "summary": "Thousands tried to pass through small entrances at venue in YaoundéAt ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yao",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+        "seendate": "2026-12-27T16:48:23.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+        "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty.</p",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+        "seendate": "2026-12-27T11:27:19.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+        "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad areaAn attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash.The heavy toll comes amid a <a href=\"https://www.theguardian.com/world/2026/sep/16/al-qaida-and-is-linked-violence-in-africas-sahel-",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+        "seendate": "2026-12-26T07:15:27.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -130,6 +130,22 @@ window.NEWS_CACHE = {
     ],
     "literature": [
       {
+        "title": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
+        "summary": "The pioneering DJ takes us back to 70s and 80s New York to witness the making of a revolutionary new genreThere’s a lovely, revealing scene in Everybody’s Fly, the memoir of artist and hip-hop scene-maker Fab 5 Freddy, that describes a late-1970s sighting of Grandmaster Flash and his Bronx-raised crew the Furious Five. “They looked cool enough to freeze hot water, like some futuristic street gang out of a c",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/28/birth-of-a-culture-by-grandmaster-flash-and-scoop-jackson-review-hip-hops-origin-story",
+        "seendate": "2026-12-28T07:00:13.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
+        "summary": "There’s plenty to enjoy in this bold and bawdy novel about a missing teenager in Austin, Texas, but it’s baggy and prone to over-explainingEverybody’s an actor in Lucas Schaefer’s entertaining hot mess of a debut novel. They’re wearing masks, striking poses and trying on different costumes to see which one suits them best. Nathaniel Rothstein, a 16-year-old Jewish virgin in late-90s Texas, calls a phone-sex",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch",
+        "seendate": "2026-12-28T09:00:15.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "The big books quiz of 2026",
         "summary": "Test your wits against Bernardine Evaristo, William Boyd, Luke Kennard and more. Plus the year in books and guess the title from the cover Continue reading...",
         "source": "theguardian.com",
@@ -151,22 +167,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist",
         "seendate": "2026-12-25T07:00:48.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Children’s and teens roundup – the best new picture books and novels",
-        "summary": "Memory and music; lost in Japan; Michael Rosen poems; a deadly game; a supernatural thriller and moreGranny Is a Rockstar by Issy Emeney and Sandhya Prabhat, Templar, £7.99 Granny has always been a rockstar to",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
-        "seendate": "2026-12-25T12:00:51.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Wintering by Katherine May audiobook review – finding joy in the season",
-        "summary": "A lyrical and evocative memoir that seeks warmth and comfort in the coldest monthsNot everyone loves winter. For some, the months from November to March represent too much clothing, an absence of light, carb cravings, reduced socialising and an upsurge in alcohol consumption. But in Wintering, the writer Katherine May offers an alternative view: that we should learn to love the darkness and chill of winter",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/24/wintering-by-katherine-may-audiobook-review-finding-joy-in-the-season",
-        "seendate": "2026-12-24T15:00:26.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -214,132 +214,148 @@ window.NEWS_CACHE = {
     ],
     "f1": [
       {
-        "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
-        "summary": "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion. Ask Jody Scheckter why he walked away at 30, and you get the exact opposite philosophy.Speaking on the Road To Success podcast, Ferrari’s 1979 World Champion admitted he never treated grand prix weekends as entertainment - and could not resist poking at Hamilton’s ...<a class='more' href='https://",
+        "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
+        "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under contract at Red Bull until the end of 2031.Following the conclusion of the 2026 Formula 1 season, Red Bull has announced ...<a class='",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-27T23:47:31.000Z",
+        "url": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-28T20:25:41.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
-        "summary": "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year.The German marque forced itself into making a statement by being the first team to hit the track in January during a shakedown that preceded the behind closed doors test in Barcelona.It had been working behind the scenes since its takeover of Sauber ...<a class='",
+        "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
+        "summary": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start measuring whether its efforts are working.The charity published a report to mark five years since it was launched by the Ferrari driver in 2021. The report noted the steps that have already been taken, but said the ...<a class='mo",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-27T15:00:04.000Z",
+        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-28T19:00:04.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "This is how close Max Verstappen really came to retiring from F1 in 2026",
-        "summary": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams.The Dutchman had been linked with McLaren – something that was blown rather out of proportion in some quarters – but particularly during the opening months of 2026, he questioned whether his future should lie in the ...<a class='more' hr",
+        "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
+        "summary": "Red Bull team principal Laurent Mekies has been credited with bringing calm and “harmony” to the Milton Keynes outfit in his first full season in charge, according to Sky Sports F1 lead commentator David Croft.Mekies replaced Christian Horner in July 2025, and his first full campaign coincided with Red Bull’s debut as an engine manufacturer, in partnership with Ford.Many expected a ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-27T11:30:14.000Z",
+        "url": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-28T18:00:03.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
-        "summary": "Formula 1 fans expecting the piercing shriek of the late 2000s to roar back in 2030 should dial down the nostalgia, according to Guenther Steiner.Appearing on The Red Flags Podcast, the former Haas team principal offered a blunt check on F1’s newly approved engine roadmap: \"People think we go back to the V8s of the old days - no. These are turbocharged V8s, so it will not be a V8 like ...<a class='more'",
+        "title": "F1 2026 recap: Haas making steps forward despite turmoil",
+        "summary": "Depending on which way you want to analyse Haas' 2026 Formula 1 season, you could say that the team enjoyed a positive run or rather disappointed with its performances.On a positive note, the American-owned outfit made its now-typical fast start out of the blocks, proving its ability to manufacture a strong package at the beginning of the season. This was evidenced by Oliver Bearman's ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-27T10:00:02.000Z",
+        "url": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-28T17:55:04.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "The one aspect of F1's rule change that hasn't been as bad as feared",
-        "summary": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock.Firstly, there were fears that racing would become more artificial due to the increased focus on electrical power and the fact that the 2026 cars are fundamentally ‘energy starved’. Secondly, there were concerns about one ...<a class='more'",
+        "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
+        "summary": "Red Bull Formula 1 driver Isack Hadjar was left delighted after his team-mate and four-time champion Max Verstappen remembered the lap time that earned him his first F1 pole position.In a video posted by Red Bull, the pair looked back on their 2026 season together, taking turns to give one-word clues or drawings for moments from the year while the other tried to guess them.One ...<a class='more' href",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-27T09:44:35.000Z",
+        "url": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-28T17:00:05.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
-        "summary": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
+        "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
+        "summary": "Sometimes a game can hit all the right notes in a single session.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-        "seendate": "2026-12-27T18:01:35.000Z",
+        "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
+        "seendate": "2026-12-28T17:29:20.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
-        "summary": "They aren't real, but my heart rate says otherwise.",
+        "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
+        "summary": "We've reviewed 205 different products this year. It was definitely not a fallow 12 months.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
-        "seendate": "2026-12-27T18:00:00.000Z",
+        "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
+        "seendate": "2026-12-28T17:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
-        "summary": "Significantly less crafting than expected, but there's a theme here if you squint.",
+        "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
+        "summary": "I'm here for the tech if not fully for the mouse itself.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
-        "seendate": "2026-12-27T17:00:00.000Z",
+        "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
+        "seendate": "2026-12-28T16:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
-        "summary": "A majestic but incredibly boujee beast.",
+        "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
+        "summary": "A time which now seems quite distant.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
-        "seendate": "2026-12-27T16:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
+        "seendate": "2026-12-28T16:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself",
-        "summary": "Your smoke too tough. Your swag too different.",
+        "title": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart",
+        "summary": "Never underestimate Ao3.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/",
-        "seendate": "2026-12-27T15:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
+        "seendate": "2026-12-28T15:00:00.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
       {
-        "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-        "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption?The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too.The imminent arrival in cinemas of <a href=\"https://www.theguardian.com/film/2026/oct/06/artificial-sam-altman-a",
+        "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+        "summary": "We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselvesIt has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon”, driving up th",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-        "seendate": "2026-12-26T11:00:22.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+        "seendate": "2026-12-27T07:00:45.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-        "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary peopleArtificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve per",
+        "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+        "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breachCybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems.The FTSE 100-listed company, which operates th",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-        "seendate": "2026-12-26T13:00:23.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+        "seendate": "2026-12-27T15:18:24.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Western public opinion towards AI defined by distrust, survey finds",
-        "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey.The YouGov poll, conducted in December across Denmark, Fr",
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spySingapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China.The spotlight has turned on Megaspeed after revelations that a former executive, Alice Huang, who US intelligence officials suspect may be a",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-        "seendate": "2026-12-26T08:08:11.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "seendate": "2026-12-28T14:35:19.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-        "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stabilityThe global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. <a href=\"https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threa",
+        "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+        "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for USDonald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-        "seendate": "2026-12-26T08:00:16.000Z",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+        "seendate": "2026-12-28T00:39:46.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
-        "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shopsIf you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters.The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public",
+        "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+        "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternativeFor years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it.The forward march of technology is unstoppable, we",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-        "seendate": "2026-12-25T06:00:45.000Z",
+        "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+        "seendate": "2026-12-27T14:00:53.000Z",
         "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
+        "summary": "Researchers and activists have secured important victories despite a president set on removing protectionsDespite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels.While the Trump administration has continued to roll back a range of",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+        "seendate": "2026-12-28T13:00:22.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
+        "summary": "Extreme weather, unpredictable oceans and the return of an ephemeral lake are just a few of the facets of a reshaped landscapeA super El Niño has fuelled extreme weather across the American west: monstrous waves that pound coastal areas, and torrential downpour that has shattered rainfall records.As the cyclic climate phenomenon approaches peak intensity in early 2027, its initial, adverse effects ha",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
+        "seendate": "2026-12-27T16:00:55.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Natural return: New Yorkers can now choose to be composted after death",
         "summary": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique pathAbout 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more attractively termed by Green-Wood Cemetery as “natural return”.Four years after the practice was legalized by the state of New York, the majesti",
@@ -363,25 +379,33 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
         "seendate": "2026-12-25T12:00:53.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
-        "summary": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasyFor millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and a fresh blanket of snow. Nestled in the eastern foothills of Washington’s Cascade Mountains, Leavenworth has built its entire identity, and its economy, around delivering that exact winter fant",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
-        "seendate": "2026-12-24T15:00:27.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Trump administration to scrap rules around preventing methane emissions",
-        "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing from just a small number of oil and gas operators.Trump’s Environmental Protection Agency (EPA) has proposed abolishing the",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
-        "seendate": "2026-12-24T13:00:25.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "science": [
+      {
+        "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
+        "summary": "Next month could see un-crewed return of Boeing’s Starliner as timeline looms over Trump’s directive to land Americans on the moonA problematic crew capsule back from the dead, a new home for the world’s most powerful rocket and an ambitious orbital rendezvous featuring next-generation moon landers: these are biggest highlights – and challenges – for Nasa and its private partners in 2027 during what promise",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
+        "seendate": "2026-12-25T13:00:53.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
+        "summary": "Designated area over glens and munros would protect ‘darkest skies in Europe that are accessible’ from light pollutionIt is so dark at Whiteadder reservoir on the edge of Edinburgh that is hard to see your own hands. But look into the freezing night sky, and billions of galaxies beckon. The lip of the reservoir blocks out most of the nearby city lights, revealing the Milky Way and scores of twinkling stars",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+        "seendate": "2026-12-26T10:00:19.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Starwatch: Jupiter and Mars flank bright star Regulus",
+        "summary": "star in Leo constellation offers useful reference point for tracking movements of the two planetsTrack down two bright planets with a brilliant star in between this week. The planets are Jupiter and Mars, and the star is Regulus in Leo, the lion. The chart shows the view looking south from London at 4am local time on 29 December, but the view will be largely unchanged all week.Start with Jupiter, the",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/28/starwatch-jupiter-mars-star-regulus",
+        "seendate": "2026-12-28T06:00:14.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Mistletoe claims world record for largest genome ever assembled",
         "summary": "Scientists reconstruct 94bn DNA base pairs of parasitic plant, about 30 times bigger than the human genomeA distracting thought for those dragged under the mistletoe this Christmas: the hemiparasitic shrub has taken the world record for the largest genome of any organism to be sequenced and assembled.The festive entry to the Guinness World Records reflects the plant’s <a href=\"https://wellcomeopenres",
@@ -396,30 +420,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
         "seendate": "2026-12-24T19:00:31.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Best of 2026: The incredible science of the sleeping brain – podcast",
-        "summary": "It remains a fascinating mystery: is sleep’s purpose rest and relaxation, memory consolidation or cognitive processing? In the past 15 years, scientists identified another possible function – waste disposal. In 2012, the neuroscientist Maiken Nedergaard’s lab discovered that the brain has its waste-clearance mechanism, the glymphatic system, which clears away potentially harmful proteins and metabolic byproducts a",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/audio/2026/dec/24/best-of-2026-the-incredible-science-of-the-sleeping-brain-podcast",
-        "seendate": "2026-12-24T05:00:53.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
-        "summary": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chiefThe UN environment chief has called for urgent action to curb the production of chemicals that are harming fertility, causing cancer and damaging children’s brains by disrupting the balance of our hormones.Inger Andersen, the director of the UN Environment Programme (Unep), said there was clear evide",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
-        "seendate": "2026-12-24T08:00:55.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-        "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works.In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-        "seendate": "2026-12-23T06:00:25.000Z",
         "domain": "theguardian.com"
       }
     ]
