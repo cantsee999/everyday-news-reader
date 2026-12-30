@@ -1,5 +1,5 @@
 window.NEWS_CACHE = {
-  "generatedAt": "2026-12-29T04:29:38.990Z",
+  "generatedAt": "2026-12-30T03:07:48.926Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
@@ -130,6 +130,22 @@ window.NEWS_CACHE = {
     ],
     "literature": [
       {
+        "title": "Compensation by Augustine Cerf review – a savagely funny debut about surrogacy",
+        "summary": "A grieving mother harvests her dead son’s sperm in a comic satire that speaks to our timesBad mothers stalk through literature, overprotecting and neglecting their children by turns. In her polemical essay Mothers, Jacqueline Rose challenges our tendency to blame mothers, making them the objects of “licensed cruelty”. Now a pretty terrible mother is at the heart of Augustine Cerf’s funny, savage, tender deb",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/29/compensation-by-augustine-cerf-review-a-savagely-funny-debut-about-surrogacy",
+        "seendate": "2026-12-29T07:00:42.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The Phantom Mind by Baland Jalal review – the science of nightmares",
+        "summary": "A psychologist on the chilling phenomenon of sleep paralysis – and some surprising ideas for how to treat itIn medieval Europe, people would sometimes awaken in the night to find a male demon (incubus) or female demon (succubus) weighing down on them and attempting to engage in sexual congress. If they tried to fight back, they found that they couldn’t move. Much later, in 20th-century America, people would",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/29/the-phantom-mind-by-baland-jalal-review-the-science-of-nightmares",
+        "seendate": "2026-12-29T09:00:44.000Z",
+        "domain": "theguardian.com"
+      },
+      {
         "title": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
         "summary": "The pioneering DJ takes us back to 70s and 80s New York to witness the making of a revolutionary new genreThere’s a lovely, revealing scene in Everybody’s Fly, the memoir of artist and hip-hop scene-maker Fab 5 Freddy, that describes a late-1970s sighting of Grandmaster Flash and his Bronx-raised crew the Furious Five. “They looked cool enough to freeze hot water, like some futuristic street gang out of a c",
         "source": "theguardian.com",
@@ -151,22 +167,6 @@ window.NEWS_CACHE = {
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026",
         "seendate": "2026-12-26T09:00:18.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Tom Gauld’s bookish board game – cartoon",
-        "summary": "Continue reading...",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/picture/2026/dec/27/tom-gaulds-bookish-board-game-cartoon",
-        "seendate": "2026-12-27T16:00:54.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
-        "summary": "The ceramicist once again mines his extraordinary family history to uncover the story of a frustrated poetWhen Edmund de Waal was training to be a potter in the&nbsp;early 1980s, his teacher Geoffrey Whiting told him that “the first thirty thousand pots are the worst”. How to Begin is a book about two apprenticeships, De Waal’s in&nbsp;British studio pottery and his grandmother Elisabeth’s in lyric poetry.",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist",
-        "seendate": "2026-12-25T07:00:48.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -214,90 +214,106 @@ window.NEWS_CACHE = {
     ],
     "f1": [
       {
-        "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
-        "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under contract at Red Bull until the end of 2031.Following the conclusion of the 2026 Formula 1 season, Red Bull has announced ...<a class='",
+        "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
+        "summary": "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season testing, the grid made the most of its quietest week of the year.Here is how F1’s stars spent Christmas 2026.The title contenders & frontrunnersKimi Antonelli (Mercedes): After a whirlwind December capped by meeting ...<a class='more' hr",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-28T20:25:41.000Z",
+        "url": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-29T23:18:22.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
-        "summary": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start measuring whether its efforts are working.The charity published a report to mark five years since it was launched by the Ferrari driver in 2021. The report noted the steps that have already been taken, but said the ...<a class='mo",
+        "title": "\"The Pogacar of F1\" – Max Verstappen jokes about mastering yo-yo racing in 2026",
+        "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game.Pierre Gasly described the night race on the Strip as a Tour de France stage, with the Grand Prix producing an all-time record of 352 overtakes. The combination of the slipstream and overtake mode proved ...<a class='mo",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-28T19:00:04.000Z",
+        "url": "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-29T15:32:41.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
-        "summary": "Red Bull team principal Laurent Mekies has been credited with bringing calm and “harmony” to the Milton Keynes outfit in his first full season in charge, according to Sky Sports F1 lead commentator David Croft.Mekies replaced Christian Horner in July 2025, and his first full campaign coincided with Red Bull’s debut as an engine manufacturer, in partnership with Ford.Many expected a ...<a class='more'",
+        "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
+        "summary": "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him unpopular again.Speaking at the World Sports Summit in Dubai on Monday, Ben Sulayem pointed to the huge sums earned by F1’s highest-paid drivers, as reported by Motorsport.com’s Brazilian edition.“Some drivers, without ...<a class='more' hre",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-28T18:00:03.000Z",
+        "url": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-29T14:11:46.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "F1 2026 recap: Haas making steps forward despite turmoil",
-        "summary": "Depending on which way you want to analyse Haas' 2026 Formula 1 season, you could say that the team enjoyed a positive run or rather disappointed with its performances.On a positive note, the American-owned outfit made its now-typical fast start out of the blocks, proving its ability to manufacture a strong package at the beginning of the season. This was evidenced by Oliver Bearman's ...<a class='more'",
+        "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
+        "summary": "Lewis Hamilton has swapped the Ferrari garage for the streets of New York, starring alongside the Ferrari Amalfi in a new set of images released by the Italian marque.The photos, taken by Ferrari USA and shared by Hypebeast in a collaboration post with Hamilton and Ferrari, show the Scuderia driver outside the company’s recently opened Ferrari Style flagship in SoHo.Hamilton, coffee cup ...<a class='",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-28T17:55:04.000Z",
+        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-29T13:35:03.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
-        "summary": "Red Bull Formula 1 driver Isack Hadjar was left delighted after his team-mate and four-time champion Max Verstappen remembered the lap time that earned him his first F1 pole position.In a video posted by Red Bull, the pair looked back on their 2026 season together, taking turns to give one-word clues or drawings for moments from the year while the other tried to guess them.One ...<a class='more' href",
+        "title": "Sepang denies talks over hosting F1’s 2027 season opener",
+        "summary": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain.Reports from a number of European recently had suggested that Liberty Media had asked Sepang’s organisers to remain ready to host a race due to questions over whether Bahrain will be able to stage its race weekend at the start of ...<a class='",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-28T17:00:05.000Z",
+        "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-29T12:39:40.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
-        "summary": "Sometimes a game can hit all the right notes in a single session.",
+        "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+        "summary": "Patrick Gibson talks being Bond in videogame form.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
-        "seendate": "2026-12-28T17:29:20.000Z",
+        "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+        "seendate": "2026-12-29T23:07:14.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
-        "summary": "We've reviewed 205 different products this year. It was definitely not a fallow 12 months.",
+        "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+        "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
-        "seendate": "2026-12-28T17:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+        "seendate": "2026-12-29T20:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-        "summary": "I'm here for the tech if not fully for the mouse itself.",
+        "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+        "summary": "I am altering the deal, pray I don't alter it any further.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
-        "seendate": "2026-12-28T16:00:00.000Z",
+        "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+        "seendate": "2026-12-29T18:56:30.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
-        "summary": "A time which now seems quite distant.",
+        "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
+        "summary": "There's only one thing I would change… aside from the price.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
-        "seendate": "2026-12-28T16:00:00.000Z",
+        "url": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
+        "seendate": "2026-12-29T16:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart",
-        "summary": "Never underestimate Ao3.",
+        "title": "2026 was an all-timer year for classic games, including some that seemed totally dead",
+        "summary": "What's old is new again.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
-        "seendate": "2026-12-28T15:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
+        "seendate": "2026-12-29T15:00:00.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
+      {
+        "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+        "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadbandMillions of televisions could stop working in 2038 because of two Y2K-style bugs in them.The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming ov",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+        "seendate": "2026-12-29T05:00:40.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+        "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four yearsJobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said.James Reed",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "seendate": "2026-12-29T10:09:46.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
         "summary": "We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselvesIt has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon”, driving up th",
@@ -321,63 +337,47 @@ window.NEWS_CACHE = {
         "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
         "seendate": "2026-12-28T14:35:19.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-        "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for USDonald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-        "seendate": "2026-12-28T00:39:46.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-        "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternativeFor years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it.The forward march of technology is unstoppable, we",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-        "seendate": "2026-12-27T14:00:53.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+        "summary": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weatherCalifornia’s most scenic highway was built on borrowed time.The section of Highway 1 carved through the remote coastal cliffs of <a href=\"https://www.theguardian.com/us-news/2026/sep",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+        "seendate": "2026-12-29T16:00:04.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+        "summary": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residencesA fast-moving brush fire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening dozens of homes and leading to mandatory evacuation orders.The fire began at about 2pm local time on Monday about 7 miles (11km) north of Kailua-Kona on the island’s west side, authoritie",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+        "seendate": "2026-12-29T15:40:13.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "How owls became the latest social media scandal: ‘They make people lose their reason’",
+        "summary": "Owls have caused some US birders to behave unethically in pursuit of the perfect picture to post online, advocates sayFor the first time in modern history, a family of barn owls took up residence in Manhattan in Octobe",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
+        "seendate": "2026-12-29T12:41:20.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+        "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollbackA new analysis finds that the Environmental Protection Agency (EPA) plan to kill Biden-era methane air pollution limits would cause about 8,350 US deaths and about $1",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+        "seendate": "2026-12-29T11:00:51.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
         "summary": "Researchers and activists have secured important victories despite a president set on removing protectionsDespite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels.While the Trump administration has continued to roll back a range of",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
         "seendate": "2026-12-28T13:00:22.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
-        "summary": "Extreme weather, unpredictable oceans and the return of an ephemeral lake are just a few of the facets of a reshaped landscapeA super El Niño has fuelled extreme weather across the American west: monstrous waves that pound coastal areas, and torrential downpour that has shattered rainfall records.As the cyclic climate phenomenon approaches peak intensity in early 2027, its initial, adverse effects ha",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
-        "seendate": "2026-12-27T16:00:55.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Natural return: New Yorkers can now choose to be composted after death",
-        "summary": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique pathAbout 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more attractively termed by Green-Wood Cemetery as “natural return”.Four years after the practice was legalized by the state of New York, the majesti",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
-        "seendate": "2026-12-27T13:00:51.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-        "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lackingOne of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its effects will spread across the rest of the US in 2027, which could help reignite the country’s dormant political interest in the mounting climate crisis, ex",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-        "seendate": "2026-12-26T11:00:21.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Floating drones use UV light to clear US lakes of dangerous algae",
-        "summary": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treatIn a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohio.Kendall Byrd and his colleagues at startup Caddis Technologies, have developed an autonomous drone that",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
-        "seendate": "2026-12-25T12:00:53.000Z",
         "domain": "theguardian.com"
       }
     ],
