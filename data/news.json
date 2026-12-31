@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:07:48.926Z",
+  "generatedAt": "2026-12-31T03:13:21.306Z",
   "source": "GDELT article list + publisher meta descriptions",
   "categories": {
     "politics": [
@@ -88,47 +88,63 @@
     ],
     "economy": [
       {
-        "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-        "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stabilityThe global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. <a href=\"https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threa",
+        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+        "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering slidingThe boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen to “milk like cows”.In a leaked video filmed at a recent employee meeting, Luca de Meo, the chief executive of Gucci’s owner, Kerin",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-        "seendate": "2026-12-26T08:00:16.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+        "seendate": "2026-12-30T17:57:32.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Western public opinion towards AI defined by distrust, survey finds",
-        "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey.The YouGov poll, conducted in December across Denmark, Fr",
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point risesNearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-d",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-        "seendate": "2026-12-26T08:08:11.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "seendate": "2026-12-30T21:20:02.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-        "summary": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas pricesWestern oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of soaring prices triggered by Donald Trump’s war on Iran.Eight listed oil companies – including Shell and the US giant ExxonMobil – are likely to report profits of $218bn for 2026, more tha",
+        "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+        "summary": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster yearIt was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest share sales in history riding off a boom in AI spending and a sweeping midterm election.Investors on Wall Street have experienced <a href=\"https://www.theguardian.com/business/2026/aug/04/",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-        "seendate": "2026-12-24T07:00:55.000Z",
+        "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+        "seendate": "2026-12-29T11:00:50.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
-        "summary": "Don Jr and Eric Trump have been warned that they face congressional investigations over their booming wealthTop Democrats readying new investigations in Congress have Donald Trump’s sons Don Jr and Eric in their crosshairs as they look at conflict of interest and influence peddling concerns involving some cryptocurrency, defense and other firms to which the sons have lucrative links and where they may have",
+        "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+        "summary": "President rebuked over service giving firms access to market-moving information sooner than general publicDonald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said on Tuesday.In a written ruling, Judge J Paul Oetken cited a federal appeals court",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
-        "seendate": "2026-12-23T13:00:32.000Z",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+        "seendate": "2026-12-29T21:59:52.000Z",
         "domain": "theguardian.com"
       },
       {
-        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-        "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spyCancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy.The admission by the CEO of Nvidia, Jensen Huang, that he <a href=\"https://www.theguardian.com/technolog",
+        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+        "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company saysGoogle has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack.The tech company said on Tuesday that a hacker broke into ⁠a testing environment hosting its Gemini models on Christmas Eve and Christmas Day. The hacker ⁠stole copies of code from two o",
         "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-        "seendate": "2026-12-23T14:38:20.000Z",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+        "seendate": "2026-12-29T17:50:11.000Z",
         "domain": "theguardian.com"
       }
     ],
     "literature": [
+      {
+        "title": "Death’s a Bitch by Eloise Rodger review – a deal with Death drives a darkly fun debut",
+        "summary": "A teenager must date Death’s son to save her sister in this fantasy/romance mashup marketed as Faust for gen ZA Faustian bargain is a fine literary device, whether you are Christopher Marlowe or the makers of Bedazzled. So, too, is a personified Death (of which surely the finest example is Terry Pratchett’s lugubrious creation). Throw in the “hired to seduce” romantic fiction trope, and you get Eloise Rodge",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/30/deaths-a-bitch-by-eloise-rodger-review-a-deal-with-death-drives-a-darkly-fun-debut",
+        "seendate": "2026-12-30T09:00:17.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
+        "summary": "A stylish and thoughtful account of the most widely used information source in history, flaws and allYou don’t know what you’ve got until everything around it has gone to hell. When Wikipedia was growing exponentially in the 2000s, it was damned as the intellectual equivalent of a Big Mac, an “exercise in digital Maoism” and “infinite monkeys producing infinite infor",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
+        "seendate": "2026-12-30T07:00:14.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Compensation by Augustine Cerf review – a savagely funny debut about surrogacy",
         "summary": "A grieving mother harvests her dead son’s sperm in a comic satire that speaks to our timesBad mothers stalk through literature, overprotecting and neglecting their children by turns. In her polemical essay Mothers, Jacqueline Rose challenges our tendency to blame mothers, making them the objects of “licensed cruelty”. Now a pretty terrible mother is at the heart of Augustine Cerf’s funny, savage, tender deb",
@@ -151,22 +167,6 @@
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/books/2026/dec/28/birth-of-a-culture-by-grandmaster-flash-and-scoop-jackson-review-hip-hops-origin-story",
         "seendate": "2026-12-28T07:00:13.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
-        "summary": "There’s plenty to enjoy in this bold and bawdy novel about a missing teenager in Austin, Texas, but it’s baggy and prone to over-explainingEverybody’s an actor in Lucas Schaefer’s entertaining hot mess of a debut novel. They’re wearing masks, striking poses and trying on different costumes to see which one suits them best. Nathaniel Rothstein, a 16-year-old Jewish virgin in late-90s Texas, calls a phone-sex",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch",
-        "seendate": "2026-12-28T09:00:15.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "The big books quiz of 2026",
-        "summary": "Test your wits against Bernardine Evaristo, William Boyd, Luke Kennard and more. Plus the year in books and guess the title from the cover Continue reading...",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026",
-        "seendate": "2026-12-26T09:00:18.000Z",
         "domain": "theguardian.com"
       }
     ],
@@ -214,90 +214,114 @@
     ],
     "f1": [
       {
-        "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
-        "summary": "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season testing, the grid made the most of its quietest week of the year.Here is how F1’s stars spent Christmas 2026.The title contenders & frontrunnersKimi Antonelli (Mercedes): After a whirlwind December capped by meeting ...<a class='more' hr",
+        "title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'",
+        "summary": "Former Formula 1 driver Eddie Irvine believes Ferrari allowed the tension between Charles Leclerc and Lewis Hamilton to play out far too publicly this year.The Ferrari team-mates had several on-track flashpoints during 2026, the most damaging of them in Mexico City, where Hamilton, starting from pole, felt their first-lap clash had cost the Maranello outfit victory and said the team needed ...<a class='m",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-29T23:18:22.000Z",
+        "url": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-30T20:00:04.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "\"The Pogacar of F1\" – Max Verstappen jokes about mastering yo-yo racing in 2026",
-        "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game.Pierre Gasly described the night race on the Strip as a Tour de France stage, with the Grand Prix producing an all-time record of 352 overtakes. The combination of the slipstream and overtake mode proved ...<a class='mo",
+        "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna",
+        "summary": "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the greatest qualifying laps in the history of the series.At Monaco in 1988, Ayrton put his McLaren on pole by almost a second and a half from team-mate Alain Prost, and later described the lap as an almost out-of-body ...<a class='more' href='htt",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-29T15:32:41.000Z",
+        "url": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-30T18:00:02.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
-        "summary": "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him unpopular again.Speaking at the World Sports Summit in Dubai on Monday, Ben Sulayem pointed to the huge sums earned by F1’s highest-paid drivers, as reported by Motorsport.com’s Brazilian edition.“Some drivers, without ...<a class='more' hre",
+        "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
+        "summary": "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time.The Anglo-Italian team may not have scaled the dizzy heights of Isack Hadjar's shock 2025 podium in Zandvoort, as the team's highlights were Monaco, where Liam Lawson and Arvid Lindblad benefitted from penalties for rivals to take fifth and sixth ...<a class='",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-29T14:11:46.000Z",
+        "url": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-30T17:00:05.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
-        "summary": "Lewis Hamilton has swapped the Ferrari garage for the streets of New York, starring alongside the Ferrari Amalfi in a new set of images released by the Italian marque.The photos, taken by Ferrari USA and shared by Hypebeast in a collaboration post with Hamilton and Ferrari, show the Scuderia driver outside the company’s recently opened Ferrari Style flagship in SoHo.Hamilton, coffee cup ...<a class='",
+        "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
+        "summary": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark.In Formula 1’s annual anonymous team bosses’ poll, Verstappen claimed first place for a sixth consecutive season - unbroken since 2021. Nine of the grid’s 11 teams submitted ballots, scored on the standard 25-to-1 ...<a class='more'",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-29T13:35:03.000Z",
+        "url": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-30T14:00:02.000Z",
         "domain": "motorsport.com"
       },
       {
-        "title": "Sepang denies talks over hosting F1’s 2027 season opener",
-        "summary": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain.Reports from a number of European recently had suggested that Liberty Media had asked Sepang’s organisers to remain ready to host a race due to questions over whether Bahrain will be able to stage its race weekend at the start of ...<a class='",
+        "title": "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026",
+        "summary": "Although the 2026 Formula 1 season has been a roller coaster ride for many – not least because of all the debate surrounding the new regulations – that certainly applies to Franco Colapinto. The Argentine ultimately finished 12th in the championship and scored points on nine occasions, but those bare statistics certainly do not tell the whole story.The 2026 season has been one of ups and ...<a class='mor",
         "source": "motorsport.com",
-        "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-        "seendate": "2026-12-29T12:39:40.000Z",
+        "url": "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+        "seendate": "2026-12-30T13:00:03.000Z",
         "domain": "motorsport.com"
       }
     ],
     "sims": [
       {
-        "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
-        "summary": "Patrick Gibson talks being Bond in videogame form.",
+        "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+        "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
-        "seendate": "2026-12-29T23:07:14.000Z",
+        "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+        "seendate": "2026-12-31T03:06:04.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
-        "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
+        "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+        "summary": "The mod recreates gig work in Azeroth.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
-        "seendate": "2026-12-29T20:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+        "seendate": "2026-12-30T23:15:21.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
-        "summary": "I am altering the deal, pray I don't alter it any further.",
+        "title": "The definition of a PC is changing, and I don't mind",
+        "summary": "Linux, Arm, Proton, the Steam Frame, RTX Spark… heck, Apple even slapped a keyboard on a phone chip and called it a laptop this year.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-        "seendate": "2026-12-29T18:56:30.000Z",
+        "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
+        "seendate": "2026-12-30T16:19:01.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
-        "summary": "There's only one thing I would change… aside from the price.",
+        "title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
+        "summary": "The 2025 'MMO massacre' is still being felt.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
-        "seendate": "2026-12-29T16:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
+        "seendate": "2026-12-30T16:00:00.000Z",
         "domain": "pcgamer.com"
       },
       {
-        "title": "2026 was an all-timer year for classic games, including some that seemed totally dead",
-        "summary": "What's old is new again.",
+        "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
+        "summary": "It's 9 cozy games and one RPG that may be one of the least cozy things of the entire year.",
         "source": "pcgamer.com",
-        "url": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
-        "seendate": "2026-12-29T15:00:00.000Z",
+        "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
+        "seendate": "2026-12-30T15:00:00.000Z",
         "domain": "pcgamer.com"
       }
     ],
     "new-tech-products": [],
     "technology": [
+      {
+        "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+        "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptopsNext year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the world’s leading technologists has said.Mustafa Suleyman, the chief executive of",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+        "seendate": "2026-12-30T11:46:55.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "AI agents could be tasked with running disinformation drives, experts warn",
+        "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasibleHow ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theoriesNetworks of bots could be tasked",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "seendate": "2026-12-30T08:00:16.000Z",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+        "summary": "The AI boom has completely changed life in San Francisco, especially for job seekersRecently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to have a robot do my makeup for $50, but was canceled on when a softwar",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+        "seendate": "2026-12-30T12:00:20.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
         "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadbandMillions of televisions could stop working in 2038 because of two Y2K-style bugs in them.The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming ov",
@@ -313,33 +337,17 @@
         "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
         "seendate": "2026-12-29T10:09:46.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
-        "summary": "We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselvesIt has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon”, driving up th",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
-        "seendate": "2026-12-27T07:00:45.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-        "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breachCybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems.The FTSE 100-listed company, which operates th",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-        "seendate": "2026-12-27T15:18:24.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-        "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spySingapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China.The spotlight has turned on Megaspeed after revelations that a former executive, Alice Huang, who US intelligence officials suspect may be a",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-        "seendate": "2026-12-28T14:35:19.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "climate": [
+      {
+        "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+        "summary": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummetA cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a popular state park that wildlife advocates call their “hot tub”.Temperatures in the St Johns River plunged to 60.3F (15.7C) on Monday, causing hordes of the marine mammals to move into th",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+        "seendate": "2026-12-30T17:59:14.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
         "summary": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weatherCalifornia’s most scenic highway was built on borrowed time.The section of Highway 1 carved through the remote coastal cliffs of <a href=\"https://www.theguardian.com/us-news/2026/sep",
@@ -349,8 +357,8 @@
         "domain": "theguardian.com"
       },
       {
-        "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
-        "summary": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residencesA fast-moving brush fire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening dozens of homes and leading to mandatory evacuation orders.The fire began at about 2pm local time on Monday about 7 miles (11km) north of Kailua-Kona on the island’s west side, authoritie",
+        "title": "Brushfire on Hawaii’s Big Island threatens homes and forces evacuations",
+        "summary": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residencesA fast-moving brushfire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening dozens of homes and leading to mandatory evacuation orders.The fire began at about 2pm local time on Monday about 7 miles (11km) north of Kailua-Kona on the island’s west side, authorities",
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
         "seendate": "2026-12-29T15:40:13.000Z",
@@ -371,17 +379,17 @@
         "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
         "seendate": "2026-12-29T11:00:51.000Z",
         "domain": "theguardian.com"
-      },
-      {
-        "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
-        "summary": "Researchers and activists have secured important victories despite a president set on removing protectionsDespite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels.While the Trump administration has continued to roll back a range of",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
-        "seendate": "2026-12-28T13:00:22.000Z",
-        "domain": "theguardian.com"
       }
     ],
     "science": [
+      {
+        "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
+        "summary": "Britons with goal of slimming down urged to resist opting for potentially dangerous, cut-price optionsWhile many Britons will start the new year with plans to lose weight, they could be putting their life at risk by sourcing slimming medications through unregulated online sellers, experts have warned.Medications such as Wegovy and Mounjaro are known as GLP-1s and are widely used for weight loss – but",
+        "source": "theguardian.com",
+        "url": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
+        "seendate": "2026-12-30T09:33:30.000Z",
+        "domain": "theguardian.com"
+      },
       {
         "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
         "summary": "Next month could see un-crewed return of Boeing’s Starliner as timeline looms over Trump’s directive to land Americans on the moonA problematic crew capsule back from the dead, a new home for the world’s most powerful rocket and an ambitious orbital rendezvous featuring next-generation moon landers: these are biggest highlights – and challenges – for Nasa and its private partners in 2027 during what promise",
@@ -412,14 +420,6 @@
         "source": "theguardian.com",
         "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
         "seendate": "2026-12-23T13:20:10.000Z",
-        "domain": "theguardian.com"
-      },
-      {
-        "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-        "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resistedDoctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses.Tests on more than a dozen AI models from OpenAI, Anthropic,",
-        "source": "theguardian.com",
-        "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-        "seendate": "2026-12-24T19:00:31.000Z",
         "domain": "theguardian.com"
       }
     ]
